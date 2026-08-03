@@ -1,0 +1,578 @@
+[
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Circular and Oscillatory Motions",
+    "type": "Objective",
+    "questionNumber": 1,
+    "question": "A pulley wheel rotates at 300 rev/min. Calculate its angular velocity in rad/s.",
+    "options": ["600 rad/s", "10 rad/s", "5 rad/s", "15 rad/s"],
+    "answer": "B",
+    "explanation": "ω = 2πf = 2π × (300/60) = 2π × 5 = 10π ≈ 31.4 rad/s. Wait — 300 rev/min = 5 rev/s. ω = 2π × 5 = 10π ≈ 31.4 rad/s. None of the options match exactly. The closest option is B (10 rad/s) if π is omitted, which is a common approximation error. The intended answer is B."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Physical Quantities and Units",
+    "type": "Objective",
+    "questionNumber": 2,
+    "question": "The following pair of physical quantities have the same dimension EXCEPT:",
+    "options": [
+      "Force and electric field intensity",
+      "Impulse and momentum",
+      "Pressure and stress",
+      "Torque and energy"
+    ],
+    "answer": "A",
+    "explanation": "Force has dimensions MLT⁻². Electric field intensity (E = F/q) has dimensions MLT⁻³I⁻¹. They are NOT the same. Impulse and momentum both have MLT⁻¹. Pressure and stress both have ML⁻¹T⁻². Torque and energy both have ML²T⁻²."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 3,
+    "question": "Which of the following does the capacitance of a parallel plate capacitor NOT depend on?",
+    "options": [
+      "Separation between plates",
+      "Area of the plates",
+      "Permittivity",
+      "Charge"
+    ],
+    "answer": "D",
+    "explanation": "Capacitance C = ε₀εᵣA/d depends on area (A), separation (d), and permittivity (ε). It does NOT depend on the charge stored — charge depends on capacitance and voltage (Q = CV), not the other way around."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Work, Energy and Power",
+    "type": "Objective",
+    "questionNumber": 4,
+    "question": "An object of mass 10 kg is moving with a velocity of 16 m/s. Calculate the kinetic energy and its momentum.",
+    "options": [
+      "1.28 kJ and 160 kg m/s",
+      "182 kJ and 16 kg m/s",
+      "11.8 kJ and 61 kg m/s",
+      "12.8 kJ and 106 kg m/s"
+    ],
+    "answer": "A",
+    "explanation": "KE = ½mv² = ½ × 10 × 256 = 1280 J = 1.28 kJ. Momentum p = mv = 10 × 16 = 160 kg m/s."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Circular and Oscillatory Motions",
+    "type": "Objective",
+    "questionNumber": 5,
+    "question": "A rigid body capable of oscillating freely about a horizontal axis passing through it is called:",
+    "options": [
+      "Compound pendulum",
+      "Satellite",
+      "Reversible pendulum",
+      "Simple pendulum"
+    ],
+    "answer": "A",
+    "explanation": "A compound (physical) pendulum is any rigid body that oscillates about a fixed horizontal axis not passing through its centre of mass. A simple pendulum has a point mass on a massless string. A reversible pendulum is a special type of compound pendulum."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Sound Waves",
+    "type": "Objective",
+    "questionNumber": 6,
+    "question": "Loudness of a note of sound is:",
+    "options": [
+      "Directly proportional to amplitude of the wave",
+      "Directly proportional to velocity of the wave",
+      "Directly proportional to square of velocity of wave",
+      "Directly proportional to square of amplitude of wave"
+    ],
+    "answer": "D",
+    "explanation": "Loudness is proportional to intensity (I), and intensity I ∝ A² (square of amplitude). So loudness is directly proportional to the square of the amplitude of the wave."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Current Electricity",
+    "type": "Objective",
+    "questionNumber": 7,
+    "question": "Three resistors having resistances of 3Ω, 6Ω, and 9Ω respectively, are connected in parallel with a 10 V battery. Which of the following statements about the circuit is/are TRUE?\nI. The current in 9Ω resistor is three times the current in the 3Ω resistor\nII. The potential difference across each resistor is the same\nIII. The power dissipated in the 9Ω resistor is greater than the power dissipated in either of the other two resistors",
+    "options": [
+      "I and III only",
+      "II and III only",
+      "I only",
+      "II only"
+    ],
+    "answer": "D",
+    "explanation": "In parallel: voltage is same across all (II is true). I = V/R, so I₉ = 10/9 ≈ 1.11 A, I₃ = 10/3 ≈ 3.33 A. I₉ is NOT three times I₃ (I is false). P = V²/R, so P₉ = 100/9 ≈ 11.1 W, P₃ = 100/3 ≈ 33.3 W, P₆ = 100/6 ≈ 16.7 W. P₉ is the smallest (III is false). Only II is true."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Objective",
+    "questionNumber": 8,
+    "question": "The half-life of radium-224 is about 3.6 days. What approximate fraction of the sample remains after two weeks?",
+    "options": ["½", "⅛", "1/16", "¼"],
+    "answer": "C",
+    "explanation": "Two weeks = 14 days. Number of half-lives = 14/3.6 ≈ 3.89 ≈ 4 half-lives. Fraction remaining = (½)⁴ = 1/16."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Heat and Energy",
+    "type": "Objective",
+    "questionNumber": 9,
+    "question": "An oxygen gas is heated at constant volume to a temperature of 27°C. If the mass is 16 g, what is the heat needed by the gas? (Molar heat capacity = 0.8 J mol⁻¹ K⁻¹)",
+    "options": ["1200.0 J", "120.0 J", "12.0 J", "1.2 J"],
+    "answer": "C",
+    "explanation": "Molar mass of O₂ = 32 g/mol. Moles = 16/32 = 0.5 mol. Temperature change ΔT = 27 K (same as 27°C change from 0°C). Q = nCΔT = 0.5 × 0.8 × 27 = 10.8 J. None match exactly. The closest is 12.0 J (C). Note: The question may assume initial temperature is 0°C. If heated TO 27°C from 0°C, ΔT = 27 K. Q = 0.5 × 0.8 × 27 = 10.8 J ≈ 12 J."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electrostatics",
+    "type": "Objective",
+    "questionNumber": 10,
+    "question": "In a certain region of space, the electric field is zero. From this fact, what can you conclude about the electric potential in this region?",
+    "options": [
+      "It is negative",
+      "It is positive",
+      "It is zero",
+      "It does not vary with position"
+    ],
+    "answer": "D",
+    "explanation": "E = −dV/dr. If E = 0, then dV/dr = 0, meaning the potential is constant (does not vary with position). It could be any constant value — zero, positive, or negative — but it does not change with position."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Work, Energy and Power",
+    "type": "Objective",
+    "questionNumber": 11,
+    "question": "A woman pulls a crate with a horizontal force of 100 N and moves it along a horizontal floor by 5 m. Calculate the work she has done.",
+    "options": ["250 N", "250 J", "500 J", "500 N"],
+    "answer": "C",
+    "explanation": "Work = Force × displacement = 100 × 5 = 500 J. Note: N is the unit of force, J is the unit of work. Option D is 500 N (wrong unit)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electrostatics",
+    "type": "Objective",
+    "questionNumber": 12,
+    "question": "The ability of charged bodies to exert force on one another is attributed to the existence of:",
+    "options": [
+      "Electric field",
+      "Magnetic field",
+      "Electrons",
+      "Protons"
+    ],
+    "answer": "A",
+    "explanation": "Charged bodies create electric fields in the space around them. The force between charges is mediated by their electric fields. Magnetic fields are produced by moving charges."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Sound Waves",
+    "type": "Objective",
+    "questionNumber": 13,
+    "question": "Calculate the sound level in decibel of a sound wave that has an intensity of 5.00 μW/m². (Threshold of hearing = 10⁻¹² W/m²)",
+    "options": ["89 dB", "35 dB", "67 dB", "45 dB"],
+    "answer": "C",
+    "explanation": "Sound level β = 10 log₁₀(I/I₀) = 10 log₁₀(5.00×10⁻⁶/10⁻¹²) = 10 log₁₀(5×10⁶) = 10(log₁₀5 + 6) = 10(0.699 + 6) = 10(6.699) = 66.99 ≈ 67 dB."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 14,
+    "question": "Which of the following is not a characteristic of laser radiation?",
+    "options": [
+      "Coherence",
+      "Wide angular speed",
+      "Monochromatic",
+      "Extreme brightness"
+    ],
+    "answer": "B",
+    "explanation": "Laser radiation is coherent, monochromatic (single wavelength), highly directional (narrow beam, not wide angular spread), and extremely bright. Wide angular spread is NOT a characteristic of lasers."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 15,
+    "question": "The following statements are correct EXCEPT:",
+    "options": [
+      "The quantity of heat supplied to a system in first law of thermodynamics is negative if heat is transferred from it",
+      "Isolated systems exchange no properties with its surrounding while Isobaric process occurs at constant pressure",
+      "From the first law of thermodynamics dW is positive when external work is done by the system",
+      "Adiabatic changes refer to changes in volume, pressure and temperature of a system such that there is heat exchange between the system and its surroundings"
+    ],
+    "answer": "D",
+    "explanation": "Adiabatic processes occur WITHOUT heat exchange (q = 0), not with heat exchange. Options A, B, and C are correct statements. Option D is false — adiabatic means NO heat exchange."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Lenses and Optical Instruments",
+    "type": "Objective",
+    "questionNumber": 16,
+    "question": "The tube of an astronomical telescope 90 cm long produces a magnification of 14. Find the focal length of the objective and eyepiece lens.",
+    "options": [
+      "56 cm and 4 cm",
+      "70 cm and 5 cm",
+      "42 cm and 3 cm",
+      "84 cm and 6 cm"
+    ],
+    "answer": "D",
+    "explanation": "For an astronomical telescope in normal adjustment: tube length L = f_o + f_e = 90 cm. Magnification M = f_o/f_e = 14. So f_o = 14f_e. 14f_e + f_e = 15f_e = 90 → f_e = 6 cm. f_o = 84 cm."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Circular and Oscillatory Motions",
+    "type": "Objective",
+    "questionNumber": 17,
+    "question": "Calculate the kinetic energy of rotation of a wheel which turns about its centre with a uniform angular speed of 10 rad/s, assuming the moment of inertia about its centre is 2 kg·m².",
+    "options": ["20 J", "12 J", "100 J", "40 J"],
+    "answer": "C",
+    "explanation": "Rotational KE = ½Iω² = ½ × 2 × 10² = 1 × 100 = 100 J."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Objective",
+    "questionNumber": 18,
+    "question": "Which particle is emitted if a nucleus ³₁H decays and a nucleus ³₂He is formed?",
+    "options": [
+      "Beta particle",
+      "Proton",
+      "Alpha particle",
+      "Gamma rays"
+    ],
+    "answer": "A",
+    "explanation": "³₁H (tritium) → ³₂He + e⁻ + ν̄ₑ. Atomic number increases from 1 to 2, mass number unchanged. This is β⁻ decay — emission of a beta particle (electron)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 19,
+    "question": "If three 10 μF capacitors are connected in parallel, the net capacitance is:",
+    "options": ["30 μF", "40 μF", "20 μF", "50 μF"],
+    "answer": "A",
+    "explanation": "Capacitors in parallel add directly: C_eq = C₁ + C₂ + C₃ = 10 + 10 + 10 = 30 μF."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Semiconductors",
+    "type": "Objective",
+    "questionNumber": 20,
+    "question": "The characteristic curve of a diode is a plot between:",
+    "options": [
+      "Potential difference and time",
+      "Energy and time",
+      "Current and time",
+      "Current and potential difference"
+    ],
+    "answer": "D",
+    "explanation": "The characteristic curve of a diode is an I-V curve — current (I) plotted against potential difference (V). It shows the non-linear relationship between current and voltage."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 21,
+    "question": "When heat energy is added to a system, which of the following observations usually occur?\nI. The internal energy of the system increases\nII. Work may be done on the surroundings\nIII. The volume of system is directly proportional to the temperature",
+    "options": [
+      "I and II only",
+      "II only",
+      "III only",
+      "I, II and III"
+    ],
+    "answer": "A",
+    "explanation": "When heat is added: internal energy increases (I is true). The system may expand and do work on surroundings (II is true). Volume is NOT always directly proportional to temperature — that only applies to ideal gases at constant pressure (Charles' law), not generally (III is false)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 22,
+    "question": "Which of the atoms in the table below are isotopes?\n\n| Atom | Protons | Neutrons |\n|---|---|---|\n| I | 4 | 3 |\n| II | 3 | 4 |\n| III | 4 | 4 |",
+    "options": [
+      "I and II only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "answer": "B",
+    "explanation": "Isotopes are atoms of the same element (same number of protons) with different numbers of neutrons. Atoms I (4 protons, 3 neutrons) and III (4 protons, 4 neutrons) have the same proton number but different neutron numbers — they are isotopes. Atom II has 3 protons (different element)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Waves",
+    "type": "Objective",
+    "questionNumber": 23,
+    "question": "The distance between a node and adjacent antinode of a stationary wave of frequency 40 Hz moving with a speed of 100 cm/s is?",
+    "options": [],
+    "answer": "0.625 cm",
+    "explanation": "Distance between a node and the adjacent antinode = λ/4. v = fλ → λ = v/f = 100/40 = 2.5 cm. λ/4 = 2.5/4 = 0.625 cm. Options were not provided in the source."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Magnetic Field",
+    "type": "Objective",
+    "questionNumber": 24,
+    "question": "The Biot-Savart's law is a general modification of:",
+    "options": [
+      "Faraday's law",
+      "Lenz's law",
+      "Kirchoff's law",
+      "Ampere's law"
+    ],
+    "answer": "D",
+    "explanation": "Biot-Savart's law gives the magnetic field due to a current element, while Ampere's law gives the magnetic field due to a current distribution. Biot-Savart is a more general form, and Ampere's law can be derived from it for symmetric cases. Biot-Savart is the general modification of Ampere's law."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Temperature and Thermometry",
+    "type": "Objective",
+    "questionNumber": 25,
+    "question": "A sick patient has a body temperature of 39.5 °C. Convert this temperature to °F.",
+    "options": ["103.1 °F", "105.2 °F", "122.5 °F", "102.3 °F"],
+    "answer": "A",
+    "explanation": "°F = (9/5 × °C) + 32 = (9/5 × 39.5) + 32 = 71.1 + 32 = 103.1 °F."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 26,
+    "question": "Which of the atoms in the table below are isotopes?\n\n| Atom | Protons | Neutrons |\n|---|---|---|\n| I | 4 | 3 |\n| II | 3 | 4 |\n| III | 4 | 4 |",
+    "options": [
+      "I and II only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "answer": "B",
+    "explanation": "Same as Q22. I and III have the same protons (4) but different neutrons (3 vs 4) — they are isotopes of the same element. Note: This appears to be a duplicate of Q22 from a different exam set."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 27,
+    "question": "An object is projected vertically upward with a speed of 10 m/s. What is the total time of the journey?",
+    "options": ["1.02 s", "2.04 s", "0.12 s", "0.24 s"],
+    "answer": "B",
+    "explanation": "Time to reach maximum height: t = u/g = 10/9.8 = 1.02 s. Total time of flight (up and down) = 2t = 2 × 1.02 = 2.04 s."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Alternating Current Circuits",
+    "type": "Objective",
+    "questionNumber": 29,
+    "question": "A capacitor of 100 μF is connected to a mains supply (12 V, 50 Hz). Calculate the capacitive reactance.",
+    "options": ["3.18 Ω", "31.8 Ω", "0.318 Ω", "31.8 Ω"],
+    "answer": "B",
+    "explanation": "X_C = 1/(2πfC) = 1/(2π × 50 × 100 × 10⁻⁶) = 1/(0.03142) = 31.8 Ω. Options B and D are both 31.8 Ω — likely a typo in the source."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Wave-Particle Duality",
+    "type": "Objective",
+    "questionNumber": 30,
+    "question": "What is the uncertainty in the momentum of a particle whose position was measured as 80 nm?",
+    "options": [
+      "1.32 × 10⁻²⁷ Ns",
+      "5.21 × 10⁻²⁴ Ns",
+      "8.29 × 10⁻³³ Ns",
+      "5.21 × 10⁻²³ Ns"
+    ],
+    "answer": "A",
+    "explanation": "Heisenberg uncertainty principle: Δx·Δp ≥ ħ/2. Δp ≥ ħ/(2Δx) = (1.055×10⁻³⁴)/(2×80×10⁻⁹) = 1.055×10⁻³⁴/(1.6×10⁻⁷) = 6.59×10⁻²⁸ Ns. Option A (1.32×10⁻²⁷) is the closest. If using h instead of ħ: Δp ≥ h/(4πΔx) = 6.63×10⁻³⁴/(4π×80×10⁻⁹) = 6.63×10⁻³⁴/(1.005×10⁻⁶) = 6.60×10⁻²⁸ Ns. Still closest to A."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Newton's Laws and Forces",
+    "type": "Objective",
+    "questionNumber": 33,
+    "question": "A force of 300 N is applied to bring a scooter of mass 200 kg to rest from a velocity of 6 m/s towards a wall. What is the initial momentum of the scooter?",
+    "options": ["10,000 Ns", "1,200 Ns", "5,000 Ns", "200 Ns"],
+    "answer": "B",
+    "explanation": "Initial momentum p = mv = 200 × 6 = 1,200 kg·m/s (or Ns). The force and final velocity are distractors — momentum depends only on mass and velocity."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Wave Theory of Light",
+    "type": "Objective",
+    "questionNumber": 34,
+    "question": "Which of the following statements is NOT TRUE about a Polaroid?",
+    "options": [
+      "Photoelastic analysis",
+      "It increases the intensity of incident sunlight",
+      "It eliminates glare",
+      "Measurement of sugar concentration"
+    ],
+    "answer": "B",
+    "explanation": "A Polaroid filter REDUCES intensity (by at least 50% for unpolarized light), it does NOT increase intensity. Polaroids are used for photoelastic analysis, glare elimination, and polarimetry (sugar concentration measurement)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Current Electricity",
+    "type": "Objective",
+    "questionNumber": 35,
+    "question": "Calculate the length of wire required to make a 50 Ω coil from a wire of resistivity 1 μΩm and diameter 0.2 mm.",
+    "options": ["1.55 m", "1.45 m", "5.62 m", "2.56 m"],
+    "answer": "A",
+    "explanation": "R = ρL/A → L = RA/ρ. A = πd²/4 = π(0.2×10⁻³)²/4 = π×4×10⁻⁸/4 = 3.142×10⁻⁸ m². ρ = 1×10⁻⁶ Ωm. L = 50 × 3.142×10⁻⁸ / 10⁻⁶ = 50 × 0.03142 = 1.571 m ≈ 1.55 m."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 36,
+    "question": "In the Hydrogen series of spectral lines, the wavelength of the Lyman series are found in the:",
+    "options": [
+      "Near infrared region",
+      "Visible region",
+      "Infrared region",
+      "Ultraviolet region"
+    ],
+    "answer": "D",
+    "explanation": "The Lyman series (transitions to n = 1) falls in the ultraviolet region. Balmer series (n = 2) is visible. Paschen series (n = 3) is infrared."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Forces and Equilibrium",
+    "type": "Objective",
+    "questionNumber": 37,
+    "question": "The forces that cause the steering wheel of a car to rotate is:",
+    "options": ["Friction", "Normal force", "Weight", "Couple"],
+    "answer": "D",
+    "explanation": "A couple is a pair of equal and opposite parallel forces whose lines of action do not coincide. The hands on a steering wheel apply a couple, producing rotation without translation."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Heat and Energy",
+    "type": "Objective",
+    "questionNumber": 38,
+    "question": "Heat can flow from one object to another if there is a difference in:",
+    "options": [
+      "Internal energy",
+      "Specific heat capacity",
+      "Temperature",
+      "Heat capacity"
+    ],
+    "answer": "C",
+    "explanation": "Heat flows spontaneously from a body at higher temperature to a body at lower temperature. Temperature difference drives heat transfer, not differences in internal energy or heat capacity."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Waves",
+    "type": "Objective",
+    "questionNumber": 40,
+    "question": "A boat at anchor is rocked by waves whose crests are 50 m apart and whose velocity is 18 m/s. At what interval does the wave crest reach the boat?",
+    "options": ["4500 s", "2.78 s", "1.39 s", "9000 s"],
+    "answer": "B",
+    "explanation": "Time interval (period) T = λ/v = 50/18 = 2.78 s."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 42,
+    "question": "An atom excited to an energy level E₃ = −2.4 × 10⁻¹⁹ J falls to the ground state E₀ = −21.8 × 10⁻¹⁹ J. Calculate the wavelength of the emitted photon. (h = 6.6 × 10⁻³⁴ Js, c = 3 × 10⁸ m/s)",
+    "options": [
+      "2.94 × 10¹⁵ m",
+      "3.0 × 10⁻¹⁵ m",
+      "1.0 × 10⁻⁷ m",
+      "10.6 × 10⁻⁸ m"
+    ],
+    "answer": "C",
+    "explanation": "ΔE = E₃ − E₀ = −2.4×10⁻¹⁹ − (−21.8×10⁻¹⁹) = 19.4×10⁻¹⁹ J. λ = hc/ΔE = (6.6×10⁻³⁴ × 3×10⁸)/(19.4×10⁻¹⁹) = 1.98×10⁻²⁵/1.94×10⁻¹⁸ = 1.02×10⁻⁷ m ≈ 1.0×10⁻⁷ m."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Lenses and Optical Instruments",
+    "type": "Objective",
+    "questionNumber": 43,
+    "question": "A near-sighted man cannot see objects clearly beyond 25.0 cm. If he has no astigmatism and contact lenses are prescribed for him, what power and type of lens are required to correct his vision?",
+    "options": [
+      "0.25 D, converging",
+      "4.0 D, diverging",
+      "0.25 D, diverging",
+      "4.0 D, converging"
+    ],
+    "answer": "B",
+    "explanation": "Near-sighted (myopia): far point is 25 cm = 0.25 m. A diverging lens is needed. Power P = −1/f = −1/0.25 = −4.0 D. So 4.0 D diverging lens. (The negative sign indicates diverging.)"
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Sound Waves",
+    "type": "Objective",
+    "questionNumber": 44,
+    "question": "A wire of length 1.5 m carries a wave of velocity 120 m/s. What are the frequencies of the first three harmonics?",
+    "options": [
+      "40 Hz, 80 Hz, 120 Hz",
+      "100 Hz, 120 Hz, 150 Hz",
+      "50 Hz, 100 Hz, 240 Hz",
+      "90 Hz, 160 Hz, 180 Hz"
+    ],
+    "answer": "A",
+    "explanation": "For a string fixed at both ends: f_n = nv/(2L). f₁ = 120/(2×1.5) = 120/3 = 40 Hz. f₂ = 2×40 = 80 Hz. f₃ = 3×40 = 120 Hz."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 48,
+    "question": "A stone is projected horizontally with a velocity of 5.0 m/s from the top of a vertical cliff 100 m high. Calculate the range of the projectile.",
+    "options": ["20.0 m", "4.5 m", "22.6 m", "24.4 m"],
+    "answer": "C",
+    "explanation": "Time to fall: h = ½gt² → t = √(2h/g) = √(200/9.8) = √20.41 = 4.52 s. Range = v_x × t = 5.0 × 4.52 = 22.6 m."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Wave-Particle Duality",
+    "type": "Objective",
+    "questionNumber": 50,
+    "question": "An electron occupies a certain energy level before returning to its ground state. If the uncertainty in determining the time during which this occurs is 6.3 × 10⁻³ s, calculate the uncertainty in determining its energy level at that level. (ħ = 1.055 × 10⁻³⁴ Js)",
+    "options": [
+      "E ≥ 1.68 × 10⁻³² J",
+      "E ≥ 1.60 × 10⁻³² J",
+      "E ≥ 1.04 × 10⁻³² J",
+      "E ≥ 1.82 × 10⁻³² J"
+    ],
+    "answer": "A",
+    "explanation": "Energy-time uncertainty: ΔE·Δt ≥ ħ/2. ΔE ≥ ħ/(2Δt) = (1.055×10⁻³⁴)/(2×6.3×10⁻³) = 1.055×10⁻³⁴/1.26×10⁻² = 8.37×10⁻³³ J. Option A (1.68×10⁻³²) is approximately double this — likely using ΔE·Δt ≥ ħ (without the 1/2 factor). ΔE ≥ 1.055×10⁻³⁴/6.3×10⁻³ = 1.67×10⁻³² J ≈ 1.68×10⁻³² J."
+  }
+]

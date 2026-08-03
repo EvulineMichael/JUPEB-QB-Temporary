@@ -66,8 +66,8 @@
     "questionNumber": 6,
     "question": "A car travels at a uniform speed through a level circular curve on the road. Which of the following correctly describes the magnitude of the acceleration, velocity and force acting on the car?",
     "options": ["Constant, changing, changing", "Constant, constant, constant", "Constant, changing, constant", "Changing, changing, changing"],
-    "answer": "A",
-    "explanation": "Speed constant but direction changes, so velocity changes. Centripetal acceleration constant in magnitude (v²/r). Force = ma, also constant in magnitude but direction changes. Acceleration magnitude constant, velocity magnitude constant? Wait: Speed constant, so velocity magnitude constant but direction changes. Acceleration magnitude constant (centripetal). Force magnitude constant. So: acceleration constant, velocity changing (direction), force constant? Actually force magnitude constant. Option A says acceleration constant, velocity changing, force changing. Force magnitude constant but direction changes, so technically force is changing (vector). Option A is correct."
+    "answer": "C",
+    "explanation": "Speed is constant, but the direction of motion changes, so the velocity changes. The magnitudes of the centripetal acceleration (v²/r) and centripetal force (mv²/r) remain constant because the speed and radius are constant. Therefore: acceleration – constant, velocity – changing, force – constant. Hence, Option C."
   },
   {
     "subject": "Physics",
@@ -154,8 +154,8 @@
     "questionNumber": 14,
     "question": "The current through a resistor in an a.c. circuit is given as I = 2 sin ωt. Determine the d.c. equivalent of the current.",
     "options": ["1/√2 A", "2√2 A", "2 A", "√2 A"],
-    "answer": "A",
-    "explanation": "DC equivalent = RMS value. For I = I₀ sin ωt, I_rms = I₀/√2 = 2/√2 = √2 A. Option D is √2 A."
+    "answer": "D",
+    "explanation": "DC equivalent = RMS value. For I = I₀ sin ωt, I_rms = I₀/√2 = 2/√2 = √2 A."
   },
   {
     "subject": "Physics",
@@ -179,17 +179,17 @@
     "answer": "D",
     "explanation": "In normal adjustment, the distance between objective and eyepiece = f_o + f_e."
   },
-  {
-    "subject": "Physics",
-    "year": 2024,
-    "category": "Geometrical Optics",
-    "type": "Objective",
-    "questionNumber": 17,
-    "question": "An object is placed at a distance of 15 cm from a convex mirror of radius of curvature 30 cm. The virtual image produced is located",
-    "options": ["7.5 cm away from the mirror", "0.0 cm away from the mirror", "10.0 cm away from the mirror", "30.0 cm away from the mirror"],
-    "answer": "A",
-    "explanation": "f = R/2 = 15 cm (positive for convex mirror? Actually convex mirror has negative focal length). Using mirror formula: 1/f = 1/u + 1/v. f = -15 cm, u = -15 cm (real object). 1/v = 1/f - 1/u = -1/15 - (-1/15) = 0 → v = ∞. Not matching. For convex mirror, 1/f = 1/u + 1/v with f positive? Standard: f = R/2 = 15 cm for convex mirror (positive). Then 1/15 = 1/15 + 1/v → 1/v = 0 → v = ∞. Not in options. If using sign convention: u = -15, f = +15? That gives v = +7.5 cm. Option A is 7.5 cm."
-  },
+{
+  "subject": "Physics",
+  "year": 2024,
+  "category": "Geometrical Optics",
+  "type": "Objective",
+  "questionNumber": 17,
+  "question": "An object is placed at a distance of 15 cm from a convex mirror of radius of curvature 30 cm. The virtual image produced is located",
+  "options": ["7.5 cm away from the mirror", "0.0 cm away from the mirror", "10.0 cm away from the mirror", "30.0 cm away from the mirror"],
+  "answer": "A",
+  "explanation": "For a convex mirror, focal length f = R/2 = 30/2 = +15 cm (positive by sign convention). Object distance u = −15 cm (real object). Using the mirror formula 1/f = 1/u + 1/v: 1/15 = 1/(−15) + 1/v → 1/v = 1/15 + 1/15 = 2/15 → v = +7.5 cm. The positive sign indicates a virtual image located 7.5 cm behind the mirror."
+},
   {
     "subject": "Physics",
     "year": 2024,
@@ -297,8 +297,8 @@
     "questionNumber": 27,
     "question": "A galvanometer has a resistance of 4Ω. By using a shunt wire of resistance 0.04Ω, the galvanometer could be converted to an ammeter capable of reading 2.5 A. What is the current through the galvanometer?",
     "options": ["2 mA", "10 mA", "20 mA", "25 mA"],
-    "answer": "C",
-    "explanation": "I_g = I × (R_shunt)/(R_g + R_shunt) = 2.5 × (0.04)/(4.04) = 2.5 × 0.0099 = 0.02475 A = 24.75 mA ≈ 25 mA. Option D is 25 mA."
+    "answer": "D",
+    "explanation": "I_g = I × (R_shunt)/(R_g + R_shunt) = 2.5 × (0.04)/(4.04) = 2.5 × 0.0099 = 0.02475 A = 24.75 mA ≈ 25 mA."
   },
   {
     "subject": "Physics",

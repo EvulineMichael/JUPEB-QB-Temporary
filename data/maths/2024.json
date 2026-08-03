@@ -29,8 +29,8 @@
     "questionNumber": 3,
     "question": "Given two numbers Z₁ = 2(cos35° + i sin35°) and Z₂ = 5(cos25° + i sin25°), find Re(Z₁Z₂).",
     "options": ["10", "5", "60", "20"],
-    "answer": "A",
-    "explanation": "Z₁Z₂ = 2×5(cos(35+25)° + i sin(35+25)°) = 10(cos60° + i sin60°) = 10(1/2 + i√3/2) = 5 + 5i√3. Real part = 5. Option B is 5."
+    "answer": "B",
+    "explanation": "Z₁Z₂ = 2×5(cos(35+25)° + i sin(35+25)°) = 10(cos60° + i sin60°) = 10(1/2 + i√3/2) = 5 + 5i√3. Real part = 5."
   },
   {
     "subject": "Mathematics",
@@ -416,8 +416,8 @@
     "questionNumber": 38,
     "question": "In a youth club with 94 members, 60 like modern music while 50 like traditional music. The number of members who like both modern and traditional music is three times the number of members who do not like any type of music. How many members like only one type of music?",
     "options": ["86", "62", "8", "24"],
-    "answer": "A",
-    "explanation": "Let x = like neither, then both = 3x. Total: 60+50-3x+x=94 → 110-2x=94 → 2x=16 → x=8, both=24. Only modern = 60-24=36, only traditional = 50-24=26. Only one type = 36+26=62. Option B is 62."
+    "answer": "B",
+    "explanation": "Let x = like neither, then both = 3x. Total: 60+50-3x+x=94 → 110-2x=94 → 2x=16 → x=8, both=24. Only modern = 60-24=36, only traditional = 50-24=26. Only one type = 36+26=62."
   },
   {
     "subject": "Mathematics",

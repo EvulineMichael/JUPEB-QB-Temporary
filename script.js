@@ -12,13 +12,23 @@ let allSubjectData = {
     chemistry: [],
     physics: [],
     maths: [],
-    biology: []
+    biology: [],
+    economics: [],
+    government: [],
+    crs: [],
+    irs: [],
+    literature: []
 };
 let allSubjectYears = {
     chemistry: [],
     physics: [],
     maths: [],
-    biology: []
+    biology: [],
+    economics: [],
+    government: [],
+    crs: [],
+    irs: [],
+    literature: []
 };
 
 // ===== THEME =====
@@ -136,7 +146,7 @@ const courseStructure = {
         "MAT 001 - Pure Mathematics": [
             "Real Numbers", "Set Theory", "Mappings", "Quadratic Equations", "Polynomials",
             "Partial Fractions", "Binomial Theorem", "Logarithms", "Matrices", "Inequalities",
-            "Trigonometry", "Coordinate Geometry", "Complex Numbers"
+            "Trigonometry", "Coordinate Geometry", "Complex Numbers", "Sequences and Series"
         ],
         "MAT 002 - Calculus": [
             "Functions", "Limits and Continuity", "Differentiation", "Applications of Differentiation",
@@ -156,6 +166,134 @@ const courseStructure = {
             "Consumer and Producer Surplus", "Optimization", "Linear Programming"
         ]
     },
+    economics: {
+    "ECN 001 - Principles of Economics I": [
+        "Introduction to Economics",
+        "Basic Economic Principles",
+        "Tools and Methods of Economic Analysis",
+        "The Price System",
+        "Theory of Consumer Behavior",
+        "Theory of the Firm",
+        "Market Structure",
+        "Theory of Income Distribution",
+        "Government Intervention"
+    ],
+    "ECN 002 - Principles of Economics II": [
+        "Circular Flow of Income",
+        "National Income Accounting",
+        "Theory of National Income Determination",
+        "Money and Banking",
+        "Inflation and Unemployment",
+        "Public Finance"
+    ],
+    "ECN 003 - Applied Economics I": [
+        "Economic Structure of West Africa",
+        "Growth and Development",
+        "Population",
+        "International Trade"
+    ],
+    "ECN 004 - Applied Economics II": [
+        "Measurement and Application in Macroeconomics",
+        "Applied Issues in Labour Economics",
+        "Stabilization Policies in Developing Countries",
+        "International Economic Institutions"
+    ]
+},
+crs: {
+    "CRS 001 - Old Testament Studies": [
+        "Formation and Composition of the Old Testament",
+        "Mosaic Authorship of the Pentateuch",
+        "The Rise of Monarchy in Israel",
+        "The Divided Kingdoms and the Exiles",
+        "The Rise of Prophecy in Israel"
+    ],
+    "CRS 002 - New Testament Studies": [
+        "Historical Background of the New Testament",
+        "The Synopsis, Materials and Canonization of the New Testament",
+        "The Synoptic Gospels and the Synoptic Problem",
+        "Modern Criticism of the Gospel",
+        "Literature and Theology of the Synoptic Gospels"
+    ],
+    "CRS 003 - History of Christianity in West Africa": [
+        "Previous Attempts at Christianizing Africa",
+        "Establishing Christianity in Sierra Leone",
+        "The Planting of Christianity in the Gold Coast (Ghana)",
+        "The Planting of Christianity in Nigeria",
+        "The Rise of the African Independent Churches",
+        "Pentecostalism in Nigeria",
+        "Proliferation of Churches in Nigeria"
+    ],
+    "CRS 004 - Religion and Society": [
+        "Relationship Between Religion and Society",
+        "Sociological Theories of Religion",
+        "Measures of Religion",
+        "Functions of Religion",
+        "Religion, Peace and Conflict Resolution",
+        "Religious Personality and Human Values",
+        "Christianity Response to Contemporary Issues"
+    ]
+},
+literature: {
+    "LIT 001 - Introduction to Drama": [
+        "Introduction",
+        "The Classical Tradition",
+        "European Drama (The Renaissance Tradition)",
+        "European Drama (The Modern Tradition)",
+        "American Drama (The Modern Tradition)",
+        "African Drama (The Modern Tradition)"
+    ],
+    "LIT 002 - Prose Fiction": [
+        "Introduction",
+        "The European Prose Tradition",
+        "African Prose (Modern African Novel)"
+    ],
+    "LIT 003 - Introduction to Poetry": [
+        "Introduction",
+        "The Classical Tradition",
+        "European Poetry (The Medieval and Renaissance Traditions)",
+        "European Poetry (19th and 20th Centuries)",
+        "American Poetry (The Modern Tradition)",
+        "African Poetry (The Modern Tradition)"
+    ],
+    "LIT 004 - Unseen Prose and Poetry": [
+        "Unseen Prose and Poetry"
+    ]
+},
+government: {
+    "GOV 001 - Elements of Government": [
+        "Nature of Government and Politics",
+        "Basic Concepts of Government",
+        "The State, Structure and Types of Government",
+        "Constitution and Constitutionalism",
+        "Governance and Citizenship"
+    ],
+    "GOV 002 - Fundamentals of Government": [
+        "Political Ideas and Thoughts",
+        "Political Parties, Party System and Pressure Groups",
+        "Public Opinion and Propaganda",
+        "Elections and Electoral System",
+        "Political and Social Change",
+        "Public Administration",
+        "International Relations"
+    ],
+    "GOV 003 - Nigerian Government and Politics": [
+        "Pre-Colonial Systems of Government in Nigeria",
+        "Colonial Administration in Nigeria",
+        "Development of Political Parties in Nigeria",
+        "Elections and Electoral Process in Nigeria",
+        "Major Political Crises in Nigeria",
+        "Reasons for Military Rule of Military Regimes",
+        "Nigerian Foreign Policy"
+    ],
+    "GOV 004 - African Government and Politics": [
+        "Africa Before European Invasion and Colonial Conquest",
+        "Colonial Systems of Administration in Africa",
+        "Constitutional Development of Selected West African Countries",
+        "The Nationalist Movement in West Africa",
+        "Military Intervention in Africa",
+        "Democratization and Political Process in Africa"
+    ]
+},
     biology: {
         "BIO 001 - General Biology": [
             "Origin of Living Things",
@@ -203,7 +341,56 @@ const courseStructure = {
             "Sense Organ",
             "Endocrine System"
         ]
-    }
+    },
+    irs: {
+    "ISS 001 - History of Islam": [
+        "An Appraisal of the Jahiliyyah Period and the Significance of the Islamic Reforms",
+        "The Biography of Muhammad",
+        "Life and Achievements of the Khulafa Rashidūn",
+        "An Overview of the Umayyad and Abbasid Dynasties",
+        "Life and Achievements of 'Umar ibn Abdul Aziz",
+        "Life and Achievements of Hārūn ar-Rāshid",
+        "Impact of the Spread of Islam to West Africa",
+        "The Hausa-Fulani Jihād",
+        "The Kanem-Bornu Empire",
+        "Muslim-Non-Muslim Relations"
+    ],
+    "ISS 002 - Tawhid & Ibadat": [
+        "Definition and Types of Tawhid",
+        "Types and Implications of Shirk",
+        "Nature and Implication of Engaging in Different Forms of Shirk",
+        "The Islamic Concept of Ibadah",
+        "Forms and Purposes of Taharah",
+        "The Observance, Types, and Values of Salāt",
+        "The Regulations Governing Zakat and Sadaqah",
+        "The Regulations Governing Sawm",
+        "Types of Fasts and the Significance of Fasting",
+        "The Conditions, Performance, and Performance of Hajj and Umrah",
+        "Islamic Marriage and Divorce and Comparison with Marriage and Divorce Practices in Other Cultures"
+    ],
+    "ISS 003 - Qur'anic Studies": [
+        "Analysis of the Names and Attributes of the Qur'an",
+        "Authenticity of the Qur'an as a Divine Book",
+        "Arrangement and Means of Preserving the Qur'anic Text",
+        "The Emergence of ar-Rasm al-'Uthmānī",
+        "The Distinction between the Makki and Madani Suwar",
+        "Asbāb an-Nuzūl and an-Nāsikh wal-Mansūkh",
+        "Ethics of Interpreting the Qur'an",
+        "A Study of the Text, Translation, and Interpretation of the Juz' 'Amma"
+    ],
+    "ISS 004 - Introduction to the Study of Hadith": [
+        "Definition and Values of Hadith",
+        "The Relationship between Hadith and Sunnah",
+        "Types of Hadith (Nabawi and Qudsi)",
+        "Basic Form of the Hadith (Isnād and Matn)",
+        "Determining the Authenticity of Hadith",
+        "The Ruwāt and the Muhaddithūn",
+        "The Six Standard Works and Biographies of Compilers",
+        "The Mu'jam of at-Tabarānī and Jāmi' of Ibn 'Athīr",
+        "Textual Analyses of an-Nawawī's Collection",
+        "A Critical Appraisal of Sahīh al-Bukhārī"
+    ]
+}
 };
 
 // DOM Elements
@@ -352,23 +539,40 @@ function handleSidebarResponsive() {
 
 // ===== DATA LOADING =====
 async function getAvailableYears(subject) {
-    const possibleYears = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
+    const possibleYears = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
     const availableYears = [];
+    
     for (const year of possibleYears) {
-        try {
-            const response = await fetch(`data/${subject}/${year}.json`, { method: 'HEAD' });
-            if (response.ok) availableYears.push(year);
-        } catch (error) {}
+        // Check for type variants (Type A, Type B, Type C, Type D)
+        let foundAny = false;
+        for (const type of ['A', 'B', 'C', 'D']) {
+            try {
+                const response = await fetch(`data/${subject}/${year}-type${type.toLowerCase()}.json`, { method: 'HEAD' });
+                if (response.ok) {
+                    availableYears.push({ year, paper: `Type ${type}`, label: `${year} Type ${type}` });
+                    foundAny = true;
+                }
+            } catch (error) {}
+        }
+        
+        // If no type files found, try the plain year file
+        if (!foundAny) {
+            try {
+                const response = await fetch(`data/${subject}/${year}.json`, { method: 'HEAD' });
+                if (response.ok) availableYears.push({ year, paper: null, label: String(year) });
+            } catch (error) {}
+        }
     }
+    
     return availableYears;
 }
 
-async function loadQuestions(forceSubject = null) {
+async function loadQuestions(forceSubject = null, callback = null) {
     if (forceSubject) {
         currentSubject = forceSubject;
     }
     
-    const subjects = ['chemistry', 'physics', 'maths', 'biology'];
+  const subjects = ['chemistry', 'physics', 'maths', 'biology', 'economics', 'government', 'crs', 'irs', 'literature'];
     
     for (const subject of subjects) {
         if (allSubjectData[subject].length > 0) continue;
@@ -379,24 +583,33 @@ async function loadQuestions(forceSubject = null) {
         if (availableYears.length === 0) continue;
         
         let allQuestions = [];
-        for (const year of availableYears) {
-            try {
-                const response = await fetch(`data/${subject}/${year}.json`);
+        for (const yr of availableYears) {
+    try {
+        let fileName;
+        if (yr.paper) {
+            const typeLetter = yr.paper.replace('Type ', '').toLowerCase();
+            fileName = `data/${subject}/${yr.year}-type${typeLetter}.json`;
+        } else {
+            fileName = `data/${subject}/${yr.year}.json`;
+        }
+        const response = await fetch(fileName);
                 if (response.ok) {
-                    const yearData = await response.json();
-                    if (Array.isArray(yearData)) {
-                        allQuestions = [...allQuestions, ...yearData];
-                    } else if (yearData.questions && Array.isArray(yearData.questions)) {
-                        allQuestions = [...allQuestions, ...yearData.questions];
-                    }
-                }
-            } catch (error) {
-                console.error(`Error loading ${subject}/${year}.json:`, error);
-            }
+    const yearData = await response.json();
+    if (Array.isArray(yearData)) {
+        const tagged = yearData.map(q => ({ ...q, paper: yr.paper || null }));
+        allQuestions = [...allQuestions, ...tagged];
+    } else if (yearData.questions && Array.isArray(yearData.questions)) {
+        const tagged = yearData.questions.map(q => ({ ...q, paper: yr.paper || null }));
+        allQuestions = [...allQuestions, ...tagged];
+    }
+}
+} catch (error) {
+    console.error(`Error loading ${subject}/${yr.year}${yr.paper ? '-type' + yr.paper.replace('Type ', '').toLowerCase() : ''}.json:`, error);
+}
         }
         
         allSubjectData[subject] = allQuestions;
-        console.log(`Cached ${subject}: ${allQuestions.length} questions from years ${availableYears.join(', ')}`);
+        console.log(`Cached ${subject}: ${allQuestions.length} questions from years ${availableYears.map(y => y.label).join(', ')}`);
     }
     
     questionsData = allSubjectData[currentSubject] || [];
@@ -406,6 +619,9 @@ async function loadQuestions(forceSubject = null) {
     showWelcomeMessage();
     
     autoOpenSidebarOnMobile();
+    
+    // Call callback if provided
+    if (callback) callback();
 }
 
 function getAvailableCategoriesFromJSON() {
@@ -425,11 +641,16 @@ function renderCategories() {
         categoriesList.innerHTML = '<p class="loading">📭 No categories available.</p>';
         return;
     }
-    let subjectDisplay = currentSubject === 'physics' ? 'Physics' : 
+let subjectDisplay = currentSubject === 'physics' ? 'Physics' : 
                      currentSubject === 'maths' ? 'Mathematics' : 
-                     currentSubject === 'biology' ? 'Biology' : 'Chemistry';
+                     currentSubject === 'biology' ? 'Biology' :
+                     currentSubject === 'government' ? 'Government' :
+                     currentSubject === 'economics' ? 'Economics' : 
+                     currentSubject === 'crs' ? 'CRS':
+                     currentSubject === 'irs' ? 'IRS':
+                     currentSubject === 'literature' ? 'Literature': 'Chemistry';
     const yearsLoaded = window.currentSubjectYears || [];
-    sidebarTitle.innerHTML = `📚 ${subjectDisplay} <span style="font-size:0.7rem;font-weight:normal;">(${yearsLoaded.join(', ')})</span>`;
+    sidebarTitle.innerHTML = `📚 ${subjectDisplay} <span style="font-size:0.7rem;font-weight:normal;">(${yearsLoaded.map(y => y.label).join(', ')})</span>`;
 
     let html = '';
     let courseIndex = 0;
@@ -440,8 +661,11 @@ function renderCategories() {
             const hasQuestions = availableCategories.has(topic);
             const questionCount = getQuestionCountForTopic(topic);
             const statusIcon = hasQuestions ? "✅" : "⏳";
-            html += `<button class="topic-btn ${!hasQuestions ? 'no-questions' : ''}" data-topic="${escapeHtml(topic)}" ${!hasQuestions ? 'disabled' : ''}>${statusIcon} <span class="topic-text">📖 ${escapeHtml(topic)} ${hasQuestions ? `(${questionCount})` : '(coming soon)'}</span></button>`;
-        });
+html += `<button class="topic-btn" data-topic="${escapeHtml(topic)}" ${!hasQuestions ? 'disabled' : ''}>
+    ${statusIcon} <span class="topic-text">📖 ${escapeHtml(topic)}</span>
+    ${hasQuestions ? `<span class="question-count">${questionCount}</span>` : ''}
+</button>`;
+    });
         html += `</div></div>`;
         courseIndex++;
     }
@@ -475,111 +699,134 @@ function displayQuestions(topic) {
     const quizTab = document.getElementById('quiz-mode-tab');
     if (quizTab) quizTab.classList.remove('active');
 
-    let filteredQuestions = questionsData.filter(q => q.category === topic);
-    filteredQuestions.sort((a, b) => b.year - a.year);
+    // Show loading state immediately
+    questionsContainer.innerHTML = `
+        <div class="loading-container" style="text-align:center;padding:60px 20px;">
+            <div class="loading-spinner" style="display:inline-block;width:40px;height:40px;border:4px solid var(--border-color);border-top:4px solid var(--tab-active-bg);border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+            <p style="margin-top:16px;color:var(--text-secondary);font-size:1rem;">Loading ${escapeHtml(topic)} questions...</p>
+        </div>
+    `;
 
-    if (filteredQuestions.length === 0) {
-        questionsContainer.innerHTML = `<div class="welcome-message"><h2>📭 No questions found</h2><p>No questions for "${escapeHtml(topic)}" yet.</p></div>`;
-        return;
-    }
+    // Use setTimeout to allow the loading state to render
+    setTimeout(() => {
+        // Use a local copy instead of modifying the global
+        let allQuestions = questionsData.filter(q => q.category === topic);
 
-    const questionsByYear = {};
-    filteredQuestions.forEach(q => {
-        if (!questionsByYear[q.year]) questionsByYear[q.year] = [];
-        questionsByYear[q.year].push(q);
-    });
-    const sortedYears = Object.keys(questionsByYear).sort((a, b) => b - a);
+// Deduplicate: keep only one copy of identical questions
+// Prefer Type A (or first loaded) when duplicates exist
+const seen = new Set();
+allQuestions = allQuestions.filter(q => {
+    const key = q.question.trim().toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+});
+        
+        // SEPARATE Objective and Essay questions
+        const objectiveQuestions = allQuestions.filter(q => q.type === "Objective");
+        const essayQuestions = allQuestions.filter(q => q.type === "Essay");
+        
+        // Sort objective questions by year (newest first) then by question number
+        objectiveQuestions.sort((a, b) => {
+            if (b.year !== a.year) return b.year - a.year;
+            const aNum = parseInt(a.questionNumber) || 0;
+            const bNum = parseInt(b.questionNumber) || 0;
+            return aNum - bNum;
+        });
+        
+        // Sort essay questions by year (newest first) then by question number
+        essayQuestions.sort((a, b) => {
+            if (b.year !== a.year) return b.year - a.year;
+            const aNum = parseInt(a.questionNumber) || 0;
+            const bNum = parseInt(b.questionNumber) || 0;
+            return aNum - bNum;
+        });
 
-    let questionsHtml = `<h2 style="margin-bottom:10px;color:#0d6efd;">📖 ${escapeHtml(topic)}</h2>`;
-    questionsHtml += `<p style="margin-bottom:20px;color:#6c757d;padding-bottom:10px;border-bottom:1px solid #e9ecef;">${filteredQuestions.length} question(s) | 📅 Years: ${sortedYears.join(", ")}</p>`;
+        const totalQuestions = objectiveQuestions.length + essayQuestions.length;
+        
+        if (totalQuestions === 0) {
+            questionsContainer.innerHTML = `<div class="welcome-message"><h2>📭 No questions found</h2><p>No questions for "${escapeHtml(topic)}" yet.</p></div>`;
+            return;
+        }
 
-    let questionIndex = 1;
-    for (const year of sortedYears) {
-        questionsByYear[year].forEach((q) => {
-            const qNumberDisplay = q.questionNumber.toString().padStart(2, '0');
-            questionsHtml += `<div class="question-card" data-question-idx="${questionIndex}">
-                <div class="question-header">
-                    <span class="question-year">📅 ${year}</span>
-                    <span class="question-number-badge">🔢 Q${qNumberDisplay}</span>
-                    <span class="question-type">${q.type === "Objective" ? "🔘 Multiple Choice" : "✍️ Essay"}</span>
-                    ${q.diagramMissing ? '<span class="question-diagram-badge">⚠️ Missing Diagram</span>' : ''}
-                </div>
-                <div class="question-text">${escapeHtml(q.question)}</div>`;
+        // Get unique years for display
+        const allYears = [...new Set(allQuestions.map(q => q.year))].sort((a, b) => b - a);
 
-            if (q.diagramMissing) {
-                questionsHtml += `<div style="background:var(--warning-bg);border-left:4px solid var(--warning-border);padding:12px;margin:12px 0;border-radius:6px;color:var(--warning-text);">⚠️ <strong>Diagram Missing</strong><br>${escapeHtml(q.diagramNote || 'Refer to original paper.')}</div>`;
-            }
+        let questionsHtml = `<h2 style="margin-bottom:10px;color:#0d6efd;">📖 ${escapeHtml(topic)}</h2>`;
+        questionsHtml += `<p style="margin-bottom:20px;color:#6c757d;padding-bottom:10px;border-bottom:1px solid #e9ecef;">${totalQuestions} question(s) | 📅 Years: ${allYears.join(", ")}</p>`;
 
-            if (q.type === "Objective" && q.options && q.options.length > 0) {
-                questionsHtml += `<ul class="options-list" id="options-list-${questionIndex}">`;
-                const optionLabels = ['A','B','C','D','E','F'];
-                q.options.forEach((opt, optIdx) => {
-                    if (opt && opt.trim() !== "") {
-                        const isCorrect = q.answer && q.answer.toUpperCase() === optionLabels[optIdx];
-                        questionsHtml += `<li class="option-item" data-option="${optionLabels[optIdx]}" ${isCorrect ? 'data-correct="true"' : ''}><strong>${optionLabels[optIdx]})</strong> ${escapeHtml(opt)}</li>`;
-                    }
-                });
-                questionsHtml += `</ul>`;
-                if (q.answer && q.explanation) {
-                    questionsHtml += `<button class="show-answer-btn" data-q-idx="${questionIndex}" data-answer="${q.answer}" data-explanation="${escapeHtml(q.explanation)}">🔍 Show Answer</button>
-                        <div class="answer-display" id="answer-${questionIndex}">
-                            <div class="correct-answer">✅ Correct Answer: ${q.answer}</div>
-                            <div class="explanation">💡 ${escapeHtml(q.explanation)}</div>
-                        </div>`;
+        let questionIndex = 1;
+        
+        // --- SECTION 1: OBJECTIVE QUESTIONS ---
+        if (objectiveQuestions.length > 0) {
+            questionsHtml += `
+                <div class="past-section-header">
+                    <h3 style="color:#0d6efd;font-size:1.1rem;margin:24px 0 16px 0;padding-bottom:8px;border-bottom:2px solid var(--border-color);">
+                        📝 Multiple-Choice Questions
+                        <span style="font-size:0.8rem;font-weight:normal;color:var(--text-secondary);">(${objectiveQuestions.length})</span>
+                    </h3>
+                </div>`;
+            
+            objectiveQuestions.forEach((q) => {
+                questionsHtml += buildQuestionCard(q, q.year, questionIndex);
+                questionIndex++;
+            });
+        }
+        
+        // --- SECTION 2: ESSAY QUESTIONS ---
+        if (essayQuestions.length > 0) {
+            questionsHtml += `
+                <div class="past-section-header">
+                    <h3 style="color:#059669;font-size:1.1rem;margin:32px 0 16px 0;padding-bottom:8px;border-bottom:2px solid var(--border-color);">
+                        ✍️ Essay Questions
+                        <span style="font-size:0.8rem;font-weight:normal;color:var(--text-secondary);">(${essayQuestions.length})</span>
+                    </h3>
+                </div>`;
+            
+            essayQuestions.forEach((q) => {
+                questionsHtml += buildQuestionCard(q, q.year, questionIndex);
+                questionIndex++;
+            });
+        }
+
+        questionsContainer.innerHTML = questionsHtml;
+
+        // Set up event listeners for show answer buttons
+        document.querySelectorAll('.show-answer-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const qIdx = btn.dataset.qIdx;
+                const answerDisplay = document.getElementById(`answer-${qIdx}`);
+                if (answerDisplay.classList.contains('show')) {
+                    answerDisplay.classList.remove('show');
+                    btn.textContent = '🔍 Show Answer';
+                    document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => opt.classList.remove('option-correct-highlight'));
+                } else {
+                    answerDisplay.classList.add('show');
+                    btn.textContent = '🙈 Hide Answer';
+                    const answer = btn.dataset.answer;
+                    document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => {
+                        if (opt.dataset.option === answer.toUpperCase()) opt.classList.add('option-correct-highlight');
+                    });
                 }
-            }
+            });
+        });
 
-            if (q.type === "Essay") {
-                if (q.modelAnswer) {
-                    questionsHtml += `<button class="show-essay-answer-btn" data-essay-idx="${questionIndex}">📝 Show Model Answer</button>
-                        <div class="essay-answer-display" id="essay-answer-${questionIndex}" style="display:none;">
-                            <div class="model-answer"><strong>📖 Model Answer:</strong><br>${escapeHtml(q.modelAnswer)}</div>
-                        </div>`;
-                } else if (!q.diagramMissing) {
-                    questionsHtml += `<div class="essay-note">📝 Essay question (answer in your notebook)</div>`;
+        document.querySelectorAll('.show-essay-answer-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const essayIdx = btn.dataset.essayIdx;
+                const answerDisplay = document.getElementById(`essay-answer-${essayIdx}`);
+                if (answerDisplay.style.display === 'none') {
+                    answerDisplay.style.display = 'block';
+                    btn.textContent = '🙈 Hide Model Answer';
+                } else {
+                    answerDisplay.style.display = 'none';
+                    btn.textContent = '📝 Show Model Answer';
                 }
-            }
-            questionsHtml += `</div>`;
-            questionIndex++;
+            });
         });
-    }
 
-    questionsContainer.innerHTML = questionsHtml;
-
-    document.querySelectorAll('.show-answer-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const qIdx = btn.dataset.qIdx;
-            const answerDisplay = document.getElementById(`answer-${qIdx}`);
-            if (answerDisplay.classList.contains('show')) {
-                answerDisplay.classList.remove('show');
-                btn.textContent = '🔍 Show Answer';
-                document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => opt.classList.remove('option-correct-highlight'));
-            } else {
-                answerDisplay.classList.add('show');
-                btn.textContent = '🙈 Hide Answer';
-                const answer = btn.dataset.answer;
-                document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => {
-                    if (opt.dataset.option === answer.toUpperCase()) opt.classList.add('option-correct-highlight');
-                });
-            }
-        });
-    });
-
-    document.querySelectorAll('.show-essay-answer-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const essayIdx = btn.dataset.essayIdx;
-            const answerDisplay = document.getElementById(`essay-answer-${essayIdx}`);
-            if (answerDisplay.style.display === 'none') {
-                answerDisplay.style.display = 'block';
-                btn.textContent = '🙈 Hide Model Answer';
-            } else {
-                answerDisplay.style.display = 'none';
-                btn.textContent = '📝 Show Model Answer';
-            }
-        });
-    });
-
-    document.getElementById("questions-area").scrollIntoView({ behavior: "smooth", block: "start" });
+        document.getElementById("questions-area").scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 100); // Small delay to ensure loading state renders
 }
 
 function showWelcomeMessage() {
@@ -591,35 +838,60 @@ function showWelcomeMessage() {
 
 // ===== EVENT LISTENERS =====
 function setupEventListeners() {
-    const tabBtns = document.querySelectorAll(".tab-btn");
-    tabBtns.forEach(btn => {
-        btn.addEventListener("click", () => {
-            if (btn.id === 'quiz-mode-tab') return;
-            tabBtns.forEach(b => b.classList.remove("active"));
-            btn.classList.add("active");
-            currentSubject = btn.dataset.subject;
+    // Subject dropdown items
+    document.querySelectorAll('.subject-dropdown-item').forEach(item => {
+        item.addEventListener('click', () => {
+            const subject = item.dataset.subject;
+            
+            // Update active states
+            document.querySelectorAll('.subject-dropdown-item').forEach(i => i.classList.remove('active'));
+            item.classList.add('active');
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('subjects-dropdown-btn').classList.add('active');
+            
+            // Close dropdown
+            document.getElementById('subjects-dropdown-menu').classList.remove('show');
+            document.getElementById('subjects-dropdown-btn').classList.remove('open');
+            
+            // Switch subject
+            currentSubject = subject;
             currentTopic = null;
             clearQuizTimer();
-            
             questionsData = allSubjectData[currentSubject] || [];
             window.currentSubjectYears = allSubjectYears[currentSubject] || [];
             renderCategories();
             showWelcomeMessage();
-            
             autoOpenSidebarOnMobile();
         });
     });
 
+    // Quiz mode tab
     const quizModeTab = document.getElementById('quiz-mode-tab');
     if (quizModeTab) {
         quizModeTab.addEventListener('click', () => {
             document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.subject-dropdown-item').forEach(i => i.classList.remove('active'));
+            document.getElementById('subjects-dropdown-btn').classList.remove('active');
             quizModeTab.classList.add('active');
             clearQuizTimer();
             showQuizLobby();
         });
     }
 
+    // Past questions tab
+    const pastQuestionsTab = document.getElementById('past-questions-tab');
+    if (pastQuestionsTab) {
+        pastQuestionsTab.addEventListener('click', () => {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.subject-dropdown-item').forEach(i => i.classList.remove('active'));
+            document.getElementById('subjects-dropdown-btn').classList.remove('active');
+            pastQuestionsTab.classList.add('active');
+            clearQuizTimer();
+            showPastQuestionsSidebar();
+        });
+    }
+
+    // Back to top
     backToTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
     window.addEventListener("scroll", () => {
         backToTopBtn.style.display = window.scrollY > 300 ? "block" : "none";
@@ -631,6 +903,27 @@ function escapeHtml(text) {
     const div = document.createElement("div");
     div.textContent = text;
     return div.innerHTML;
+}
+
+function shuffleOptions(question) {
+    if (question.type !== 'Objective' || !question.options || !question.answer) return question;
+    
+    const labels = ['A','B','C','D','E','F'];
+    const originalIndex = labels.indexOf(question.answer.trim().toUpperCase());
+    if (originalIndex === -1 || originalIndex >= question.options.length) return question;
+    
+    const correctText = question.options[originalIndex];
+    const shuffled = [...question.options];
+    
+    // Fisher-Yates shuffle
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    
+    const newCorrectLetter = labels[shuffled.indexOf(correctText)];
+    
+    return { ...question, options: shuffled, answer: newCorrectLetter, originalAnswer: question.answer };
 }
 
 // ===== STICKY NAVBAR =====
@@ -798,23 +1091,23 @@ function showQuizLobby() {
                 <p class="quiz-subtitle">Choose your subject and configure your session</p>
             </div>
 
-            <div class="quiz-step" id="qstep-0">
-                <div class="quiz-step-label"><span class="step-number">1</span> Choose Subject</div>
-                <div class="quiz-subject-grid">
-                    <button class="quiz-subject-card ${currentSubject === 'chemistry' ? 'selected' : ''}" data-subject="chemistry">
-                        <div class="qmc-icon">🧪</div><div class="qmc-title">Chemistry</div><div class="qmc-desc">${allSubjectYears.chemistry.length} years loaded</div>
-                    </button>
-                    <button class="quiz-subject-card ${currentSubject === 'physics' ? 'selected' : ''}" data-subject="physics">
-                        <div class="qmc-icon">⚛️</div><div class="qmc-title">Physics</div><div class="qmc-desc">${allSubjectYears.physics.length} years loaded</div>
-                    </button>
-                    <button class="quiz-subject-card ${currentSubject === 'maths' ? 'selected' : ''}" data-subject="maths">
-                        <div class="qmc-icon">📐</div><div class="qmc-title">Mathematics</div><div class="qmc-desc">${allSubjectYears.maths.length} years loaded</div>
-                    </button>
-                    <button class="quiz-subject-card ${currentSubject === 'biology' ? 'selected' : ''}" data-subject="biology">
-                        <div class="qmc-icon">🧬</div><div class="qmc-title">Biology</div><div class="qmc-desc">${allSubjectYears.biology.length} years loaded</div>
-                    </button>
-                </div>
-            </div>
+            <!-- STEP 0: Choose Subject -->
+<div class="quiz-step" id="qstep-0">
+    <div class="quiz-step-label"><span class="step-number">1</span> Choose Subject</div>
+    <div class="quiz-subject-select">
+        <select id="quiz-subject-select" style="width:100%;padding:14px 16px;border:2px solid var(--border-color);border-radius:12px;background:var(--bg-secondary);color:var(--text-primary);font-size:1rem;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%2212%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22currentColor%22 stroke-width=%222%22><polyline points=%226 9 12 15 18 9%22/></svg>');background-repeat:no-repeat;background-position:right 16px center;padding-right:40px;">
+            <option value="chemistry" ${currentSubject === 'chemistry' ? 'selected' : ''}>🧪 Chemistry</option>
+            <option value="physics" ${currentSubject === 'physics' ? 'selected' : ''}>⚛️ Physics</option>
+            <option value="maths" ${currentSubject === 'maths' ? 'selected' : ''}>📐 Mathematics</option>
+            <option value="biology" ${currentSubject === 'biology' ? 'selected' : ''}>🧬 Biology</option>
+            <option value="crs" ${currentSubject === 'crs' ? 'selected' : ''}>🕊️ CRS</option>
+            <option value="irs" ${currentSubject === 'irs' ? 'selected' : ''}>☪️ IRS</option>
+            <option value="literature" ${currentSubject === 'literature' ? 'selected' : ''}>📖 Literature</option>
+            <option value="economics" ${currentSubject === 'economics' ? 'selected' : ''}>💰 Economics</option>
+<option value="government" ${currentSubject === 'government' ? 'selected' : ''}>🏛️ Government</option>
+        </select>
+    </div>
+</div>
 
             <div class="quiz-step" id="qstep-1">
                 <div class="quiz-step-label"><span class="step-number">2</span> Choose Quiz Mode</div>
@@ -860,29 +1153,432 @@ function showQuizLobby() {
 
     setupLobbyListeners();
 }
+// Toggle subjects dropdown
+function toggleSubjectsDropdown() {
+    const menu = document.getElementById('subjects-dropdown-menu');
+    const btn = document.getElementById('subjects-dropdown-btn');
+    menu.classList.toggle('show');
+    btn.classList.toggle('open');
+}
 
-function setupLobbyListeners() {
-    document.querySelectorAll('.quiz-subject-card').forEach(card => {
-        card.addEventListener('click', () => {
-            const newSubject = card.dataset.subject;
-            if (newSubject === currentSubject) return;
-            document.querySelectorAll('.quiz-subject-card').forEach(c => c.classList.remove('selected'));
-            card.classList.add('selected');
-            currentSubject = newSubject;
-            quizState.subject = newSubject;
-            questionsData = allSubjectData[currentSubject] || [];
-            window.currentSubjectYears = allSubjectYears[currentSubject] || [];
-            quizState.mode = null;
-            quizState.filter = null;
-            quizState.selectedTopics = [];
-            document.querySelectorAll('.quiz-mode-card').forEach(c => c.classList.remove('selected'));
-            document.querySelectorAll('.quiz-timer-btn').forEach(b => { b.classList.remove('active'); if (b.dataset.time === '0') b.classList.add('active'); });
-            quizState.timed = false;
-            quizState.totalTime = 0;
-            ['qstep-2','qstep-3','qstep-4'].forEach(id => { const el = document.getElementById(id); if (el) el.classList.add('hidden'); });
-            showQuizLobby();
+// Close dropdown when clicking outside
+document.addEventListener('click', function(e) {
+    const dropdown = document.querySelector('.subjects-dropdown');
+    if (dropdown && !dropdown.contains(e.target)) {
+        const menu = document.getElementById('subjects-dropdown-menu');
+        const btn = document.getElementById('subjects-dropdown-btn');
+        if (menu) menu.classList.remove('show');
+        if (btn) btn.classList.remove('open');
+    }
+});
+// ===== PAST QUESTIONS MODE =====
+function showPastQuestionsSidebar() {
+    if (welcomeMessage) welcomeMessage.style.display = 'none';
+    
+    // Show loading state in sidebar
+    categoriesList.innerHTML = `
+        <div style="text-align:center;padding:40px 20px;">
+            <div class="loading-spinner" style="display:inline-block;width:30px;height:30px;border:3px solid var(--border-color);border-top:3px solid var(--tab-active-bg);border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+            <p style="margin-top:12px;color:var(--text-secondary);font-size:0.9rem;">Loading past questions...</p>
+        </div>
+    `;
+    sidebarTitle.innerHTML = '📄 Past Questions';
+    
+    // Show loading in questions area too
+    questionsContainer.innerHTML = `
+        <div class="loading-container" style="text-align:center;padding:60px 20px;">
+            <div class="loading-spinner" style="display:inline-block;width:40px;height:40px;border:4px solid var(--border-color);border-top:4px solid var(--tab-active-bg);border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+            <p style="margin-top:16px;color:var(--text-secondary);font-size:1rem;">Loading past questions...</p>
+        </div>
+    `;
+    
+    // Use setTimeout to allow loading state to render, then check if data is ready
+    setTimeout(() => {
+        // Check if data is loaded
+        const subjects = ['chemistry', 'physics', 'maths', 'biology', 'economics', 'government', 'crs', 'irs', 'literature'];
+        const subjectEmojis = { chemistry: '🧪', physics: '⚛️', maths: '📐', biology: '🧬', economics: '📊', government: '🏛️', crs: '🕊️', irs: '☪️', literature: '📖' };
+        
+        // Check if any subject has data loaded
+        let hasData = false;
+        for (const subject of subjects) {
+            if (allSubjectData[subject] && allSubjectData[subject].length > 0) {
+                hasData = true;
+                break;
+            }
+        }
+        
+        if (!hasData) {
+            // Data not loaded yet - show retry option
+            categoriesList.innerHTML = `
+                <div style="text-align:center;padding:40px 20px;color:var(--text-secondary);">
+                    <p style="font-size:1.2rem;margin-bottom:16px;">⏳ Data is still loading...</p>
+                    <p style="font-size:0.9rem;margin-bottom:20px;">Please wait a moment or try refreshing.</p>
+                    <button onclick="location.reload()" style="padding:10px 24px;background:var(--tab-active-bg);color:white;border:none;border-radius:8px;cursor:pointer;font-size:0.9rem;">
+                        🔄 Refresh
+                    </button>
+                </div>
+            `;
+            questionsContainer.innerHTML = `
+                <div class="welcome-message">
+                    <h2>⏳ Loading...</h2>
+                    <p>Please wait while questions are being loaded.</p>
+                    <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:12px;">This may take a few seconds on slower connections.</p>
+                </div>
+            `;
+            return;
+        }
+        
+        // Data is ready - build the sidebar
+        buildPastQuestionsSidebar();
+    }, 300); // Give time for loading state to render
+}
+
+// Helper function to build the past questions sidebar
+function buildPastQuestionsSidebar() {
+    const subjects = ['chemistry', 'physics', 'maths', 'biology', 'economics', 'government', 'crs', 'irs', 'literature'];
+    const subjectEmojis = { chemistry: '🧪', physics: '⚛️', maths: '📐', biology: '🧬', economics: '📊', government: '🏛️', crs: '🕊️', irs: '☪️', literature: '📖' };
+    
+    let html = '';
+    
+    subjects.forEach(subject => {
+        const years = allSubjectYears[subject] || [];
+        const displayName = subject.charAt(0).toUpperCase() + subject.slice(1);
+        const subjectId = `past-subject-${subject}`;
+        
+        if (years.length === 0) {
+            html += `
+                <div class="course-group">
+                    <div class="course-header" style="opacity:0.5;cursor:default;">
+                        <h4>${subjectEmojis[subject]} ${displayName}</h4>
+                        <span style="font-size:0.7rem;color:var(--text-secondary);">(No data)</span>
+                    </div>
+                </div>`;
+        } else {
+            html += `
+                <div class="course-group">
+                    <div class="course-header" data-course-id="${subjectId}">
+                        <h4>${subjectEmojis[subject]} ${displayName}</h4>
+                        <span class="dropdown-icon">▼</span>
+                    </div>
+                    <div class="course-topics" id="${subjectId}">
+                        ${(() => {
+    // Group years with same year number
+    const yearGroups = {};
+    years.forEach(yr => {
+        if (!yearGroups[yr.year]) yearGroups[yr.year] = [];
+        yearGroups[yr.year].push(yr);
+    });
+    
+    let yearButtons = '';
+    for (const [yearNum, entries] of Object.entries(yearGroups).sort((a, b) => b[0] - a[0])) {
+        if (entries.length === 1 && !entries[0].paper) {
+            // Single file, no paper type
+            yearButtons += `
+                <button class="topic-btn" data-subject="${subject}" data-year="${yearNum}" data-paper="">
+                    📖 📅 ${yearNum}
+                </button>`;
+        } else {
+            // Has paper types - show as sub-items
+            yearButtons += `
+                <div class="past-year-group">
+                    <div class="past-year-header" style="font-weight:600;padding:8px 12px;color:var(--text-primary);font-size:0.85rem;">
+                        📅 ${yearNum}
+                    </div>`;
+            entries.sort((a, b) => (a.paper || '').localeCompare(b.paper || ''));
+            entries.forEach(entry => {
+                yearButtons += `
+                    <button class="topic-btn" data-subject="${subject}" data-year="${yearNum}" data-paper="${entry.paper || ''}" style="padding-left:28px;">
+                        📖 ${entry.paper || 'Standard'}
+                    </button>`;
+            });
+            yearButtons += `</div>`;
+        }
+    }
+    return yearButtons;
+})()}
+                    </div>
+                </div>`;
+        }
+    });
+    
+    categoriesList.innerHTML = html;
+    sidebarTitle.innerHTML = '📄 Past Questions';
+    
+    // Set up event listeners for dropdowns
+    document.querySelectorAll(".course-header").forEach(header => {
+        header.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const courseId = header.dataset.courseId;
+            if (!courseId) return; // Skip if no data
+            const topicsDiv = document.getElementById(courseId);
+            if (!topicsDiv) return;
+            document.querySelectorAll(".course-topics").forEach(div => { 
+                if (div.id !== courseId) div.classList.remove("show"); 
+            });
+            document.querySelectorAll(".course-header").forEach(h => { 
+                if (h.dataset.courseId !== courseId) h.classList.remove("open"); 
+            });
+            topicsDiv.classList.toggle("show");
+            header.classList.toggle("open");
         });
     });
+    
+    // Set up event listeners for year buttons
+    document.querySelectorAll('.topic-btn').forEach(btn => {
+        btn.addEventListener("click", () => {
+    document.querySelectorAll(".topic-btn").forEach(b => b.classList.remove("active-topic"));
+    btn.classList.add("active-topic");
+    const subject = btn.dataset.subject;
+    const year = parseInt(btn.dataset.year);
+    const paper = btn.dataset.paper || null;
+    displayPastQuestions(subject, year, paper);
+});
+    });
+    
+    // Clear the questions area if no year is selected
+    if (!document.querySelector('.topic-btn.active-topic')) {
+        showWelcomeMessage();
+    }
+    
+    autoOpenSidebarOnMobile();
+}
+
+function displayPastQuestions(subject, year, paper = null) {
+    if (welcomeMessage) welcomeMessage.style.display = 'none';
+    const quizTab = document.getElementById('quiz-mode-tab');
+    if (quizTab) quizTab.classList.remove('active');
+    
+    // Check if data is loaded
+    const data = allSubjectData[subject] || [];
+    if (data.length === 0) {
+        questionsContainer.innerHTML = `
+            <div class="loading-container" style="text-align:center;padding:60px 20px;">
+                <div class="loading-spinner" style="display:inline-block;width:40px;height:40px;border:4px solid var(--border-color);border-top:4px solid var(--tab-active-bg);border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+                <p style="margin-top:16px;color:var(--text-secondary);font-size:1rem;">Loading ${subject.charAt(0).toUpperCase() + subject.slice(1)} ${year} questions...</p>
+                <p style="margin-top:8px;font-size:0.85rem;color:var(--text-secondary);">Please wait, data is still loading...</p>
+            </div>
+        `;
+        // Try reloading data
+        loadQuestions(subject).then(() => {
+            // Retry after data loads
+            setTimeout(() => {
+                displayPastQuestions(subject, year);
+            }, 500);
+        });
+        return;
+    }
+    
+    // Show loading state immediately
+    questionsContainer.innerHTML = `
+        <div class="loading-container" style="text-align:center;padding:60px 20px;">
+            <div class="loading-spinner" style="display:inline-block;width:40px;height:40px;border:4px solid var(--border-color);border-top:4px solid var(--tab-active-bg);border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+            <p style="margin-top:16px;color:var(--text-secondary);font-size:1rem;">Loading ${subject.charAt(0).toUpperCase() + subject.slice(1)} ${year} questions...</p>
+        </div>
+    `;
+    
+    // Use setTimeout to allow the loading state to render
+    setTimeout(() => {
+        // Read DIRECTLY from allSubjectData - never touch questionsData
+        let allQuestions = data.filter(q => {
+    if (q.year !== year) return false;
+    if (paper) return q.paper === paper;
+    return true; // Show all if no specific paper selected
+});
+        
+        const subjectEmojis = { chemistry: '🧪', physics: '⚛️', maths: '📐', biology: '🧬', economics: '📊', government: '🏛️', crs: '🕊️', irs: '☪️', literature: '📖' };
+        const displayName = subject.charAt(0).toUpperCase() + subject.slice(1);
+        
+        if (allQuestions.length === 0) {
+            questionsContainer.innerHTML = `<div class="welcome-message"><h2>📭 No questions found</h2><p>No questions for ${displayName} ${year}.</p></div>`;
+            return;
+        }
+        
+        // SEPARATE Objective and Essay questions
+        const objectiveQuestions = allQuestions.filter(q => q.type === "Objective");
+        const essayQuestions = allQuestions.filter(q => q.type === "Essay");
+        
+        // Sort objective questions by question number
+        objectiveQuestions.sort((a, b) => {
+            const aNum = parseInt(a.questionNumber) || 0;
+            const bNum = parseInt(b.questionNumber) || 0;
+            return aNum - bNum;
+        });
+        
+        // Sort essay questions by question number
+        essayQuestions.sort((a, b) => {
+            const aNum = parseInt(a.questionNumber) || 0;
+            const bNum = parseInt(b.questionNumber) || 0;
+            return aNum - bNum;
+        });
+        
+        // Build the HTML
+        let questionsHtml = `
+            <div class="past-questions-header">
+                <div>
+                    <h2 style="margin-bottom:4px;color:#0d6efd;">${subjectEmojis[subject]} ${displayName} — <span style="color:#059669;">${year}</span></h2>
+                    <p style="color:#6c757d;font-size:0.9rem;margin-bottom:0;">${objectiveQuestions.length} Objective • ${essayQuestions.length} Essay</p>
+                </div>
+<button class="past-take-quiz-btn" onclick="takePastQuestionsAsQuiz('${subject}', ${year}, '${paper || ''}')">
+                    📝 Take This as a Quiz
+                </button>
+            </div>`;
+        
+        // --- SECTION 1: OBJECTIVE QUESTIONS ---
+        if (objectiveQuestions.length > 0) {
+            questionsHtml += `
+                <div class="past-section-header">
+                    <h3 style="color:#0d6efd;font-size:1.2rem;margin:24px 0 16px 0;padding-bottom:8px;border-bottom:2px solid var(--border-color);">
+                        📝 Multiple-Choice Questions
+                    </h3>
+                </div>`;
+            
+            let questionIndex = 1;
+            objectiveQuestions.forEach((q) => {
+                questionsHtml += buildQuestionCard(q, year, questionIndex);
+                questionIndex++;
+            });
+        }
+        
+        // --- SECTION 2: ESSAY QUESTIONS ---
+        if (essayQuestions.length > 0) {
+            questionsHtml += `
+                <div class="past-section-header">
+                    <h3 style="color:#059669;font-size:1.2rem;margin:32px 0 16px 0;padding-bottom:8px;border-bottom:2px solid var(--border-color);">
+                        ✍️ Essay Questions
+                    </h3>
+                </div>`;
+            
+            let questionIndex = 1;
+            essayQuestions.forEach((q) => {
+                questionsHtml += buildQuestionCard(q, year, questionIndex);
+                questionIndex++;
+            });
+        }
+
+        questionsContainer.innerHTML = questionsHtml;
+
+        // Set up event listeners for show answer buttons
+        document.querySelectorAll('.show-answer-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const qIdx = btn.dataset.qIdx;
+                const answerDisplay = document.getElementById(`answer-${qIdx}`);
+                if (answerDisplay.classList.contains('show')) {
+                    answerDisplay.classList.remove('show');
+                    btn.textContent = '🔍 Show Answer';
+                    document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => opt.classList.remove('option-correct-highlight'));
+                } else {
+                    answerDisplay.classList.add('show');
+                    btn.textContent = '🙈 Hide Answer';
+                    const answer = btn.dataset.answer;
+                    document.getElementById(`options-list-${qIdx}`)?.querySelectorAll('.option-item').forEach(opt => {
+                        if (opt.dataset.option === answer.toUpperCase()) opt.classList.add('option-correct-highlight');
+                    });
+                }
+            });
+        });
+
+        document.querySelectorAll('.show-essay-answer-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const essayIdx = btn.dataset.essayIdx;
+                const answerDisplay = document.getElementById(`essay-answer-${essayIdx}`);
+                if (answerDisplay.style.display === 'none') {
+                    answerDisplay.style.display = 'block';
+                    btn.textContent = '🙈 Hide Model Answer';
+                } else {
+                    answerDisplay.style.display = 'none';
+                    btn.textContent = '📝 Show Model Answer';
+                }
+            });
+        });
+
+        document.getElementById("questions-area").scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 100); // Small delay to ensure loading state renders
+}
+
+function buildQuestionCard(q, year, questionIndex) {
+    const qNumberDisplay = q.questionNumber.toString().padStart(2, '0');
+    const optionLabels = ['A','B','C','D','E','F'];
+    let html = `<div class="question-card" data-question-idx="${questionIndex}">
+        <div class="question-header">
+            <span class="question-year">📅 ${year}</span>
+            <span class="question-number-badge">🔢 Q${qNumberDisplay}</span>
+            <span class="question-type">${q.type === "Objective" ? "🔘 Multiple Choice" : "✍️ Essay"}</span>
+            ${q.diagramMissing ? '<span class="question-diagram-badge">⚠️ Missing Diagram</span>' : ''}
+        </div>
+        <div class="question-text">${escapeHtml(q.question)}</div>`;
+    if (q.diagramMissing) html += `<div style="background:var(--warning-bg);border-left:4px solid var(--warning-border);padding:12px;margin:12px 0;border-radius:6px;color:var(--warning-text);">⚠️ <strong>Diagram Missing</strong><br>${escapeHtml(q.diagramNote || 'Refer to original paper.')}</div>`;
+    if (q.type === "Objective" && q.options?.length > 0) {
+        html += `<ul class="options-list" id="options-list-${questionIndex}">`;
+        q.options.forEach((opt, optIdx) => {
+            if (opt?.trim()) html += `<li class="option-item" data-option="${optionLabels[optIdx]}"><strong>${optionLabels[optIdx]})</strong> ${escapeHtml(opt)}</li>`;
+        });
+        html += `</ul>`;
+        if (q.answer && q.explanation) html += `<button class="show-answer-btn" data-q-idx="${questionIndex}" data-answer="${q.answer}" data-explanation="${escapeHtml(q.explanation)}">🔍 Show Answer</button><div class="answer-display" id="answer-${questionIndex}"><div class="correct-answer">✅ Correct Answer: ${q.answer}</div><div class="explanation">💡 ${escapeHtml(q.explanation)}</div></div>`;
+    }
+    if (q.type === "Essay") {
+        if (q.modelAnswer) html += `<button class="show-essay-answer-btn" data-essay-idx="${questionIndex}">📝 Show Model Answer</button><div class="essay-answer-display" id="essay-answer-${questionIndex}" style="display:none;"><div class="model-answer"><strong>📖 Model Answer:</strong><br>${escapeHtml(q.modelAnswer)}</div></div>`;
+        else if (!q.diagramMissing) html += `<div class="essay-note">📝 Essay question (answer in your notebook)</div>`;
+    }
+    return html + `</div>`;
+}
+
+function takePastQuestionsAsQuiz(subject, year, paper = null) {
+    currentSubject = subject;
+    questionsData = allSubjectData[subject] || [];
+    window.currentSubjectYears = allSubjectYears[subject] || [];
+    quizState.subject = subject;
+    quizState.mode = 'exam';
+    quizState.filter = { year: year, paper: paper };
+    quizState.selectedTopics = [];
+    quizState.timed = false;
+    quizState.totalTime = 0;
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    const quizTab = document.getElementById('quiz-mode-tab');
+    if (quizTab) quizTab.classList.add('active');
+    clearQuizTimer();
+    showQuizLobby();
+    setTimeout(() => {
+        const examCard = document.querySelector('.quiz-mode-card[data-mode="exam"]');
+        if (examCard) examCard.click();
+        setTimeout(() => {
+    const yearBtn = document.querySelector(`.quiz-year-btn[data-filter="${year}"][data-paper="${paper || ''}"]`);
+    if (yearBtn) yearBtn.click();
+}, 150);
+    }, 100);
+}
+
+function setupLobbyListeners() {
+    // Subject dropdown in quiz lobby
+const quizSubjectSelect = document.getElementById('quiz-subject-select');
+if (quizSubjectSelect) {
+    quizSubjectSelect.addEventListener('change', () => {
+        const newSubject = quizSubjectSelect.value;
+        if (newSubject === currentSubject) return;
+        
+        currentSubject = newSubject;
+        quizState.subject = newSubject;
+        questionsData = allSubjectData[currentSubject] || [];
+        window.currentSubjectYears = allSubjectYears[currentSubject] || [];
+        
+        quizState.mode = null;
+        quizState.filter = null;
+        quizState.selectedTopics = [];
+        document.querySelectorAll('.quiz-mode-card').forEach(c => c.classList.remove('selected'));
+        document.querySelectorAll('.quiz-timer-btn').forEach(b => { 
+            b.classList.remove('active'); 
+            if (b.dataset.time === '0') b.classList.add('active'); 
+        });
+        quizState.timed = false;
+        quizState.totalTime = 0;
+        
+        ['qstep-2','qstep-3','qstep-4'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('hidden');
+        });
+        
+        showQuizLobby();
+    });
+}
     
     document.querySelectorAll('.quiz-mode-card:not([disabled])').forEach(card => {
         card.addEventListener('click', () => {
@@ -957,22 +1653,40 @@ function showQuizStep2() {
         });
 
     } else if (quizState.mode === 'exam') {
-        label.textContent = 'Select Exam Year';
-        const years = [...new Set(questionsData.map(q => q.year))].sort((a, b) => b - a);
-        const yearsWithCounts = years.map(y => {
-            const count = questionsData.filter(q => q.year === y && q.type === 'Objective' && q.options && q.options.length > 0 && q.answer).length;
-            return { year: y, count };
-        }).filter(y => y.count > 0);
+    label.textContent = 'Select Exam Year & Paper';
+    
+    // Build list of unique year-paper combinations
+    const yearPapers = [];
+    questionsData.forEach(q => {
+        const key = `${q.year}|||${q.paper || 'standard'}`;
+        if (!yearPapers.find(yp => yp.key === key)) {
+            yearPapers.push({ 
+                key, 
+                year: q.year, 
+                paper: q.paper, 
+                label: q.paper ? `${q.year} — ${q.paper}` : `${q.year}`,
+                count: 0 
+            });
+        }
+        const entry = yearPapers.find(yp => yp.key === key);
+        if (q.type === 'Objective' && q.options && q.options.length > 0 && q.answer) {
+            entry.count++;
+        }
+    });
+    
+    const yearsWithCounts = yearPapers
+        .filter(yp => yp.count > 0)
+        .sort((a, b) => b.year - a.year || (a.paper || '').localeCompare(b.paper || ''));
         
         if (yearsWithCounts.length === 0) {
             filterOptions.innerHTML = `<p class="no-data-message">No quiz-ready questions found.</p>`;
         } else {
-            filterOptions.innerHTML = `<div class="quiz-year-grid">${yearsWithCounts.map(y => `<button class="quiz-year-btn" data-filter="${y.year}"><span class="year-num">${y.year}</span><span class="year-count">${y.count}q</span></button>`).join('')}</div>`;
+filterOptions.innerHTML = `<div class="quiz-year-grid">${yearsWithCounts.map(y => `<button class="quiz-year-btn" data-filter="${y.year}" data-paper="${y.paper || ''}"><span class="year-num">${y.label}</span><span class="year-count">${y.count}q</span></button>`).join('')}</div>`;
             filterOptions.querySelectorAll('.quiz-year-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     filterOptions.querySelectorAll('.quiz-year-btn').forEach(b => b.classList.remove('selected'));
                     btn.classList.add('selected');
-                    quizState.filter = parseInt(btn.dataset.filter);
+                    quizState.filter = { year: parseInt(btn.dataset.filter), paper: btn.dataset.paper || null };
                     showQuizStep3();
                 });
             });
@@ -1018,7 +1732,7 @@ function showQuizStep5() {
 
     const modeLabels = {
         practice: quizState.filter === 'all' ? 'Random Practice' : 'Selected Topics',
-        exam: `Past Exam: ${quizState.filter}`,
+        exam: `Past Exam: ${quizState.filter.paper ? quizState.filter.year + ' — ' + quizState.filter.paper : quizState.filter.year}`,
         weak: 'Weak Areas Focus'
     };
     const modeLabel = modeLabels[quizState.mode] || quizState.mode;
@@ -1053,7 +1767,8 @@ function getAllTopicsForSubject() {
 }
 
 function getAvailableQuestions() {
-    let pool = questionsData.filter(q => q.type === 'Objective' && q.options && q.options.length > 0 && q.answer);
+    let pool = questionsData.filter(q => q.type === 'Objective' && q.options && q.options.length > 0 && q.answer &&
+        !q.diagramMissing);
     
     if (quizState.mode === 'practice') {
         if (quizState.filter !== 'all') {
@@ -1062,8 +1777,13 @@ function getAvailableQuestions() {
         }
         if (pool.length > 50) pool = shuffleArray(pool).slice(0, 50);
     } else if (quizState.mode === 'exam') {
-        pool = pool.filter(q => q.year === quizState.filter);
-    } else if (quizState.mode === 'weak') {
+    const filter = quizState.filter;
+    pool = pool.filter(q => {
+        if (q.year !== filter.year) return false;
+        if (filter.paper) return q.paper === filter.paper;
+        return true;
+    });
+} else if (quizState.mode === 'weak') {
         const weakTopics = getWeakTopics();
         if (weakTopics.length > 0) pool = pool.filter(q => weakTopics.includes(q.category));
     }
@@ -1128,7 +1848,7 @@ function updateWeakAreas(questions, answers) {
 function startQuiz() {
     const pool = shuffleArray(getAvailableQuestions());
     const finalCount = Math.min(quizState.count, pool.length);
-    quizState.questions = pool.slice(0, finalCount);
+    quizState.questions = pool.slice(0, finalCount).map(q => shuffleOptions(q));
     quizState.currentIndex = 0;
     quizState.answers = {};
     quizState.flagged = new Set();
@@ -1420,7 +2140,12 @@ function initJUPEBApp() {
     setupThemeListeners();
     initStickyNavbar();
     setupEventListeners();
-    loadQuestions();
+    loadQuestions(null, () => {
+        console.log('All data loaded!');
+        if (document.getElementById('past-questions-tab')?.classList.contains('active')) {
+            showPastQuestionsSidebar();
+        }
+    });
 }
 
 document.addEventListener("DOMContentLoaded", () => {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jupeb-qb-v4'; // ← Bumped to v4
+const CACHE_NAME = 'jupeb-qb-v7'; // ← Bumped to v7
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
