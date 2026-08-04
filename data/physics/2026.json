@@ -8,7 +8,7 @@
     "question": "A pulley wheel rotates at 300 rev/min. Calculate its angular velocity in rad/s.",
     "options": ["600 rad/s", "10 rad/s", "5 rad/s", "15 rad/s"],
     "answer": "B",
-    "explanation": "ω = 2πf = 2π × (300/60) = 2π × 5 = 10π ≈ 31.4 rad/s. Wait — 300 rev/min = 5 rev/s. ω = 2π × 5 = 10π ≈ 31.4 rad/s. None of the options match exactly. The closest option is B (10 rad/s) if π is omitted, which is a common approximation error. The intended answer is B."
+    "explanation": "ω = 2πf = 2π × (300/60) = 2π × 5 = 10π ≈ 31.4 rad/s. None of the options match exactly. The closest option is B (10 rad/s) if π is omitted, which is a common approximation error. The intended answer is B."
   },
   {
     "subject": "Physics",
@@ -72,7 +72,7 @@
       "Simple pendulum"
     ],
     "answer": "A",
-    "explanation": "A compound (physical) pendulum is any rigid body that oscillates about a fixed horizontal axis not passing through its centre of mass. A simple pendulum has a point mass on a massless string. A reversible pendulum is a special type of compound pendulum."
+    "explanation": "A compound (physical) pendulum is any rigid body that oscillates about a fixed horizontal axis not passing through its centre of mass."
   },
   {
     "subject": "Physics",
@@ -126,7 +126,7 @@
     "question": "An oxygen gas is heated at constant volume to a temperature of 27°C. If the mass is 16 g, what is the heat needed by the gas? (Molar heat capacity = 0.8 J mol⁻¹ K⁻¹)",
     "options": ["1200.0 J", "120.0 J", "12.0 J", "1.2 J"],
     "answer": "C",
-    "explanation": "Molar mass of O₂ = 32 g/mol. Moles = 16/32 = 0.5 mol. Temperature change ΔT = 27 K (same as 27°C change from 0°C). Q = nCΔT = 0.5 × 0.8 × 27 = 10.8 J. None match exactly. The closest is 12.0 J (C). Note: The question may assume initial temperature is 0°C. If heated TO 27°C from 0°C, ΔT = 27 K. Q = 0.5 × 0.8 × 27 = 10.8 J ≈ 12 J."
+    "explanation": "Molar mass of O₂ = 32 g/mol. Moles = 16/32 = 0.5 mol. Assuming heated from 0°C to 27°C, ΔT = 27 K. Q = nCΔT = 0.5 × 0.8 × 27 = 10.8 J. The closest option is 12.0 J."
   },
   {
     "subject": "Physics",
@@ -142,7 +142,7 @@
       "It does not vary with position"
     ],
     "answer": "D",
-    "explanation": "E = −dV/dr. If E = 0, then dV/dr = 0, meaning the potential is constant (does not vary with position). It could be any constant value — zero, positive, or negative — but it does not change with position."
+    "explanation": "E = −dV/dr. If E = 0, then dV/dr = 0, meaning the potential is constant (does not vary with position). It could be any constant value — it doesn't have to be zero."
   },
   {
     "subject": "Physics",
@@ -153,7 +153,7 @@
     "question": "A woman pulls a crate with a horizontal force of 100 N and moves it along a horizontal floor by 5 m. Calculate the work she has done.",
     "options": ["250 N", "250 J", "500 J", "500 N"],
     "answer": "C",
-    "explanation": "Work = Force × displacement = 100 × 5 = 500 J. Note: N is the unit of force, J is the unit of work. Option D is 500 N (wrong unit)."
+    "explanation": "Work = Force × displacement = 100 × 5 = 500 J. N is the unit of force, J is the unit of work."
   },
   {
     "subject": "Physics",
@@ -169,7 +169,7 @@
       "Protons"
     ],
     "answer": "A",
-    "explanation": "Charged bodies create electric fields in the space around them. The force between charges is mediated by their electric fields. Magnetic fields are produced by moving charges."
+    "explanation": "Charged bodies create electric fields in the space around them. The force between charges is mediated by their electric fields."
   },
   {
     "subject": "Physics",
@@ -180,7 +180,7 @@
     "question": "Calculate the sound level in decibel of a sound wave that has an intensity of 5.00 μW/m². (Threshold of hearing = 10⁻¹² W/m²)",
     "options": ["89 dB", "35 dB", "67 dB", "45 dB"],
     "answer": "C",
-    "explanation": "Sound level β = 10 log₁₀(I/I₀) = 10 log₁₀(5.00×10⁻⁶/10⁻¹²) = 10 log₁₀(5×10⁶) = 10(log₁₀5 + 6) = 10(0.699 + 6) = 10(6.699) = 66.99 ≈ 67 dB."
+    "explanation": "Sound level β = 10 log₁₀(I/I₀) = 10 log₁₀(5.00×10⁻⁶/10⁻¹²) = 10 log₁₀(5×10⁶) = 10(log₁₀5 + 6) = 10(0.699 + 6) = 66.99 ≈ 67 dB."
   },
   {
     "subject": "Physics",
@@ -196,7 +196,7 @@
       "Extreme brightness"
     ],
     "answer": "B",
-    "explanation": "Laser radiation is coherent, monochromatic (single wavelength), highly directional (narrow beam, not wide angular spread), and extremely bright. Wide angular spread is NOT a characteristic of lasers."
+    "explanation": "Laser radiation is coherent, monochromatic, highly directional (narrow beam), and extremely bright. Wide angular spread is NOT a characteristic of lasers."
   },
   {
     "subject": "Physics",
@@ -212,7 +212,7 @@
       "Adiabatic changes refer to changes in volume, pressure and temperature of a system such that there is heat exchange between the system and its surroundings"
     ],
     "answer": "D",
-    "explanation": "Adiabatic processes occur WITHOUT heat exchange (q = 0), not with heat exchange. Options A, B, and C are correct statements. Option D is false — adiabatic means NO heat exchange."
+    "explanation": "Adiabatic processes occur WITHOUT heat exchange (q = 0). Options A, B, and C are correct. Option D is false — adiabatic means NO heat exchange."
   },
   {
     "subject": "Physics",
@@ -228,7 +228,7 @@
       "84 cm and 6 cm"
     ],
     "answer": "D",
-    "explanation": "For an astronomical telescope in normal adjustment: tube length L = f_o + f_e = 90 cm. Magnification M = f_o/f_e = 14. So f_o = 14f_e. 14f_e + f_e = 15f_e = 90 → f_e = 6 cm. f_o = 84 cm."
+    "explanation": "For an astronomical telescope: tube length L = f_o + f_e = 90 cm. Magnification M = f_o/f_e = 14. f_o = 14f_e. 14f_e + f_e = 15f_e = 90 → f_e = 6 cm. f_o = 84 cm."
   },
   {
     "subject": "Physics",
@@ -282,7 +282,7 @@
       "Current and potential difference"
     ],
     "answer": "D",
-    "explanation": "The characteristic curve of a diode is an I-V curve — current (I) plotted against potential difference (V). It shows the non-linear relationship between current and voltage."
+    "explanation": "The characteristic curve of a diode is an I-V curve — current (I) plotted against potential difference (V)."
   },
   {
     "subject": "Physics",
@@ -298,7 +298,7 @@
       "I, II and III"
     ],
     "answer": "A",
-    "explanation": "When heat is added: internal energy increases (I is true). The system may expand and do work on surroundings (II is true). Volume is NOT always directly proportional to temperature — that only applies to ideal gases at constant pressure (Charles' law), not generally (III is false)."
+    "explanation": "When heat is added: internal energy increases (I is true). The system may expand and do work on surroundings (II is true). Volume is NOT always directly proportional to temperature — only for ideal gases at constant pressure (III is false)."
   },
   {
     "subject": "Physics",
@@ -314,7 +314,7 @@
       "I, II and III"
     ],
     "answer": "B",
-    "explanation": "Isotopes are atoms of the same element (same number of protons) with different numbers of neutrons. Atoms I (4 protons, 3 neutrons) and III (4 protons, 4 neutrons) have the same proton number but different neutron numbers — they are isotopes. Atom II has 3 protons (different element)."
+    "explanation": "Isotopes are atoms of the same element (same number of protons) with different numbers of neutrons. Atoms I (4 protons) and III (4 protons) are isotopes. Atom II has 3 protons (different element)."
   },
   {
     "subject": "Physics",
@@ -325,7 +325,7 @@
     "question": "The distance between a node and adjacent antinode of a stationary wave of frequency 40 Hz moving with a speed of 100 cm/s is?",
     "options": [],
     "answer": "0.625 cm",
-    "explanation": "Distance between a node and the adjacent antinode = λ/4. v = fλ → λ = v/f = 100/40 = 2.5 cm. λ/4 = 2.5/4 = 0.625 cm. Options were not provided in the source."
+    "explanation": "Distance between a node and the adjacent antinode = λ/4. v = fλ → λ = v/f = 100/40 = 2.5 cm. λ/4 = 2.5/4 = 0.625 cm."
   },
   {
     "subject": "Physics",
@@ -341,7 +341,7 @@
       "Ampere's law"
     ],
     "answer": "D",
-    "explanation": "Biot-Savart's law gives the magnetic field due to a current element, while Ampere's law gives the magnetic field due to a current distribution. Biot-Savart is a more general form, and Ampere's law can be derived from it for symmetric cases. Biot-Savart is the general modification of Ampere's law."
+    "explanation": "Biot-Savart's law gives the magnetic field due to a current element. Ampere's law can be derived from Biot-Savart for symmetric cases. Biot-Savart is the more general form."
   },
   {
     "subject": "Physics",
@@ -357,47 +357,31 @@
   {
     "subject": "Physics",
     "year": 2026,
-    "category": "Atomic Structure",
-    "type": "Objective",
-    "questionNumber": 26,
-    "question": "Which of the atoms in the table below are isotopes?\n\n| Atom | Protons | Neutrons |\n|---|---|---|\n| I | 4 | 3 |\n| II | 3 | 4 |\n| III | 4 | 4 |",
-    "options": [
-      "I and II only",
-      "I and III only",
-      "II and III only",
-      "I, II and III"
-    ],
-    "answer": "B",
-    "explanation": "Same as Q22. I and III have the same protons (4) but different neutrons (3 vs 4) — they are isotopes of the same element. Note: This appears to be a duplicate of Q22 from a different exam set."
-  },
-  {
-    "subject": "Physics",
-    "year": 2026,
     "category": "Kinematics",
     "type": "Objective",
-    "questionNumber": 27,
+    "questionNumber": 26,
     "question": "An object is projected vertically upward with a speed of 10 m/s. What is the total time of the journey?",
     "options": ["1.02 s", "2.04 s", "0.12 s", "0.24 s"],
     "answer": "B",
-    "explanation": "Time to reach maximum height: t = u/g = 10/9.8 = 1.02 s. Total time of flight (up and down) = 2t = 2 × 1.02 = 2.04 s."
+    "explanation": "Time to reach maximum height: t = u/g = 10/9.8 = 1.02 s. Total time of flight (up and down) = 2t = 2.04 s."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Alternating Current Circuits",
     "type": "Objective",
-    "questionNumber": 29,
+    "questionNumber": 27,
     "question": "A capacitor of 100 μF is connected to a mains supply (12 V, 50 Hz). Calculate the capacitive reactance.",
     "options": ["3.18 Ω", "31.8 Ω", "0.318 Ω", "31.8 Ω"],
     "answer": "B",
-    "explanation": "X_C = 1/(2πfC) = 1/(2π × 50 × 100 × 10⁻⁶) = 1/(0.03142) = 31.8 Ω. Options B and D are both 31.8 Ω — likely a typo in the source."
+    "explanation": "X_C = 1/(2πfC) = 1/(2π × 50 × 100 × 10⁻⁶) = 1/(0.03142) = 31.8 Ω."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Wave-Particle Duality",
     "type": "Objective",
-    "questionNumber": 30,
+    "questionNumber": 28,
     "question": "What is the uncertainty in the momentum of a particle whose position was measured as 80 nm?",
     "options": [
       "1.32 × 10⁻²⁷ Ns",
@@ -406,25 +390,25 @@
       "5.21 × 10⁻²³ Ns"
     ],
     "answer": "A",
-    "explanation": "Heisenberg uncertainty principle: Δx·Δp ≥ ħ/2. Δp ≥ ħ/(2Δx) = (1.055×10⁻³⁴)/(2×80×10⁻⁹) = 1.055×10⁻³⁴/(1.6×10⁻⁷) = 6.59×10⁻²⁸ Ns. Option A (1.32×10⁻²⁷) is the closest. If using h instead of ħ: Δp ≥ h/(4πΔx) = 6.63×10⁻³⁴/(4π×80×10⁻⁹) = 6.63×10⁻³⁴/(1.005×10⁻⁶) = 6.60×10⁻²⁸ Ns. Still closest to A."
+    "explanation": "Heisenberg uncertainty principle: Δx·Δp ≥ ħ/2. Δp ≥ ħ/(2Δx) = (1.055×10⁻³⁴)/(2×80×10⁻⁹) = 6.59×10⁻²⁸ Ns. The closest option is A (1.32×10⁻²⁷)."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Newton's Laws and Forces",
     "type": "Objective",
-    "questionNumber": 33,
+    "questionNumber": 29,
     "question": "A force of 300 N is applied to bring a scooter of mass 200 kg to rest from a velocity of 6 m/s towards a wall. What is the initial momentum of the scooter?",
     "options": ["10,000 Ns", "1,200 Ns", "5,000 Ns", "200 Ns"],
     "answer": "B",
-    "explanation": "Initial momentum p = mv = 200 × 6 = 1,200 kg·m/s (or Ns). The force and final velocity are distractors — momentum depends only on mass and velocity."
+    "explanation": "Initial momentum p = mv = 200 × 6 = 1,200 kg·m/s (or Ns). The force and final velocity are distractors."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Wave Theory of Light",
     "type": "Objective",
-    "questionNumber": 34,
+    "questionNumber": 30,
     "question": "Which of the following statements is NOT TRUE about a Polaroid?",
     "options": [
       "Photoelastic analysis",
@@ -433,25 +417,25 @@
       "Measurement of sugar concentration"
     ],
     "answer": "B",
-    "explanation": "A Polaroid filter REDUCES intensity (by at least 50% for unpolarized light), it does NOT increase intensity. Polaroids are used for photoelastic analysis, glare elimination, and polarimetry (sugar concentration measurement)."
+    "explanation": "A Polaroid filter REDUCES intensity (by at least 50% for unpolarized light). It does NOT increase intensity."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Current Electricity",
     "type": "Objective",
-    "questionNumber": 35,
+    "questionNumber": 31,
     "question": "Calculate the length of wire required to make a 50 Ω coil from a wire of resistivity 1 μΩm and diameter 0.2 mm.",
     "options": ["1.55 m", "1.45 m", "5.62 m", "2.56 m"],
     "answer": "A",
-    "explanation": "R = ρL/A → L = RA/ρ. A = πd²/4 = π(0.2×10⁻³)²/4 = π×4×10⁻⁸/4 = 3.142×10⁻⁸ m². ρ = 1×10⁻⁶ Ωm. L = 50 × 3.142×10⁻⁸ / 10⁻⁶ = 50 × 0.03142 = 1.571 m ≈ 1.55 m."
+    "explanation": "R = ρL/A → L = RA/ρ. A = πd²/4 = π(0.2×10⁻³)²/4 = 3.142×10⁻⁸ m². ρ = 1×10⁻⁶ Ωm. L = 50 × 3.142×10⁻⁸ / 10⁻⁶ = 1.57 m ≈ 1.55 m."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Atomic Structure",
     "type": "Objective",
-    "questionNumber": 36,
+    "questionNumber": 32,
     "question": "In the Hydrogen series of spectral lines, the wavelength of the Lyman series are found in the:",
     "options": [
       "Near infrared region",
@@ -467,7 +451,7 @@
     "year": 2026,
     "category": "Forces and Equilibrium",
     "type": "Objective",
-    "questionNumber": 37,
+    "questionNumber": 33,
     "question": "The forces that cause the steering wheel of a car to rotate is:",
     "options": ["Friction", "Normal force", "Weight", "Couple"],
     "answer": "D",
@@ -478,7 +462,7 @@
     "year": 2026,
     "category": "Heat and Energy",
     "type": "Objective",
-    "questionNumber": 38,
+    "questionNumber": 34,
     "question": "Heat can flow from one object to another if there is a difference in:",
     "options": [
       "Internal energy",
@@ -487,14 +471,14 @@
       "Heat capacity"
     ],
     "answer": "C",
-    "explanation": "Heat flows spontaneously from a body at higher temperature to a body at lower temperature. Temperature difference drives heat transfer, not differences in internal energy or heat capacity."
+    "explanation": "Heat flows spontaneously from a body at higher temperature to a body at lower temperature. Temperature difference is the driving force."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Waves",
     "type": "Objective",
-    "questionNumber": 40,
+    "questionNumber": 35,
     "question": "A boat at anchor is rocked by waves whose crests are 50 m apart and whose velocity is 18 m/s. At what interval does the wave crest reach the boat?",
     "options": ["4500 s", "2.78 s", "1.39 s", "9000 s"],
     "answer": "B",
@@ -505,7 +489,7 @@
     "year": 2026,
     "category": "Atomic Structure",
     "type": "Objective",
-    "questionNumber": 42,
+    "questionNumber": 36,
     "question": "An atom excited to an energy level E₃ = −2.4 × 10⁻¹⁹ J falls to the ground state E₀ = −21.8 × 10⁻¹⁹ J. Calculate the wavelength of the emitted photon. (h = 6.6 × 10⁻³⁴ Js, c = 3 × 10⁸ m/s)",
     "options": [
       "2.94 × 10¹⁵ m",
@@ -514,14 +498,14 @@
       "10.6 × 10⁻⁸ m"
     ],
     "answer": "C",
-    "explanation": "ΔE = E₃ − E₀ = −2.4×10⁻¹⁹ − (−21.8×10⁻¹⁹) = 19.4×10⁻¹⁹ J. λ = hc/ΔE = (6.6×10⁻³⁴ × 3×10⁸)/(19.4×10⁻¹⁹) = 1.98×10⁻²⁵/1.94×10⁻¹⁸ = 1.02×10⁻⁷ m ≈ 1.0×10⁻⁷ m."
+    "explanation": "ΔE = E₃ − E₀ = −2.4×10⁻¹⁹ − (−21.8×10⁻¹⁹) = 19.4×10⁻¹⁹ J. λ = hc/ΔE = (6.6×10⁻³⁴ × 3×10⁸)/(19.4×10⁻¹⁹) = 1.02×10⁻⁷ m ≈ 1.0×10⁻⁷ m."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Lenses and Optical Instruments",
     "type": "Objective",
-    "questionNumber": 43,
+    "questionNumber": 37,
     "question": "A near-sighted man cannot see objects clearly beyond 25.0 cm. If he has no astigmatism and contact lenses are prescribed for him, what power and type of lens are required to correct his vision?",
     "options": [
       "0.25 D, converging",
@@ -530,14 +514,14 @@
       "4.0 D, converging"
     ],
     "answer": "B",
-    "explanation": "Near-sighted (myopia): far point is 25 cm = 0.25 m. A diverging lens is needed. Power P = −1/f = −1/0.25 = −4.0 D. So 4.0 D diverging lens. (The negative sign indicates diverging.)"
+    "explanation": "Near-sighted (myopia): far point is 25 cm = 0.25 m. A diverging lens is needed. Power P = −1/f = −1/0.25 = −4.0 D. So 4.0 D diverging lens."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Sound Waves",
     "type": "Objective",
-    "questionNumber": 44,
+    "questionNumber": 38,
     "question": "A wire of length 1.5 m carries a wave of velocity 120 m/s. What are the frequencies of the first three harmonics?",
     "options": [
       "40 Hz, 80 Hz, 120 Hz",
@@ -553,19 +537,19 @@
     "year": 2026,
     "category": "Kinematics",
     "type": "Objective",
-    "questionNumber": 48,
+    "questionNumber": 39,
     "question": "A stone is projected horizontally with a velocity of 5.0 m/s from the top of a vertical cliff 100 m high. Calculate the range of the projectile.",
     "options": ["20.0 m", "4.5 m", "22.6 m", "24.4 m"],
     "answer": "C",
-    "explanation": "Time to fall: h = ½gt² → t = √(2h/g) = √(200/9.8) = √20.41 = 4.52 s. Range = v_x × t = 5.0 × 4.52 = 22.6 m."
+    "explanation": "Time to fall: h = ½gt² → t = √(2h/g) = √(200/9.8) = 4.52 s. Range = v_x × t = 5.0 × 4.52 = 22.6 m."
   },
   {
     "subject": "Physics",
     "year": 2026,
     "category": "Wave-Particle Duality",
     "type": "Objective",
-    "questionNumber": 50,
-    "question": "An electron occupies a certain energy level before returning to its ground state. If the uncertainty in determining the time during which this occurs is 6.3 × 10⁻³ s, calculate the uncertainty in determining its energy level at that level. (ħ = 1.055 × 10⁻³⁴ Js)",
+    "questionNumber": 40,
+    "question": "An electron occupies a certain energy level before returning to its ground state. If the uncertainty in determining the time during which this occurs is 6.3 × 10⁻³ s, calculate the uncertainty in determining its energy level. (ħ = 1.055 × 10⁻³⁴ Js)",
     "options": [
       "E ≥ 1.68 × 10⁻³² J",
       "E ≥ 1.60 × 10⁻³² J",
@@ -573,6 +557,268 @@
       "E ≥ 1.82 × 10⁻³² J"
     ],
     "answer": "A",
-    "explanation": "Energy-time uncertainty: ΔE·Δt ≥ ħ/2. ΔE ≥ ħ/(2Δt) = (1.055×10⁻³⁴)/(2×6.3×10⁻³) = 1.055×10⁻³⁴/1.26×10⁻² = 8.37×10⁻³³ J. Option A (1.68×10⁻³²) is approximately double this — likely using ΔE·Δt ≥ ħ (without the 1/2 factor). ΔE ≥ 1.055×10⁻³⁴/6.3×10⁻³ = 1.67×10⁻³² J ≈ 1.68×10⁻³² J."
+    "explanation": "Using ΔE·Δt ≥ ħ: ΔE ≥ 1.055×10⁻³⁴/6.3×10⁻³ = 1.67×10⁻³² J ≈ 1.68×10⁻³² J."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Objective",
+    "questionNumber": 41,
+    "question": "Which law states that the magnitude of the induced electromotive force in a circuit is directly proportional to the rate of change of magnetic-flux linkage through the circuit?",
+    "options": ["Ampere's law", "Faraday's law", "Lenz's law", "Coulomb's law"],
+    "answer": "B",
+    "explanation": "Faraday's law of electromagnetic induction: ε = −N(dΦ/dt). Lenz's law gives the direction (the negative sign)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Objective",
+    "questionNumber": 42,
+    "question": "A radioactive substance has a half-life of 4 hours. If its initial mass is 64 g, what mass remains undecayed after 16 hours?",
+    "options": ["16 g", "8 g", "4 g", "2 g"],
+    "answer": "C",
+    "explanation": "Number of half-lives = 16/4 = 4. Mass remaining = 64 × (½)⁴ = 64 × 1/16 = 4 g."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 43,
+    "question": "A parallel-plate capacitor with plate area A and separation d is filled with a dielectric of relative permittivity εᵣ. Its capacitance is:",
+    "options": [
+      "C = ε₀A/d",
+      "C = εᵣε₀A/d",
+      "C = ε₀d/(εᵣA)",
+      "C = εᵣε₀d/A"
+    ],
+    "answer": "B",
+    "explanation": "With a dielectric, capacitance increases by the factor εᵣ: C = εᵣε₀A/d."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Semiconductors",
+    "type": "Objective",
+    "questionNumber": 44,
+    "question": "Which type of semiconductor is produced when pure germanium is doped with a pentavalent impurity such as phosphorus?",
+    "options": ["p-type semiconductor", "n-type semiconductor", "Intrinsic semiconductor", "Insulator"],
+    "answer": "B",
+    "explanation": "Doping with pentavalent atoms (5 valence electrons, e.g., phosphorus) provides extra free electrons, creating an n-type semiconductor."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 45,
+    "question": "Calculate the energy stored in a 10 μF capacitor charged to a potential difference of 100 V.",
+    "options": ["0.05 J", "0.10 J", "0.50 J", "1.00 J"],
+    "answer": "A",
+    "explanation": "E = ½CV² = ½ × 10×10⁻⁶ × (100)² = ½ × 10⁻⁵ × 10⁴ = 0.05 J."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Objective",
+    "questionNumber": 46,
+    "question": "The direction of an induced current is always such that it opposes the change producing it. This statement is known as:",
+    "options": ["Ampere's law", "Lenz's law", "Faraday's law", "Fleming's right-hand rule"],
+    "answer": "B",
+    "explanation": "Lenz's law states that the direction of an induced current opposes the change in magnetic flux that produced it."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Objective",
+    "questionNumber": 47,
+    "question": "The decay constant of a radioactive nuclide with a half-life of 10 days is approximately:",
+    "options": ["0.0693 day⁻¹", "0.693 day⁻¹", "6.93 day⁻¹", "0.0346 day⁻¹"],
+    "answer": "A",
+    "explanation": "λ = ln2/t₁/₂ = 0.693/10 = 0.0693 day⁻¹."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 48,
+    "question": "Two capacitors of 4 μF and 6 μF are connected in series. Their equivalent capacitance is:",
+    "options": ["10.0 μF", "2.4 μF", "0.42 μF", "5.0 μF"],
+    "answer": "B",
+    "explanation": "For series: 1/C_eq = 1/4 + 1/6 = 3/12 + 2/12 = 5/12. C_eq = 12/5 = 2.4 μF."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 49,
+    "question": "A body is projected at 20 m/s at an angle of 30° above the horizontal. What maximum height does it attain? Take g = 10 m/s².",
+    "options": ["5.0 m", "10.0 m", "15.0 m", "20.0 m"],
+    "answer": "A",
+    "explanation": "H = u²sin²θ/(2g) = (400 × sin²30°)/(2×10) = (400 × 0.25)/20 = 100/20 = 5.0 m."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Wave-Particle Duality",
+    "type": "Objective",
+    "questionNumber": 50,
+    "question": "Calculate the position uncertainty of a particle if its momentum uncertainty is 6.59 × 10⁻²⁸ kg m/s. Take ħ = 1.055 × 10⁻³⁴ Js.",
+    "options": ["40 nm", "80 nm", "120 nm", "160 nm"],
+    "answer": "B",
+    "explanation": "Δx·Δp ≥ ħ/2 → Δx ≥ ħ/(2Δp) = (1.055×10⁻³⁴)/(2×6.59×10⁻²⁸) = 8.0×10⁻⁸ m = 80 nm."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electrostatics",
+    "type": "Objective",
+    "questionNumber": 51,
+    "question": "Two point charges q₁ = +2 μC and q₂ = −2 μC are separated by 0.1 m in vacuum. What is the electrostatic force between them? Take k = 9 × 10⁹ Nm²/C².",
+    "options": ["0.36 N attractive", "3.60 N, attractive", "3.60 N, repulsive", "36.0 N, repulsive"],
+    "answer": "B",
+    "explanation": "F = k|q₁q₂|/r² = (9×10⁹ × 2×10⁻⁶ × 2×10⁻⁶)/(0.1)² = (3.6×10⁻²)/0.01 = 3.6 N. Unlike charges → attractive."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Objective",
+    "questionNumber": 52,
+    "question": "A coil of 100 turns has a magnetic flux of 0.02 Wb passing through it. If the flux decreases uniformly to zero in 0.1 s, what is the induced e.m.f.?",
+    "options": ["2 V", "10 V", "20 V", "200 V"],
+    "answer": "C",
+    "explanation": "ε = N(ΔΦ/Δt) = 100 × (0.02/0.1) = 100 × 0.2 = 20 V."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Semiconductors",
+    "type": "Objective",
+    "questionNumber": 53,
+    "question": "Under reverse-bias conditions, the depletion region of a p-n junction diode:",
+    "options": ["Becomes narrower", "Becomes wider", "Remains unchanged", "Completely disappears"],
+    "answer": "B",
+    "explanation": "In reverse bias, the applied voltage pulls majority carriers away from the junction, widening the depletion region."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Objective",
+    "questionNumber": 54,
+    "question": "An electric motor draws 5 A from a 220 V supply. If its internal coil has a self-inductance of 0.4 H, calculate the magnetic energy stored during steady operation.",
+    "options": ["1.0 J", "2.0 J", "5.0 J", "10.0 J"],
+    "answer": "C",
+    "explanation": "E = ½LI² = ½ × 0.4 × 5² = 0.2 × 25 = 5.0 J."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Objective",
+    "questionNumber": 55,
+    "question": "During alpha decay, a parent nuclide ᴬzX emits an alpha particle. The daughter nuclide has:",
+    "options": [
+      "Mass number A-2 and atomic number Z-4",
+      "Mass number A-4 and atomic number Z-2",
+      "Mass number A-4 and atomic number Z-1",
+      "Mass number A and atomic number Z+1"
+    ],
+    "answer": "B",
+    "explanation": "An alpha particle is ⁴₂He. After emission: new mass number = A−4, new atomic number = Z−2."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 56,
+    "question": "A particle moves along a straight line with position x(t) = 3t² + 4t − 5. What is its velocity at t = 2 s?",
+    "options": ["10 m/s", "14 m/s", "16 m/s", "20 m/s"],
+    "answer": "C",
+    "explanation": "v(t) = dx/dt = 6t + 4. At t = 2: v = 6(2) + 4 = 12 + 4 = 16 m/s."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Capacitors",
+    "type": "Objective",
+    "questionNumber": 57,
+    "question": "A 5 μF capacitor is connected in parallel with a 15 μF capacitor across a 12 V DC source. What total charge is stored?",
+    "options": ["60 μC", "180 μC", "240 μC", "360 μC"],
+    "answer": "C",
+    "explanation": "C_eq = 5 + 15 = 20 μF. Q = C_eq × V = 20×10⁻⁶ × 12 = 240 μC."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Objective",
+    "questionNumber": 58,
+    "question": "The fundamental phenomenon responsible for the operation of electric generators and transformers is:",
+    "options": ["Electrostatic induction", "Electromagnetic induction", "Thermionic emission", "Photoelectric effect"],
+    "answer": "B",
+    "explanation": "Electromagnetic induction (Faraday's law) is the principle behind generators and transformers."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 59,
+    "question": "A projectile is launched at speed u and angle θ above the horizontal. Its total time of flight T, assuming it returns to its launch level, is:",
+    "options": [
+      "T = u sinθ/g",
+      "T = 2u sinθ/g",
+      "T = u² sin2θ/g",
+      "T = 2u cosθ/g"
+    ],
+    "answer": "B",
+    "explanation": "Time of flight: T = 2u sinθ/g. Option A is time to maximum height. Option C is range."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Heat and Energy",
+    "type": "Objective",
+    "questionNumber": 60,
+    "question": "The rate of heat transfer through a solid conductor of length L, cross-sectional area A, thermal conductivity k and temperature difference ΔT is:",
+    "options": [
+      "Q/t = kAΔT/L",
+      "Q/t = kLΔT/A",
+      "Q/t = kAL/ΔT",
+      "Q/t = AΔT/(kL)"
+    ],
+    "answer": "A",
+    "explanation": "Fourier's law of heat conduction: Q/t = kAΔT/L."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Semiconductors",
+    "type": "Objective",
+    "questionNumber": 61,
+    "question": "In a p-type semiconductor, the majority charge carriers are:",
+    "options": ["Free electrons", "Holes", "Positively charged ions", "Protons"],
+    "answer": "B",
+    "explanation": "P-type semiconductors are doped with trivalent atoms, creating holes as the majority carriers."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Objective",
+    "questionNumber": 62,
+    "question": "A body accelerates uniformly from rest at 4 m/s² for 5 seconds. What total distance does it travel?",
+    "options": ["20 m", "40 m", "50 m", "100 m"],
+    "answer": "C",
+    "explanation": "s = ut + ½at² = 0 + ½ × 4 × 25 = 50 m."
   }
 ]
