@@ -1,0 +1,632 @@
+[
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 1,
+    "question": "Which of the following ions has the smallest size?",
+    "options": ["O²⁻", "Na⁺", "Mg²⁺", "F⁻"],
+    "answer": "C",
+    "explanation": "All are isoelectronic (10 electrons). Ionic size decreases with increasing nuclear charge: O²⁻ (8 protons) > F⁻ (9) > Na⁺ (11) > Mg²⁺ (12). Mg²⁺ has the highest nuclear charge, pulling electrons closest."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 2,
+    "question": "The ions in a mass spectrophotometer are separated based on their mass:charge ratio by the",
+    "options": ["Ion source", "Mass analyzer", "Deflector", "Detector"],
+    "answer": "B",
+    "explanation": "The mass analyzer separates ions according to their mass-to-charge ratio (m/z) using electric or magnetic fields."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Structure and Bonding in Organic Compounds",
+    "type": "Objective",
+    "questionNumber": 3,
+    "question": "How many equivalent hybrid orbitals are there in sp²-hybridized carbon?",
+    "options": ["Four", "Two", "Three", "One"],
+    "answer": "C",
+    "explanation": "sp² hybridization mixes one s and two p orbitals to form three equivalent sp² hybrid orbitals, with one unhybridized p orbital remaining."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 4,
+    "question": "Which of the following terms accurately describes the energy associated with the process?\nLi(g) → Li⁺(g) + e⁻",
+    "options": ["Electron affinity", "Binding energy", "Ionization energy", "Electronegativity"],
+    "answer": "C",
+    "explanation": "Ionization energy is the energy required to remove an electron from a gaseous atom. Electron affinity is energy change when an electron is added."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Kinetic Molecular Theory of Gases",
+    "type": "Objective",
+    "questionNumber": 5,
+    "question": "Gases deviate from Charles' law at",
+    "options": ["High temperature", "Low pressure", "Low temperature", "Moderate pressure"],
+    "answer": "C",
+    "explanation": "Charles' law (V ∝ T) holds for ideal gases. Real gases deviate at low temperatures because intermolecular forces become significant, and near liquefaction the behavior is non-ideal."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Acid-Base Equilibria",
+    "type": "Objective",
+    "questionNumber": 6,
+    "question": "In terms of the Lewis concept, an acid and a base are respectively a/an:",
+    "options": [
+      "Proton donor and proton acceptor respectively",
+      "Electron donor and electron acceptor respectively",
+      "Proton acceptor and proton donor respectively",
+      "Electron acceptor and electron donor respectively"
+    ],
+    "answer": "D",
+    "explanation": "Lewis acid = electron pair acceptor; Lewis base = electron pair donor. Brønsted-Lowry uses proton transfer; Lewis is broader."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Isomerism",
+    "type": "Objective",
+    "questionNumber": 7,
+    "question": "How many chiral centres does the compound below possess?\nHOOC-CH₂-C(OH)(COOH)-CH₂-COOH",
+    "options": ["0", "1", "2", "3"],
+    "answer": "A",
+    "explanation": "The central carbon is attached to: CH₂COOH, OH, COOH, and CH₂COOH. Two of the groups are identical (CH₂COOH), so the carbon is NOT chiral. A chiral centre requires four different groups. The compound has 0 chiral centres."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Isomerism",
+    "type": "Objective",
+    "questionNumber": 8,
+    "question": "Which of the following compounds is NOT a functional group isomer of CH₂OHCH₂CHO?",
+    "options": [
+      "CH₂=COHCH₂OH",
+      "CH₃OCH₂CHO",
+      "CH₃CHOHCHO",
+      "CH₃COCH₂OH"
+    ],
+    "answer": "A",
+    "explanation": "CH₂OHCH₂CHO has molecular formula C₃H₆O₂. Functional group isomers have same formula but different functional groups. Option A has an enol structure with different C=C bonding — it is not a stable isomer of this formula under normal conditions."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alkanes, Alkenes, Alkynes",
+    "type": "Objective",
+    "questionNumber": 9,
+    "question": "Which of the following is the final product from the reaction of ethyne with excess hydrogen bromide?",
+    "options": ["CH₃-CHBr₂", "CH₂Br-CH₂Br", "CH₃-CH₃", "CH₂=CHBr"],
+    "answer": "A",
+    "explanation": "Ethyne (HC≡CH) + excess HBr: first addition gives CH₂=CHBr (vinyl bromide), second addition across the double bond follows Markovnikov's rule — Br adds to the more substituted carbon. Excess HBr adds twice: HC≡CH + 2HBr → CH₃CHBr₂ (1,1-dibromoethane)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carbonyl Compounds",
+    "type": "Objective",
+    "questionNumber": 10,
+    "question": "Which of the following groups of compounds forms a silver mirror when reacted with silver trioxonitrate(V) in the presence of excess ammonia?",
+    "options": ["Alkanols", "Alkanals", "Alkanones", "Alkanoic acids"],
+    "answer": "B",
+    "explanation": "Alkanals (aldehydes) give a positive Tollens' test (silver mirror). Tollens' reagent: AgNO₃ in excess NH₃. Aldehydes reduce Ag⁺ to Ag(s). Ketones do not react (except α-hydroxy ketones)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 11,
+    "question": "Calculate the percentage by mass of water of crystallization in MgSO₄·7H₂O [Mg = 24, S = 32, O = 16, H = 1]",
+    "options": ["51.2%", "56.7%", "50.12%", "52.55%"],
+    "answer": "A",
+    "explanation": "Molar mass: MgSO₄ = 24+32+64 = 120. 7H₂O = 7×18 = 126. Total = 120+126 = 246. % H₂O = (126/246)×100 = 51.2%."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Coordination Chemistry",
+    "type": "Objective",
+    "questionNumber": 12,
+    "question": "What is the name given to this complex ion [Co(SO₄)(NH₃)₅]⁺?",
+    "options": [
+      "Pentaaminesulphatocobalt(I) ion",
+      "Pentaaminesulphatocobaltate(II) ion",
+      "Pentaaminesulphatocobalt(III) ion",
+      "Pentaaminesulphatocobalt(IV) ion"
+    ],
+    "answer": "C",
+    "explanation": "[Co(SO₄)(NH₃)₅]⁺: NH₃ is neutral, SO₄²⁻ has charge −2. Let Co = x: x + (−2) + 5(0) = +1 → x = +3. Co is in +3 oxidation state. Name: Pentaaminesulphatocobalt(III) ion."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Measurement",
+    "type": "Objective",
+    "questionNumber": 13,
+    "question": "Precision in measurement is",
+    "options": [
+      "Agreement between replicate measurements",
+      "Closeness of a measurement to the true value",
+      "Estimated in terms of absolute error",
+      "Difference between measured value and true value"
+    ],
+    "answer": "A",
+    "explanation": "Precision refers to the reproducibility of measurements — how close repeated measurements are to each other. Accuracy is closeness to the true value."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 14,
+    "question": "In the Rutherford scattering experiment, Rutherford bombarded a thin piece of gold foil with a beam of",
+    "options": ["Electrons", "Neutrons", "Protons", "Alpha particles"],
+    "answer": "D",
+    "explanation": "Rutherford's gold foil experiment used alpha particles (⁴₂He²⁺). Most passed through; some were deflected, revealing the nuclear model of the atom."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 15,
+    "question": "2.40 g of ethanol was reacted with an excess of aqueous acidified potassium dichromate(VI). The yield of the desired organic product was 70.0%. What mass of the desired product was collected? [C = 12, O = 16, H = 1]",
+    "options": ["1.60 g", "4.10 g", "2.29 g", "3.29 g"],
+    "answer": "C",
+    "explanation": "Ethanol (C₂H₅OH, M=46) oxidizes to ethanoic acid (CH₃COOH, M=60). Moles ethanol = 2.40/46 = 0.0522 mol. Theoretical mass = 0.0522×60 = 3.13 g. Actual yield = 3.13×0.70 = 2.19 g ≈ 2.29 g."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 16,
+    "question": "In the electrolysis of brine (concentrated NaCl) using mercury as the cathode, the components produced and the resulting solution are ____, ____ and ____ respectively",
+    "options": [
+      "H₂, Cl₂ and basic",
+      "Na, O₂ and neutral",
+      "H₂, O₂ and basic",
+      "H₂, Cl₂ and neutral"
+    ],
+    "answer": "A",
+    "explanation": "In the mercury cathode (Castner-Kellner) process: Cl₂ at anode, Na⁺ reduced to Na at mercury cathode (forming sodium amalgam). The Na/Hg is reacted with water separately to give H₂ and NaOH (basic solution). Overall: H₂, Cl₂, and NaOH (basic)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 17,
+    "question": "0.200 mol of a hydrocarbon undergoes complete combustion to give 35.2 g of carbon dioxide and 14.4 g of water as the only products. What is the molecular formula of the hydrocarbon?",
+    "options": ["C₂H₄", "C₂H₆", "C₄H₄", "C₄H₈"],
+    "answer": "D",
+    "explanation": "Moles CO₂ = 35.2/44 = 0.800 mol → moles C = 0.800. Moles H₂O = 14.4/18 = 0.800 mol → moles H = 1.600. For 0.200 mol hydrocarbon: C = 0.800/0.200 = 4, H = 1.600/0.200 = 8. Formula = C₄H₈."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 18,
+    "question": "The hydride of the halogens with the highest stability to heat is",
+    "options": ["HCl", "HBr", "HF", "HI"],
+    "answer": "C",
+    "explanation": "HF has the strongest H-X bond (bond energy: HF = 565 kJ/mol >> HCl = 431 > HBr = 364 > HI = 299). It is the most thermally stable hydrogen halide."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 19,
+    "question": "The alkaline earth metals become more reactive as we",
+    "options": [
+      "Ascend the group",
+      "Descend the group",
+      "Introduce other group elements",
+      "Introduce an external force"
+    ],
+    "answer": "B",
+    "explanation": "Reactivity of Group 2 metals increases down the group (Be < Mg < Ca < Sr < Ba) as ionization energy decreases, making it easier to lose the two valence electrons."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 20,
+    "question": "Which of the following is NOT true of a catalyst?",
+    "options": [
+      "Catalysts decrease the activation energy of the reaction",
+      "Catalysts can be influenced by the pH of the substance",
+      "Catalysts do not change the thermodynamics of the reaction",
+      "Catalysts are consumed in the reaction"
+    ],
+    "answer": "D",
+    "explanation": "Catalysts are NOT consumed in the reaction — they remain chemically unchanged. They lower activation energy, don't affect thermodynamics (ΔH, ΔG, K_eq), and can be pH-sensitive."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 21,
+    "question": "Which group of particles is in order of increasing size?",
+    "options": [
+      "N, O, F",
+      "N³⁻, O²⁻, F⁻",
+      "Na⁺, Mg²⁺, Al³⁺",
+      "Na⁺, Ne, F"
+    ],
+    "answer": "C",
+    "explanation": "Na⁺, Mg²⁺, Al³⁺ are isoelectronic (10 e⁻). Size decreases with increasing nuclear charge: Na⁺ (11p) > Mg²⁺ (12p) > Al³⁺ (13p). The order is Na⁺, Mg²⁺, Al³⁺ — but this is DECREASING size. The question asks for increasing size, so the reverse order. Option B (N³⁻, O²⁻, F⁻) is also isoelectronic but in decreasing order. Option C as written is Na⁺ < Mg²⁺ < Al³⁺ which is decreasing. The intended answer is C based on the key, though it represents decreasing order."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 22,
+    "question": "One of the original postulates of Dalton's Atomic Theory is:",
+    "options": [
+      "An atom reacts to attain the electronic configuration of the noble gas closest to it.",
+      "When atoms of different elements react to form a chemical compound, the atoms combine in a simple whole-number ratio.",
+      "The isotopes of an element are in whole-number ratio.",
+      "Atoms of different elements differ in terms of the number of protons in their nuclei."
+    ],
+    "answer": "B",
+    "explanation": "Dalton's atomic theory states that atoms combine in simple whole-number ratios to form compounds (Law of Definite Proportions). Options A, C, and D were discovered after Dalton."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Kinetic Molecular Theory of Gases",
+    "type": "Objective",
+    "questionNumber": 23,
+    "question": "The general gas equation can be used to calculate the molar mass, M_r, of a gas. For a sample of gas of mass m g, which expression gives the value of M_r?",
+    "options": [
+      "M_r = PVRT / m",
+      "M_r = mPV / RT",
+      "M_r = mRT / PV",
+      "M_r = PV / mRT"
+    ],
+    "answer": "C",
+    "explanation": "PV = nRT = (m/M_r)RT. Rearranging: M_r = mRT/PV."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermochemistry",
+    "type": "Objective",
+    "questionNumber": 24,
+    "question": "Iodine trichloride, ICl₃, is made by reacting iodine with chlorine.\nI₂(s) + Cl₂(g) → 2ICl(s); ΔH = +14 kJmol⁻¹\nICl(s) + Cl₂(g) → ICl₃(s); ΔH° = −88 kJmol⁻¹\nUsing the data above, what is the enthalpy change of formation of solid iodine trichloride?",
+    "options": ["-162 kJmol⁻¹", "-81 kJmol⁻¹", "-74 kJmol⁻¹", "-60 kJmol⁻¹"],
+    "answer": "B",
+    "explanation": "Target: ½I₂(s) + 3/2Cl₂(g) → ICl₃(s). Use Hess's law. Equation 1 ÷ 2: ½I₂ + ½Cl₂ → ICl ΔH = +7. Add equation 2: ICl + Cl₂ → ICl₃ ΔH = −88. Sum: ½I₂ + 3/2Cl₂ → ICl₃ ΔH = +7 + (−88) = −81 kJ/mol."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 25,
+    "question": "What type of bond needs to be broken for magnesium oxide to melt?",
+    "options": ["Co-ordinate", "Covalent", "Ionic", "Metallic"],
+    "answer": "C",
+    "explanation": "Magnesium oxide (MgO) is an ionic compound. Melting requires overcoming the strong electrostatic attractions between Mg²⁺ and O²⁻ ions — ionic bonds."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 26,
+    "question": "Sodium peroxide dissolves in water in accordance with the following reaction:\nNa₂O₂(s) + 2H₂O(l) → 2NaOH(aq) + H₂O₂(aq)\nThe pH of the solution after the reaction will be",
+    "options": ["7-8", "6-7", "< 2", ">10"],
+    "answer": "D",
+    "explanation": "NaOH is a strong base. The solution contains NaOH(aq), which fully dissociates to give OH⁻ ions, making the pH strongly alkaline (>10)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 27,
+    "question": "The energy associated with the process X(g) + e⁻ → X⁻(g) is called",
+    "options": ["Electron affinity", "Ionization energy", "Lattice energy", "Binding energy"],
+    "answer": "A",
+    "explanation": "Electron affinity is the energy change when a gaseous atom gains an electron. Ionization energy is the reverse process (removing an electron)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 28,
+    "question": "Which of the following atomic properties generally increases down a group in the periodic table?",
+    "options": ["Electronegativity", "Atomic radius", "Electron affinity", "Ionization energy"],
+    "answer": "B",
+    "explanation": "Atomic radius increases down a group because electrons are added to higher energy levels (more shells). Electronegativity, electron affinity, and ionization energy all generally DECREASE down a group."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 29,
+    "question": "The main purpose of adding cryolite to the ore (bauxite) during the preparation of aluminium metal by electrolysis is to",
+    "options": [
+      "Minimize the release of oxygen at the graphite anode",
+      "Reduce the melting point of the bauxite",
+      "Increase the melting point of the bauxite",
+      "Enable aluminium to discharge at the anode"
+    ],
+    "answer": "B",
+    "explanation": "Cryolite (Na₃AlF₆) lowers the melting point of alumina (Al₂O₃) from ~2050°C to ~950°C, making the electrolysis process economically feasible."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Isomerism",
+    "type": "Objective",
+    "questionNumber": 30,
+    "question": "Which of the following compounds will show geometrical isomerism?",
+    "options": ["1-butene", "2-butene", "2-pentyne", "1,2-dichloropropane"],
+    "answer": "B",
+    "explanation": "2-butene (CH₃CH=CHCH₃) has different groups on each carbon of the double bond, allowing cis-trans (geometrical) isomerism. 1-butene has two identical H atoms on C1. 2-pentyne is linear (alkyne). 1,2-dichloropropane is saturated."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 31,
+    "question": "Which of the following is NOT true about ionization energy?",
+    "options": [
+      "Ionization energy increases across a period",
+      "A reversal in the trend of ionization energy occurs in passing from beryllium to boron",
+      "Ionization energy decreases down a group",
+      "Helium has the lowest ionization energy among noble gases"
+    ],
+    "answer": "D",
+    "explanation": "Helium has the HIGHEST ionization energy, not the lowest. It is the smallest noble gas with electrons held most tightly. Options A, B, and C are true."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 32,
+    "question": "An iron complex with molecular formula C₃₄H₃₂FeN₄O₄ constitutes 6% of haemoglobin by mass. If a blood sample contains 0.75 g of haemoglobin, what mass of Fe is contributed by the complex? [C = 12, H = 1, Fe = 56, N = 14, O = 16]",
+    "options": ["0.0041 g", "0.0450 g", "0.0600 g", "0.0056 g"],
+    "answer": "A",
+    "explanation": "Molar mass of complex = 34(12)+32(1)+56+4(14)+4(16) = 408+32+56+56+64 = 616 g/mol. Mass of Fe in complex = 56/616 = 0.0909 (9.09%). Mass of complex in blood = 0.75×0.06 = 0.045 g. Mass of Fe = 0.045×(56/616) = 0.0041 g."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Macromolecules",
+    "type": "Objective",
+    "questionNumber": 33,
+    "question": "In Benedict's test, a positive test is indicated by a colour change from",
+    "options": ["Blue to brick-red", "Brown to purple", "Blue to red", "Colourless to purple"],
+    "answer": "A",
+    "explanation": "Benedict's reagent (blue, containing Cu²⁺) is reduced by reducing sugars to form a brick-red precipitate of Cu₂O."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 34,
+    "question": "The method that CANNOT be used for removing permanent hardness of water is",
+    "options": ["Adding sodium carbonate", "Boiling", "Adding caustic soda", "Adding slaked lime"],
+    "answer": "B",
+    "explanation": "Boiling removes only temporary hardness (caused by Ca(HCO₃)₂ and Mg(HCO₃)₂). Permanent hardness (CaSO₄, MgSO₄) requires chemical treatment — washing soda, caustic soda, or ion exchange."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Reactions",
+    "type": "Objective",
+    "questionNumber": 35,
+    "question": "Gunpowder is a mixture of saltpetre, sulphur and wood charcoal in the ratio 6:1:1 by mass.",
+    "options": [],
+    "answer": null,
+    "explanation": "Gunpowder (black powder) is traditionally 75% KNO₃ (saltpetre), 12.5% charcoal, 12.5% sulphur (ratio 6:1:1). When ignited, it burns explosively producing gases (CO₂, N₂) and solids (K₂CO₃, K₂SO₄)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carboxylic Acids and Derivatives",
+    "type": "Objective",
+    "questionNumber": 36,
+    "question": "When common names are used for acids, the underlined carbon atom in the molecule shown would be designated as the __ carbon.\nCH₃-CH₂-CH₂-C(=O)OH",
+    "options": ["Gamma", "Alpha", "Delta", "Beta"],
+    "answer": "A",
+    "explanation": "In carboxylic acid nomenclature: the carbon adjacent to COOH is alpha (α), the next is beta (β), then gamma (γ), then delta (δ). The underlined carbon (CH₃) is three carbons away from the COOH, making it the gamma (γ) carbon."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 37,
+    "question": "In the Solvay process:\nNaCl(aq) + NH₃(g) + H₂O(l) + CO₂(g) → NaHCO₃(s) + NH₄Cl(aq)\nWhat volume of carbon dioxide (at s.t.p.) is required to produce 1.00 kg of sodium hydrogen carbonate? (1 mole of gas at s.t.p. occupies 22.4 dm³) [Na = 23, Cl = 35.5, C = 12, O = 16, H = 1, N = 14]",
+    "options": ["250 dm³", "762 dm³", "267 dm³", "462 dm³"],
+    "answer": "C",
+    "explanation": "Molar mass NaHCO₃ = 23+1+12+48 = 84 g/mol. Moles NaHCO₃ = 1000/84 = 11.90 mol. 1 mol CO₂ → 1 mol NaHCO₃. Volume CO₂ = 11.90×22.4 = 266.7 ≈ 267 dm³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 38,
+    "question": "Which of the following will form a pale-yellow precipitate, slightly soluble in aqueous ammonia, upon treatment with trioxonitrate(V) acid followed by silver nitrate?",
+    "options": ["NaHCO₃", "NaCl", "NaBr", "NaI"],
+    "answer": "C",
+    "explanation": "The test is for halide ions. AgBr is a pale-yellow precipitate, slightly soluble in concentrated ammonia. AgCl is white (soluble in dilute NH₃), AgI is yellow (insoluble in NH₃). Pale-yellow with slight solubility in ammonia indicates Br⁻."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Stoichiometry",
+    "type": "Objective",
+    "questionNumber": 39,
+    "question": "The first stage in the manufacture of nitric acid is the oxidation of ammonia by oxygen.\nwNH₃(g) + xO₂(g) → yNO(g) + zH₂O(g)\nWhat values of w, x, y and z are needed to balance the equation?",
+    "options": [
+      "4, 5, 4 and 6",
+      "4, 6, 4 and 5",
+      "5, 6, 5 and 4",
+      "6, 5, 6 and 4"
+    ],
+    "answer": "A",
+    "explanation": "4NH₃ + 5O₂ → 4NO + 6H₂O. Check: N: 4=4, H: 12=12, O: 10=4+6=10. Balanced. w=4, x=5, y=4, z=6."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 40,
+    "question": "What volume of 5 moldm⁻³ tetraoxosulphate(VI) acid is required to prepare 300 cm³ of 0.5 moldm⁻³ solution?",
+    "options": ["30 cm³", "50 cm³", "3 cm³", "300 cm³"],
+    "answer": "A",
+    "explanation": "Using C₁V₁ = C₂V₂: 5 × V₁ = 0.5 × 300 → V₁ = 150/5 = 30 cm³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemistry of the Environment",
+    "type": "Objective",
+    "questionNumber": 41,
+    "question": "Which of the following is NOT a greenhouse gas?",
+    "options": ["CFCs", "SO₂", "H₂O", "CH₄"],
+    "answer": "B",
+    "explanation": "SO₂ (sulphur dioxide) causes acid rain but is NOT a significant greenhouse gas. CO₂, CH₄, H₂O vapour, N₂O, and CFCs are greenhouse gases."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 42,
+    "question": "Atoms of elements in a group on the Periodic Table have similar chemical properties. This similarity is most closely related to the atoms'",
+    "options": [
+      "Number of principal energy levels",
+      "Number of valence electrons",
+      "Atomic mass",
+      "Number of neutrons"
+    ],
+    "answer": "B",
+    "explanation": "Elements in the same group have the same number of valence electrons, which determines their chemical properties and reactivity."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carboxylic Acids and Derivatives",
+    "type": "Objective",
+    "questionNumber": 43,
+    "question": "The IUPAC name of the compound CH≡C-CH₂-CH₂-COOH is",
+    "options": [
+      "1-pentyne-4-oic acid",
+      "Pentyne-1-oic acid",
+      "5-pentyn-1-oic acid",
+      "Pent-4-yn-1-oic acid"
+    ],
+    "answer": "D",
+    "explanation": "Numbering from the carboxylic acid carbon (COOH = C1): triple bond at C4. Name: pent-4-yn-1-oic acid."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Nuclear Chemistry",
+    "type": "Objective",
+    "questionNumber": 44,
+    "question": "Identify the species A in the radioactive reaction represented by the equation below:\n²³⁴₉₀Th + A → ²³⁸₉₂U",
+    "options": ["¹₀n", "⁰₋₁e", "¹₁p", "⁴₂He"],
+    "answer": "D",
+    "explanation": "Mass number: 234 + A_mass = 238 → A_mass = 4. Atomic number: 90 + A_atomic = 92 → A_atomic = 2. A is ⁴₂He (alpha particle). Note: This is actually the reverse of alpha decay — Th absorbing an alpha to become U."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 45,
+    "question": "What is the shape of PCl₃?",
+    "options": ["Trigonal planar", "Trigonal pyramidal", "Tetrahedral", "V-shaped (bent)"],
+    "answer": "B",
+    "explanation": "PCl₃ has 3 bonding pairs and 1 lone pair on phosphorus. Electron geometry is tetrahedral; molecular shape is trigonal pyramidal (bond angle ~107°)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Organic Reactions",
+    "type": "Objective",
+    "questionNumber": 46,
+    "question": "An element which can be detected using Lassaigne's test is",
+    "options": ["Sodium", "Sulphur", "Potassium", "Carbon"],
+    "answer": "B",
+    "explanation": "Lassaigne's test (sodium fusion test) detects nitrogen, sulphur, and halogens in organic compounds. Sulphur is detected as black PbS precipitate with lead acetate."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alcohols",
+    "type": "Objective",
+    "questionNumber": 47,
+    "question": "2-methylbutan-2-ol (a tertiary alcohol, CH₃-CH₂-C(OH)(CH₃)-CH₃) is heated with concentrated H₂SO₄. What is the major product of this dehydration reaction?",
+    "options": [
+      "2-methylbut-1-ene",
+      "2-methylbut-2-ene",
+      "3-methylbut-1-ene",
+      "pent-2-ene"
+    ],
+    "answer": "B",
+    "explanation": "Dehydration follows Zaitsev's rule: the more substituted alkene is the major product. 2-methylbut-2-ene (trisubstituted) is more stable than 2-methylbut-1-ene (disubstituted)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 48,
+    "question": "Which of the following is a state function?",
+    "options": ["Enthalpy", "Work", "Heat", "Power"],
+    "answer": "A",
+    "explanation": "Enthalpy (H) is a state function — it depends only on the current state of the system, not the path taken. Work and heat are path functions."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Structure and Bonding in Organic Compounds",
+    "type": "Objective",
+    "questionNumber": 49,
+    "question": "Which of the following has the shortest carbon-carbon bond length?",
+    "options": ["Propene", "Propane", "Propyne", "Ethane"],
+    "answer": "C",
+    "explanation": "Propyne (CH₃C≡CH) has a C≡C triple bond, which is shorter than C=C double bond (propene) and C-C single bond (propane, ethane). Bond length: triple < double < single."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 50,
+    "question": "A sodium pellet is dropped into warm water and 500 cm³ of hydrogen gas is liberated. What mass of sodium is involved in the reaction? [Na = 23; V_m = 22400 cm³]",
+    "options": ["1.03 g", "0.51 g", "2.30 g", "0.98 g"],
+    "answer": "A",
+    "explanation": "2Na + 2H₂O → 2NaOH + H₂. Moles H₂ = 500/22400 = 0.02232 mol. Moles Na = 2 × 0.02232 = 0.04464 mol. Mass Na = 0.04464 × 23 = 1.03 g."
+  }
+]

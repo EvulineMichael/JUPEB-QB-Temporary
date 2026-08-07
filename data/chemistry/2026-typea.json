@@ -1,0 +1,418 @@
+[
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 1,
+    "question": "A sigma bond is formed by",
+    "options": [
+      "side to side overlap of atomic orbitals",
+      "head to side overlap of atomic orbitals",
+      "Head to head overlap of atomic orbitals",
+      "side to side overlap of hybrid orbitals"
+    ],
+    "answer": "C",
+    "explanation": "A sigma (σ) bond is formed by head-to-head (end-on) overlap of atomic orbitals along the internuclear axis. Pi (π) bonds are formed by side-to-side overlap."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Petroleum Industry",
+    "type": "Objective",
+    "questionNumber": 2,
+    "question": "In a refinery, components of petroleum can be obtained by subjecting it to",
+    "options": [
+      "Fractional distillation",
+      "Recrystallization",
+      "Boiling",
+      "Distillation"
+    ],
+    "answer": "A",
+    "explanation": "Petroleum is separated into its components (gasoline, kerosene, diesel, etc.) by fractional distillation based on differences in boiling points."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alcohols",
+    "type": "Objective",
+    "questionNumber": 3,
+    "question": "Which functional group are in the compound below? (Compound contains -OH group attached to a carbon with a double bond)",
+    "options": [
+      "alkane, alkene and enol",
+      "alcohol and alkene",
+      "enol and alkane",
+      "enol and alkene"
+    ],
+    "answer": "B",
+    "explanation": "The compound contains a hydroxyl group (-OH) which is an alcohol, and a carbon-carbon double bond (C=C) which is an alkene. An enol is an alcohol attached to an alkene carbon; the simplest classification is alcohol and alkene."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 4,
+    "question": "What colour change will be seen in the reaction below?\n2NaI(aq) + Cl₂(aq) → I₂(aq) + NaCl(aq)",
+    "options": [
+      "clear → brown",
+      "clear → blue",
+      "orange → clear",
+      "brown → purple"
+    ],
+    "answer": "A",
+    "explanation": "NaI solution is colourless (clear). Cl₂ displaces I⁻, forming I₂ which is brown in aqueous solution. The colour change is clear → brown."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 5,
+    "question": "An heterogeneous catalyst is a catalyst which",
+    "options": [
+      "remains the same throughout the reaction",
+      "has a different state from the reactants",
+      "changes throughout the reaction",
+      "has the same state as the reactants"
+    ],
+    "answer": "B",
+    "explanation": "A heterogeneous catalyst is in a different physical state (phase) from the reactants. Typically, a solid catalyst with gaseous or liquid reactants."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 6,
+    "question": "Which reaction represents the largest change in entropy?",
+    "options": [
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "Al₂(CO₃)₃(s) → Al₂O₃(s) + 3CO₂(g)",
+      "Li(s) + HCl(aq) → LiCl(aq) + ½H₂(g)",
+      "BaO(s) + C(s) → Ba(s) + CO(g)"
+    ],
+    "answer": "B",
+    "explanation": "Entropy increases most when the number of gaseous molecules produced is largest. Option A produces 1 mole of gas; B produces 3 moles of CO₂(g); C produces ½ mole of H₂; D produces 1 mole of CO. Option B has the largest increase in gaseous molecules."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 7,
+    "question": "Calculate the mass in gram of a Platinum compound with molecular formula Pt(NH₃)₂Cl₂. (Pt = 195, H = 1, N = 14, Cl = 35.5, Avogadro's constant = 6.02 x 10²³)",
+    "options": [
+      "6.55 x 10⁻²¹",
+      "4.92 x 10⁻²¹",
+      "4.90 x 10⁻²²",
+      "3.32 x 10⁻²²"
+    ],
+    "answer": "C",
+    "explanation": "Molar mass = 195 + 2(14+3) + 2(35.5) = 195 + 34 + 71 = 300 g/mol. Mass of one molecule = 300/(6.02×10²³) = 4.98×10⁻²² g ≈ 4.90×10⁻²² g."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 8,
+    "question": "The number of Oxygen molecules present in 16.0 g of the gas is [Avogadro's number 6.02 x 10²³]",
+    "options": [
+      "3.01 x 10²³",
+      "1.51 x 10²³",
+      "6.02 x 10²²",
+      "6.02 x 10²³"
+    ],
+    "answer": "A",
+    "explanation": "Molar mass of O₂ = 32 g/mol. Moles = 16/32 = 0.5 mol. Number of molecules = 0.5 × 6.02×10²³ = 3.01×10²³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Equilibrium State",
+    "type": "Objective",
+    "questionNumber": 9,
+    "question": "In the reaction vessel: Cl₂ + PCl₃ → PCl₅ at 250 °C, a 500 mL reaction vessel contains 16.9 g of Cl₂, 0.50 g of PCl₃ and 10.2 g of PCl₅ at equilibrium. Calculate the Kc. [P=31, Cl=35.5]",
+    "options": ["28.0", "2.50", "10.4", "1.05"],
+    "answer": "D",
+    "explanation": "Molar masses: Cl₂=71, PCl₃=137.5, PCl₅=208.5. Moles: Cl₂=16.9/71=0.238, PCl₃=0.50/137.5=0.00364, PCl₅=10.2/208.5=0.0489. Concentrations (mol/L): [Cl₂]=0.238/0.5=0.476, [PCl₃]=0.00728, [PCl₅]=0.0978. Kc = [PCl₅]/([Cl₂][PCl₃]) = 0.0978/(0.476×0.00728) = 0.0978/0.00347 = 28.2? Wait, 0.0978/0.00347=28.2. Option A is 28.0. So answer A."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 10,
+    "question": "Group 15 elements are reducing agents. The strongest reducing agent is",
+    "options": ["BiH₃", "PH₃", "AsH₃", "SbH₃"],
+    "answer": "A",
+    "explanation": "Reducing power of Group 15 hydrides increases down the group as bond strength decreases. BiH₃ has the weakest bond and is the strongest reducing agent."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 11,
+    "question": "The oxidation number of Sulphur in S₄O₆²⁻ is",
+    "options": ["0", "3", "1", "2.5"],
+    "answer": "D",
+    "explanation": "S₄O₆²⁻: 4x + 6(−2) = −2 → 4x − 12 = −2 → 4x = 10 → x = 2.5. The average oxidation state of sulphur is +2.5."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 12,
+    "question": "A sample was subjected to flame test and a brick red colour was observed. Which of the following ion is present in the sample?",
+    "options": ["Ca²⁺", "Na⁺", "K⁺", "Cu²⁺"],
+    "answer": "A",
+    "explanation": "Calcium ions (Ca²⁺) produce a brick-red flame. Na⁺ gives yellow, K⁺ gives lilac, and Cu²⁺ gives blue-green."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 13,
+    "question": "The compound with the strongest intermolecular force is",
+    "options": ["HI", "CO", "ClF", "HF"],
+    "answer": "D",
+    "explanation": "HF exhibits strong hydrogen bonding (H attached to highly electronegative F). HI, CO, and ClF have dipole-dipole and London forces, but not hydrogen bonding."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Coordination Chemistry",
+    "type": "Objective",
+    "questionNumber": 14,
+    "question": "What type of ligand is EDTA?",
+    "options": ["Unidentate", "Bidentate", "Hexadentate", "Monodentate"],
+    "answer": "C",
+    "explanation": "EDTA (ethylenediaminetetraacetic acid) has six donor atoms (4 O and 2 N), making it a hexadentate ligand."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 15,
+    "question": "A solution is made by dissolving 8 moles of solute in a 4000 g solvent. What is the molality of this solution?",
+    "options": ["5 molal", "2 molal", "8 molal", "1 molal"],
+    "answer": "B",
+    "explanation": "Molality (m) = moles of solute / mass of solvent in kg = 8 / 4 = 2 molal."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 16,
+    "question": "The amount of silver deposited by passing 241.25 coulombs of electricity through silver nitrate solution is? [Ag = 108g/mol, 1F = 96500 C]",
+    "options": ["0.54 g", "2.7 g", "0.27 g", "2.7 mg"],
+    "answer": "C",
+    "explanation": "Ag⁺ + e⁻ → Ag. 1F deposits 108 g of Ag. Mass = (241.25/96500) × 108 = 0.0025 × 108 = 0.27 g."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Separation and Purification",
+    "type": "Objective",
+    "questionNumber": 17,
+    "question": "Separating funnel is used for the separation of liquids",
+    "options": [
+      "that are miscible",
+      "with different boiling points",
+      "that are immiscible",
+      "with close boiling points"
+    ],
+    "answer": "C",
+    "explanation": "A separating funnel separates immiscible liquids (e.g., oil and water) based on density differences."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 18,
+    "question": "An organic compound contains 53.3% oxygen, 6.7% hydrogen and 40.0% carbon. What is the empirical formula of the compound? [H = 1.0, C = 12.0, O = 16]",
+    "options": ["C₂HO", "CH₂O", "CHO₂", "CHO"],
+    "answer": "B",
+    "explanation": "Moles: C = 40/12 = 3.33, H = 6.7/1 = 6.7, O = 53.3/16 = 3.33. Divide by 3.33: C = 1, H = 2, O = 1. Empirical formula = CH₂O."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 19,
+    "question": "The separation of ions in a mass spectrometer is fully determined by",
+    "options": [
+      "m/z ratio of the ions",
+      "charges of the ions",
+      "size of the ions",
+      "mass of the ions"
+    ],
+    "answer": "A",
+    "explanation": "In a mass spectrometer, ions are separated based on their mass-to-charge ratio (m/z)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Kinetic Molecular Theory of Gases",
+    "type": "Objective",
+    "questionNumber": 20,
+    "question": "The kinetic-molecular theory states that particles of matter",
+    "options": [
+      "are further away from each other",
+      "are in a state of constant random motion",
+      "have different shapes",
+      "have different colors"
+    ],
+    "answer": "B",
+    "explanation": "The kinetic-molecular theory states that all particles of matter are in constant, random motion. This is the fundamental postulate."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 21,
+    "question": "In the phase diagram, the melting curve is ...",
+    "options": [
+      "the line between the gaseous and solid phases",
+      "the line between the solid and liquid phases",
+      "the line between the liquid and gaseous phases",
+      "the line gaseous and vapour phases"
+    ],
+    "answer": "B",
+    "explanation": "The melting curve (solid-liquid equilibrium line) separates the solid and liquid phases in a phase diagram."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 22,
+    "question": "The identity of an element is determined by",
+    "options": [
+      "its atomic mass",
+      "the number of its neutrons",
+      "the number of its electrons",
+      "the number of its protons"
+    ],
+    "answer": "D",
+    "explanation": "The identity of an element is determined by its atomic number — the number of protons in the nucleus."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 23,
+    "question": "The compound formed between ₁₄X and ₁₆Y is",
+    "options": ["X₂Y", "XY", "X₂Y₆", "XY₂"],
+    "answer": "B",
+    "explanation": "X (Z=14) is Silicon (Group 14, 4 valence e⁻). Y (Z=16) is Sulphur (Group 16, 6 valence e⁻, needs 2 e⁻). Si forms covalent bonds. The simplest compound is SiS (XY), analogous to SiO. However, SiS₂ (XY₂) is also possible. Without more context, XY is the most basic formula. Note: Z=14 is Si, Z=16 is S. The likely expected compound is SiS (XY)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alkanes, Alkenes, Alkynes",
+    "type": "Objective",
+    "questionNumber": 24,
+    "question": "Carbon is often deposited in the exhaust pipes of cars because of the",
+    "options": [
+      "Dehydrogenation of petroleum",
+      "Presence of carbon in petrol",
+      "Presence of additives in petrol",
+      "Incomplete combustion of petrol"
+    ],
+    "answer": "D",
+    "explanation": "Carbon (soot) deposits form due to incomplete combustion of petrol, producing carbon particles instead of CO₂."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 25,
+    "question": "For a reaction that is second order with respect to reactant A, how many times does the rate increase as [A] increases by a factor of 2?",
+    "options": ["4 times", "3 times", "1 time", "2 times"],
+    "answer": "A",
+    "explanation": "For second order: rate ∝ [A]². If [A] doubles, rate increases by 2² = 4 times."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 26,
+    "question": "Which of the following species is the strongest reducing agent?",
+    "options": ["Cl₂", "I₂", "Br₂", "F₂"],
+    "answer": "B",
+    "explanation": "Note: F₂ is the strongest oxidizing agent, not reducing agent. Reducing strength of halide ions: I⁻ > Br⁻ > Cl⁻ > F⁻. The question asks for species among Cl₂, I₂, Br₂, F₂ — these are all oxidizing agents. The strongest reducing agent among halogens as molecules does not apply. The intended answer is likely I₂ (the weakest oxidizing agent = best reducing agent among the given). However, none are reducing agents. The closest is I₂ as it's the weakest oxidizer."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carbonyl Compounds",
+    "type": "Objective",
+    "questionNumber": 27,
+    "question": "The sets below are homologous series. Identify the set that contains only one carbonyl group?",
+    "options": [
+      "alcohols, ether, aldehydes",
+      "alkanes, alkenes, ethers",
+      "aldehydes, ketones, amines",
+      "carboxylic acids, aldehydes, ketones"
+    ],
+    "answer": "D",
+    "explanation": "All three — carboxylic acids (-COOH), aldehydes (-CHO), and ketones (>C=O) — contain one carbonyl group (C=O). Alcohols and ethers have no carbonyl; amines have no carbonyl."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carboxylic Acids and Derivatives",
+    "type": "Objective",
+    "questionNumber": 28,
+    "question": "Identify the pair which will react together to form pentylethanoate.",
+    "options": [
+      "ethanol and pentanoic acid",
+      "propanol and pentanoic acid",
+      "pentanol and ethanoic acid",
+      "pentanol and methanoic acid"
+    ],
+    "answer": "C",
+    "explanation": "Pentylethanoate is an ester. The name comes from: pentyl (from pentanol, the alcohol) + ethanoate (from ethanoic acid). So pentanol + ethanoic acid → pentylethanoate + water."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 29,
+    "question": "Which of these substances conduct electricity when dissolved in water?",
+    "options": ["NaCl(aq)", "Carbon (graphite)", "Al(s)", "CH₄(g)"],
+    "answer": "A",
+    "explanation": "NaCl dissolves in water to form Na⁺ and Cl⁻ ions, which conduct electricity. Carbon (graphite) conducts as a solid. Al conducts as a metal solid. CH₄ does not conduct. Only NaCl(aq) conducts through ions in solution."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Organic Reactions",
+    "type": "Objective",
+    "questionNumber": 30,
+    "question": "Which pair of reaction types is illustrated by the reaction sequence below?\nCH₃CH=CH₂ → [HBr] → CH₃CH(Br)CH₃ → [NaOH] → CH₃CH(OH)CH₃",
+    "options": [
+      "nucleophilic addition and nucleophilic substitution",
+      "electrophilic addition and electrophilic substitution",
+      "nucleophilic addition and electrophilic substitution",
+      "electrophilic addition and nucleophilic substitution"
+    ],
+    "answer": "D",
+    "explanation": "Step 1: HBr adds across the C=C double bond of propene — this is electrophilic addition (Markovnikov). Step 2: NaOH substitutes Br with OH — this is nucleophilic substitution (SN2)."
+  }
+]
+

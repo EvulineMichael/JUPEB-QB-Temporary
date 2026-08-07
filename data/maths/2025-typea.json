@@ -73,9 +73,9 @@
     "questionNumber": 7,
     "question": "In how many ways can the letters of the word BURNING be permuted if it begins with B and ends with G?",
     "options": ["360", "720", "120", "60"],
-    "answer": "C",
-    "explanation": "BURNING has 7 letters with no repetition. Fix first as B, last as G. Remaining 5 letters can be arranged in 5! = 120 ways."
-  },
+    "answer": "D",
+    "explanation": "BURNING has 7 letters: B, U, R, N, I, N, G. Fix B at position 1 and G at position 7. Remaining letters: U, R, N, I, N (5 letters with N repeated twice). Number of arrangements = 5!/2! = 120/2 = 60."
+},
   {
     "subject": "Mathematics",
     "year": 2025,

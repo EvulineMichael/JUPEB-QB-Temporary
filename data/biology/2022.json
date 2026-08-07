@@ -1,0 +1,625 @@
+[
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Types and Taxonomic Groupings of Microorganisms",
+    "type": "Objective",
+    "questionNumber": 1,
+    "question": "Microorganisms that cause diseases are known as",
+    "options": ["disease-microbes.", "septic microbes.", "pathogens.", "parasites."],
+    "answer": "C",
+    "explanation": "Pathogens are disease-causing microorganisms including bacteria, viruses, fungi, and protozoa."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Types and Taxonomic Groupings of Microorganisms",
+    "type": "Objective",
+    "questionNumber": 2,
+    "question": "The marine bacterium, Pyrodictium, which has an optimal temperature of 105°C for metabolism is called",
+    "options": ["Psychrophile.", "Thermophile.", "Psychrotroph.", "Mesophile."],
+    "answer": "B",
+    "explanation": "Thermophiles thrive at high temperatures above 45°C. Pyrodictium is a hyperthermophile growing optimally at ~105°C."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Taxonomy of Lower and Higher Plants",
+    "type": "Objective",
+    "questionNumber": 3,
+    "question": "The pigments phycocyanin and phycoerythrin are usually found among the algal group called",
+    "options": ["Chlorophyta.", "Chrysophyta.", "Phaeophyta.", "Rhodophyta."],
+    "answer": "D",
+    "explanation": "Rhodophyta (red algae) contain phycocyanin and phycoerythrin, accessory pigments that absorb blue-green light."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Types and Taxonomic Groupings of Microorganisms",
+    "type": "Objective",
+    "questionNumber": 4,
+    "question": "Which of the following is a viral disease?",
+    "options": ["Cholera.", "Typhoid fever.", "Measles.", "Tetanus."],
+    "answer": "C",
+    "explanation": "Measles is caused by the measles virus. Cholera and typhoid are bacterial; tetanus is caused by bacterial toxin."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Organisation, Structure and Functions",
+    "type": "Objective",
+    "questionNumber": 5,
+    "question": "The organelle responsible for the breakdown of old organelles and the digestion of bacteria is",
+    "options": ["lysosome.", "ribosome.", "nucleus.", "mitochondria."],
+    "answer": "A",
+    "explanation": "Lysosomes contain digestive enzymes that break down old organelles, cellular debris, and ingested bacteria."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Morphology/Anatomy",
+    "type": "Objective",
+    "questionNumber": 6,
+    "question": "The part labelled ii is called",
+    "diagramMissing": true,
+    "diagramNote": "⚠️ Diagram missing from PDF. Please refer to your original past question paper.",
+    "options": ["region of maturation.", "region of elongation.", "region of cell division.", "root cap."],
+    "answer": "N/A",
+    "explanation": "Cannot determine answer without the diagram."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Morphology/Anatomy",
+    "type": "Objective",
+    "questionNumber": 7,
+    "question": "Which of the parts contain dense mass of protoplasm?",
+    "diagramMissing": true,
+    "diagramNote": "⚠️ Diagram missing from PDF. Please refer to your original past question paper.",
+    "options": ["i", "ii", "iii", "iv"],
+    "answer": "N/A",
+    "explanation": "Cannot determine answer without the diagram."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 8,
+    "question": "Snapdragon plant has three genotypes: RR; rr and Rr. What is responsible for a situation where these genotypes produce three distinct phenotypes?",
+    "options": ["Polygenic inheritance.", "Multiples alleles.", "Incomplete dominance.", "Complete dominance."],
+    "answer": "C",
+    "explanation": "Snapdragon flower colour shows incomplete dominance: RR = red, rr = white, Rr = pink (intermediate phenotype), giving three phenotypes from three genotypes."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Transport System in Plants",
+    "type": "Objective",
+    "questionNumber": 9,
+    "question": "Which of these could be the reason why water is continuously transported to the leaves from the roots through the xylem vessels?",
+    "options": [
+      "Increase in water potential in the leaves and less solute in the leaves.",
+      "Increase in solute potential in the root and low water potential in the root.",
+      "High solute potential in the leaves and high water potential in the root.",
+      "Low solute potential in the leaves and low water potential in the root."
+    ],
+    "answer": "C",
+    "explanation": "Transpiration creates tension pulling water up. High solute concentration in leaves (low solute potential) and high water potential in roots drives water movement through xylem."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Morphology/Anatomy",
+    "type": "Objective",
+    "questionNumber": 10,
+    "question": "Which of these modified leaves is for defense purpose?",
+    "options": ["Phyllodes.", "Leaf tendrils.", "Leaf scales.", "Leaf spines."],
+    "answer": "D",
+    "explanation": "Leaf spines are modified leaves for defense against herbivores. Phyllodes are for photosynthesis, tendrils for climbing, scales for bud protection."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Objective",
+    "questionNumber": 11,
+    "question": "Ovary, style and the stigma of a flower are found in the",
+    "options": ["gynoecium.", "androecium.", "calyx.", "corolla."],
+    "answer": "A",
+    "explanation": "The gynoecium (pistil/carpel) is the female reproductive part consisting of ovary, style, and stigma."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Objective",
+    "questionNumber": 12,
+    "question": "The type of flowers that attach singly to either leaf axis or tip of branches are regarded as",
+    "options": ["inflorescence.", "solitary flower.", "imperfect flower.", "complete flower."],
+    "answer": "B",
+    "explanation": "Solitary flowers occur singly, attached directly to the stem or leaf axil. Inflorescence is a cluster of flowers."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Objective",
+    "questionNumber": 13,
+    "question": "A flower that is usually large and conspicuous can generally be pollinated by",
+    "options": ["insects.", "wind.", "rodents.", "water."],
+    "answer": "A",
+    "explanation": "Large, conspicuous, brightly coloured flowers with nectar are adapted for insect pollination (entomophily)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Tissues and Functions",
+    "type": "Objective",
+    "questionNumber": 14,
+    "question": "Which of these is inversely proportional to action of auxin?",
+    "options": ["Cytokinins.", "Gibberellins.", "Abscisic acid.", "Ethylene."],
+    "answer": "A",
+    "explanation": "Auxin promotes apical dominance; cytokinins promote lateral bud growth. Their actions are inversely proportional in this context."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Objective",
+    "questionNumber": 15,
+    "question": "Vegetative propagation using natural methods includes the following EXCEPT",
+    "options": ["Corm.", "Bulb.", "Rhizome.", "Budding."],
+    "answer": "D",
+    "explanation": "Budding is an artificial method of vegetative propagation (a form of grafting). Corms, bulbs, and rhizomes are natural methods."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Tissues and Functions",
+    "type": "Objective",
+    "questionNumber": 16,
+    "question": "A vegetable seller will use one of these hormones to maintain the green colour of vegetables.",
+    "options": ["Abscisic acid.", "Cytokinins.", "Auxin.", "Gibberellins."],
+    "answer": "B",
+    "explanation": "Cytokinins delay senescence and promote chlorophyll retention, keeping leafy vegetables fresh and green longer."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 17,
+    "question": "The aspect of Zoology that deals with the behaviour of animals is known as",
+    "options": ["Behavioural science.", "Ethology.", "Malacology.", "Herpetology."],
+    "answer": "B",
+    "explanation": "Ethology is the scientific study of animal behaviour under natural conditions."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 18,
+    "question": "The middle layer of the body wall in a diploblastic animal is termed",
+    "options": ["mesoderm.", "ectoderm.", "mesoglea.", "endoderm."],
+    "answer": "C",
+    "explanation": "Diploblastic animals have two germ layers (ectoderm and endoderm) with mesoglea as the non-cellular middle layer."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Evolution",
+    "type": "Objective",
+    "questionNumber": 19,
+    "question": "Birds and bats are both flying animals of different classes due to",
+    "options": ["divergent evolutionary adaptive features.", "convergent evolutionary adaptive features.", "parallel evolutionary adaptive features.", "unification of features."],
+    "answer": "B",
+    "explanation": "Birds (Aves) and bats (Mammalia) have wings that evolved independently — analogous structures from convergent evolution."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Ecology",
+    "type": "Objective",
+    "questionNumber": 20,
+    "question": "The process by which an organism survives in its environment is known as",
+    "options": ["evolution.", "adaptation.", "ecology.", "aestivation."],
+    "answer": "B",
+    "explanation": "Adaptation is the process by which an organism becomes better suited to its environment."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Microbial Ecology",
+    "type": "Objective",
+    "questionNumber": 21,
+    "question": "Which of the following is NOT a means of malaria control?",
+    "options": [
+      "Control the population and reproduction of mosquito.",
+      "Control the reproduction of Plasmodium sp in the human.",
+      "Remove stagnant water around human habitat.",
+      "Eating balanced diet and improving immune system of individual."
+    ],
+    "answer": "D",
+    "explanation": "Malaria control involves breaking transmission: mosquito control, parasite control, and environmental management. Diet/immune support helps recovery but is not a direct control method."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Physiological Processes",
+    "type": "Objective",
+    "questionNumber": 22,
+    "question": "The longest, heaviest and strongest bone in the human body is the",
+    "options": ["Humerus.", "Tibia.", "Skull.", "Femur."],
+    "answer": "D",
+    "explanation": "The femur (thigh bone) is the longest, heaviest, and strongest bone, supporting body weight."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Physiological Processes",
+    "type": "Objective",
+    "questionNumber": 23,
+    "question": "Which of these hormones is responsible for water reabsorption in mammalian kidney?",
+    "options": ["Oxytocin.", "Vasopressin.", "Somatotropin.", "Prolactin."],
+    "answer": "B",
+    "explanation": "Vasopressin (ADH) increases water reabsorption in kidney collecting ducts by inserting aquaporin channels."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 30,
+    "question": "Down's syndrome is as a result of chromosomal abnormalities which results in an individual with additional chromosome number of",
+    "options": ["13", "8", "12", "21"],
+    "answer": "D",
+    "explanation": "Down's syndrome (trisomy 21) is caused by an extra copy of chromosome 21."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Organisation, Structure and Functions",
+    "type": "Objective",
+    "questionNumber": 31,
+    "question": "Protists and bacteria are grouped into different domains because",
+    "options": [
+      "bacteria are not made of cells.",
+      "protists eat bacteria.",
+      "protists have a membrane-bounded nucleus, which bacterial cells lack.",
+      "bacteria decompose protists."
+    ],
+    "answer": "C",
+    "explanation": "Protists are eukaryotes with membrane-bound nuclei; bacteria are prokaryotes without nuclei or membrane-bound organelles."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Physiological Processes",
+    "type": "Objective",
+    "questionNumber": 32,
+    "question": "The term viviparity means",
+    "options": [
+      "ability of animals to give birth to young ones alive.",
+      "ability to lay eggs.",
+      "ability of animals to derive food from plant.",
+      "ability for parental care."
+    ],
+    "answer": "A",
+    "explanation": "Viviparity is giving birth to live young that developed inside the mother's body."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 33,
+    "question": "The organism that has a hydrostatic skeleton is",
+    "options": ["Tilapia.", "Lumbricus.", "Hydra.", "Planaria."],
+    "answer": "B",
+    "explanation": "Lumbricus (earthworm) has a classic hydrostatic skeleton — a fluid-filled coelom providing support and enabling peristaltic movement."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 34,
+    "question": "A feature that makes locomotion easy for fish is",
+    "options": ["scaly body.", "streamlined body.", "slimy body.", "lateral line."],
+    "answer": "B",
+    "explanation": "The streamlined body shape reduces water resistance (drag), making swimming more efficient."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Organisation, Structure and Functions",
+    "type": "Objective",
+    "questionNumber": 35,
+    "question": "Select the correct option that indicates the characteristics of a prokaryotic cell.",
+    "diagramMissing": true,
+    "diagramNote": "⚠️ Table: DNA Structure (Circular/Linear), Endoplasmic Reticulum (Present/Absent), Plasmid (Present/Absent), Ribosomal Size (Small/Large). Please refer to original past question paper.",
+    "options": [
+      "Circular, Absent, Present, Small",
+      "Circular, Present, Absent, Large",
+      "Linear, Absent, Present, Small",
+      "Linear, Present, Absent, Large"
+    ],
+    "answer": "A",
+    "explanation": "Prokaryotes have circular DNA, no membrane-bound organelles (ER absent), may have plasmids, and 70S ribosomes (smaller than eukaryotic 80S)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Physiological Processes",
+    "type": "Objective",
+    "questionNumber": 36,
+    "question": "A ten-year old boy was taken to an optician based on his complaint, the optician could only suggest the use of Vitamin A. The boy is probably suffering from which of the following?",
+    "options": ["Myopia.", "Hypermetropia.", "Nyctalopia.", "Astigmatism."],
+    "answer": "C",
+    "explanation": "Nyctalopia (night blindness) results from vitamin A deficiency, which is needed for rhodopsin production in rod cells."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Living Things in Nature and Biological Molecules",
+    "type": "Objective",
+    "questionNumber": 37,
+    "question": "Which polysaccharides are branched and which are unbranched? Select the correct option.",
+    "diagramMissing": true,
+    "diagramNote": "⚠️ Table: Branched/Unbranched pairs. Please refer to original past question paper.",
+    "options": [
+      "Amylopectin, Cellulose",
+      "Amylose, Cellulose",
+      "Cellulose, Amylose",
+      "Cellulose, Amylopectin"
+    ],
+    "answer": "A",
+    "explanation": "Amylopectin (in starch) is branched; cellulose is unbranched. Amylose is also unbranched."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 38,
+    "question": "Immediately after which stage in mitosis in an animal cell does the cytoplasm start to divide?",
+    "options": ["Anaphase.", "Telophase.", "Metaphase.", "Prophase."],
+    "answer": "B",
+    "explanation": "Cytokinesis begins during telophase after chromosomes reach the poles and the nuclear envelope reforms."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 42,
+    "question": "Which of the following is NOT a feature common to most animals?",
+    "options": [
+      "Asexual reproduction.",
+      "Development into a fixed body plan.",
+      "Specialized tissues.",
+      "Heterotrophic nutrient sourcing."
+    ],
+    "answer": "A",
+    "explanation": "Most animals reproduce sexually, though some can reproduce asexually. Sexual reproduction is the predominant mode."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Objective",
+    "questionNumber": 43,
+    "question": "Which of these listed fishes is a member of the subclass Osteichthyes?",
+    "options": ["Tilapia.", "Skate.", "Shark.", "Ray."],
+    "answer": "A",
+    "explanation": "Tilapia is a bony fish (Osteichthyes). Sharks, skates, and rays are cartilaginous fish (Chondrichthyes)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Structures, Morphology and Characteristics of Microorganisms",
+    "type": "Objective",
+    "questionNumber": 44,
+    "question": "An example of acellular microorganism is",
+    "options": ["bacterium.", "fungus.", "archaea.", "virus."],
+    "answer": "D",
+    "explanation": "Viruses are acellular — they are not composed of cells and consist of nucleic acid surrounded by a protein coat."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Microbial Ecology",
+    "type": "Objective",
+    "questionNumber": 45,
+    "question": "The process in which bacterial DNA is moved from one bacterium to another by a bacteriophage is referred to as",
+    "options": ["transformation.", "conjugation.", "transportation.", "transduction."],
+    "answer": "D",
+    "explanation": "Transduction is the transfer of bacterial DNA via a bacteriophage. Transformation is uptake of naked DNA; conjugation is direct transfer via pilus."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Nervous System",
+    "type": "Objective",
+    "questionNumber": 46,
+    "question": "The gaps in the sheath between successive Schwann cells are referred to as",
+    "options": ["Myelin sheath.", "Axons.", "Node of Ranvier.", "Dendrites."],
+    "answer": "C",
+    "explanation": "Nodes of Ranvier are gaps in the myelin sheath between Schwann cells, allowing saltatory conduction."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Objective",
+    "questionNumber": 47,
+    "question": "A fertilized matured ovary in plant is referred to as",
+    "options": ["leaf.", "fruit.", "root.", "stem."],
+    "answer": "B",
+    "explanation": "A fruit develops from a fertilized, mature ovary after fertilization. The ovary wall becomes the pericarp."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 48,
+    "question": "People with sickle cell anaemia have haemoglobin",
+    "options": [
+      "A and are heterozygous recessive.",
+      "S and are heterozygous recessive.",
+      "S and are homozygous recessive.",
+      "A and are homozygous recessive."
+    ],
+    "answer": "C",
+    "explanation": "Sickle cell anaemia patients have haemoglobin S (HbS) and are homozygous recessive (HbSS). Heterozygotes (HbAS) have sickle cell trait."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 49,
+    "question": "Each of the following events takes place during mitosis:\nI. Centromeres divide\nII. Chromatids move to opposite poles of the cell\nIII. Chromosomes line up along the equator of the spindle\nIV. Chromosomes uncoil\nV. Two sister chromatids are joined by a centromere.\nIn which order does the events take place?",
+    "diagramMissing": true,
+    "diagramNote": "⚠️ Diagram/order missing from PDF. Please refer to your original past question paper.",
+    "options": [
+      "I, II, III, IV, V",
+      "V, III, II, IV, I",
+      "III, V, I, II, IV",
+      "V, III, I, II, IV"
+    ],
+    "answer": "D",
+    "explanation": "Order: V (chromatids joined — interphase/S phase), III (chromosomes align — metaphase), I (centromeres divide — anaphase), II (chromatids move — anaphase), IV (chromosomes uncoil — telophase)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Objective",
+    "questionNumber": 50,
+    "question": "Centromere is important for",
+    "options": [
+      "replication of DNA.",
+      "movement of chromosomes towards the pole.",
+      "cytoplasmic cleavage.",
+      "mis-segregation of chromosome."
+    ],
+    "answer": "B",
+    "explanation": "The centromere is the attachment site for spindle fibres, enabling chromosome movement toward poles during anaphase."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Ecology",
+    "type": "Objective",
+    "questionNumber": 51,
+    "question": "One of the following is correct about the use of a barometer.",
+    "options": [
+      "To determine atmospheric pressure.",
+      "To measure relative humidity.",
+      "To measure transparency and light absorption on land.",
+      "To measure the slope of an area of land."
+    ],
+    "answer": "A",
+    "explanation": "A barometer measures atmospheric pressure. A hygrometer measures humidity; a Secchi disk measures light; a clinometer measures slope."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Ecology",
+    "type": "Objective",
+    "questionNumber": 52,
+    "question": "Which of the following is NOT a method of population studies?",
+    "options": [
+      "Capture and label method.",
+      "Quadrat sampling method.",
+      "Transect sampling method.",
+      "Capture and recapture method."
+    ],
+    "answer": "A",
+    "explanation": "'Capture and label' is not a standard method name. Standard methods are quadrat sampling, transect sampling, and capture-recapture (mark-recapture)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Essay",
+    "questionNumber": "1",
+    "question": "(a) Define the following: i. Genes ii. Alleles iii. Homozygous organism iv. Heterozygous organism v. Dominant allele vi. Recessive allele vii. Test cross viii. Sex-linked genes ix. Rhesus x. Albinism.\n(b) The following set of data represents the lengths in millimeters of 20 maize fruits harvested and measured by students during a biology practical session.\nLength (mm) of Maize fruits: 100, 120, 125, 140, 140, 110, 100, 150, 140, 130, 135, 125, 140, 120, 130, 120, 130, 155, 140, 150\nArrange the set of data from lowest to highest values. Calculate the i. Mean ii. Median iii. Mode iv. Range\n(c) Define genetic variation.",
+    "options": [],
+    "modelAnswer": "(a) i. Gene: A segment of DNA coding for a specific protein/trait. ii. Allele: Alternative form of a gene. iii. Homozygous: Identical alleles for a gene. iv. Heterozygous: Different alleles for a gene. v. Dominant allele: Expresses trait when present in single copy. vi. Recessive allele: Expresses only when homozygous. vii. Test cross: Cross with homozygous recessive to determine unknown genotype. viii. Sex-linked genes: Genes on sex chromosomes. ix. Rhesus: Rh antigen on red blood cells. x. Albinism: Absence of melanin pigmentation.\n\n(b) Sorted: 100,100,110,120,120,120,125,125,130,130,130,135,140,140,140,140,140,150,150,155. Mean=2600/20=130mm. Median=(130+130)/2=130mm. Mode=140mm. Range=155-100=55mm.\n\n(c) Genetic variation: Diversity in genetic makeup within a population, arising from mutations, gene flow, and sexual reproduction."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Ecology",
+    "type": "Essay",
+    "questionNumber": "2",
+    "question": "(a) A recent ecological study in a community, put the mass of organisms found as follow: Rats 2000g/m², Man 600g/m², Yam 4000g/m², Locust 3500g/m². Represent this information using a pyramid of Biomass.\n(b) What is trophic level of each organism?",
+    "options": [],
+    "modelAnswer": "(a) Pyramid: Base (Producer): Yam 4000g/m² → Primary consumers: Rats 2000g/m², Locust 3500g/m² → Secondary consumer: Man 600g/m².\n(b) Trophic levels: Yam = Producer (1st). Rats/Locust = Primary consumers (2nd). Man = Secondary consumer (3rd)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Microbial Ecology",
+    "type": "Essay",
+    "questionNumber": "3",
+    "question": "(a) Distinguish between Natural Active Immunity and Artificial Active Immunity.\n(b) Describe the process of binary fission in prokaryotic cells.\n(c) Define and provide example of cases of pandemic and epidemic diseases.\n(d) Outline the steps of the Koch's postulate and state how it can be applied in medical microbiology.",
+    "options": [],
+    "modelAnswer": "(a) Natural Active: Acquired through natural infection, body produces own antibodies. Artificial Active: Acquired through vaccination, body produces antibodies in response to introduced antigen.\n(b) Binary fission: Circular DNA replicates, cell elongates, DNA copies separate, cell divides into two identical daughter cells.\n(c) Epidemic: Sudden outbreak in a specific region (e.g., Ebola). Pandemic: Spreads across countries/continents (e.g., COVID-19).\n(d) Koch's Postulates: 1. Organism present in every case. 2. Isolated in pure culture. 3. Pure culture causes disease in healthy host. 4. Re-isolated from experimental host. Applied to establish causal link between microorganism and disease."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Microbial Ecology",
+    "type": "Essay",
+    "questionNumber": "4",
+    "question": "(a) Using a table, outline THREE differences between primary immune response and secondary immune response.\n(b) List FOUR differences between bacteriophage and bacteria.\n(c) Copy and complete the table below:\nNutritional Type | Energy Source | Electron Source | Carbon Source\nPhotolithoautotrophs | | |\nChemoorganoheterotrophs | | |",
+    "options": [],
+    "modelAnswer": "(a) Primary vs Secondary: Primary: slow onset, low antibody level, short duration, no memory cells. Secondary: rapid onset, high antibody level, long duration, memory cells present.\n(b) Bacteriophage vs Bacteria: 1. Virus vs prokaryote. 2. Acellular vs cellular. 3. Requires host vs independent reproduction. 4. DNA or RNA vs both.\n(c) Photolithoautotrophs: Light/Inorganic/CO₂. Chemoorganoheterotrophs: Chemical organic/Organic/Organic."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Tissues and Functions",
+    "type": "Essay",
+    "questionNumber": "5",
+    "question": "(a) Write briefly TWO points on each of the following plant hormones: i. Gibberellins ii. Auxin iii. Cytokinin iv. Ethylene",
+    "options": [],
+    "modelAnswer": "i. Gibberellins: Promote stem elongation; break seed dormancy. ii. Auxin: Promotes cell elongation; apical dominance. iii. Cytokinin: Promotes cell division; delays senescence. iv. Ethylene: Promotes fruit ripening; induces abscission."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Plant Reproduction",
+    "type": "Essay",
+    "questionNumber": "6",
+    "question": "(a) Define fertilization.\n(b) Differentiate between seeds and fruits of plants in a tabular form.\n(c) Describe the process of fertilization in plants.",
+    "options": [],
+    "modelAnswer": "(a) Fertilization: Fusion of male and female gametes to form a diploid zygote.\n(b) Seed: from ovule, contains embryo + stored food, seed coat. Fruit: from ovary, protects seed + aids dispersal, pericarp.\n(c) Pollination → pollen germination → pollen tube growth → double fertilization (sperm + egg = zygote 2n; sperm + polar nuclei = endosperm 3n) → embryo development."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Essay",
+    "questionNumber": "7",
+    "question": "(a) Give SIX characteristics of the sub-kingdom protozoa.\n(b) Complete the table below by showing ONE example of each class of protozoa.\nGroups | Free living examples | Parasitic forms examples\nSarcodina | |\nMastigophora (Flagellates) | |\nCiliophora (Ciliates) | |\nApicomplexa (sporozoans) | |\n(c) Differentiate between Paramecium and Amoeba.",
+    "options": [],
+    "modelAnswer": "(a) Six characteristics: Unicellular, eukaryotic, mostly aquatic, heterotrophic, locomotion by pseudopodia/flagella/cilia, asexual (binary fission) and sexual (conjugation).\n(b) Sarcodina: Amoeba/Entamoeba. Mastigophora: Euglena/Trypanosoma. Ciliophora: Paramecium/Balantidium. Apicomplexa: none/Plasmodium.\n(c) Paramecium vs Amoeba: fixed vs irregular shape; cilia vs pseudopodia; oral groove vs phagocytosis; two nuclei vs one nucleus."
+  },
+  {
+    "subject": "Biology",
+    "year": 2022,
+    "category": "Physiological Processes",
+    "type": "Essay",
+    "questionNumber": "8",
+    "question": "(a) List FOUR reasons why transport is necessary in animals.\n(b) Itemize SIX functions of blood.\n(c) Differentiate between arteries and veins.\n(d) List FOUR functions of the skeleton.",
+    "options": [],
+    "modelAnswer": "(a) Four reasons: Distribute O₂ and nutrients; remove waste; transport hormones; maintain homeostasis.\n(b) Six functions: O₂/CO₂ transport; nutrient/hormone transport; waste removal; temperature regulation; immune defense; blood clotting.\n(c) Arteries vs Veins: away from heart/toward heart; thick/thin walls; narrow/wide lumen; no valves/valves; high/low pressure.\n(d) Four functions: Support; protection; movement; mineral storage."
+  }
+]

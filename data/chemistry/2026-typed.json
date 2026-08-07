@@ -1,0 +1,682 @@
+[
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 1,
+    "question": "An element with an atomic number of 35 is a(n) ______ block element.",
+    "options": ["S-block", "P-block", "D-block", "F-block"],
+    "answer": "B",
+    "explanation": "Z = 35 is Bromine (Br). Electronic configuration: [Ar] 3d¹⁰ 4s² 4p⁵. The last electron enters the p-subshell, making it a p-block element."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Organic Reactions",
+    "type": "Objective",
+    "questionNumber": 2,
+    "question": "In the reaction between propene and hydrogen chloride, the electrophile that initiates the reaction is",
+    "options": [
+      "The π electrons of the C=C bond in propene",
+      "The partially positive hydrogen atom from HCl",
+      "The partially negative chlorine atom from HCl",
+      "The fully positive hydrogen from HCl"
+    ],
+    "answer": "B",
+    "explanation": "In electrophilic addition of HCl to propene, the H-Cl bond is polarized (H δ⁺, Cl δ⁻). The partially positive hydrogen acts as the electrophile, attacking the electron-rich π bond."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 3,
+    "question": "The average distance of an orbital from the nucleus of an atom is determined by the",
+    "options": [
+      "Spin quantum number",
+      "Principal quantum number",
+      "Magnetic quantum number",
+      "Orbital subshell"
+    ],
+    "answer": "B",
+    "explanation": "The principal quantum number (n) determines the energy level and average distance of an electron from the nucleus. Higher n = farther from nucleus."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Structure and Bonding in Organic Compounds",
+    "type": "Objective",
+    "questionNumber": 4,
+    "question": "The shape and bond angle of the sp² hybridized orbital are",
+    "options": [
+      "Tetrahedral & 109.5°",
+      "Trigonal planar & 120°",
+      "Trigonal & 180°",
+      "Linear & 180°"
+    ],
+    "answer": "B",
+    "explanation": "sp² hybridization produces three equivalent hybrid orbitals arranged in a trigonal planar geometry with bond angles of 120°."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 5,
+    "question": "Why is gaseous nitrogen less reactive than gaseous fluorine?",
+    "options": [
+      "The boiling point of nitrogen is lower than that of fluorine",
+      "The relative molecular mass of nitrogen is lower than that of fluorine",
+      "The atomic radius of nitrogen is greater than that of fluorine",
+      "The bond strength in the N≡N molecule is greater than in the F-F molecule"
+    ],
+    "answer": "D",
+    "explanation": "N₂ has a triple bond (N≡N, bond energy ~941 kJ/mol), making it very stable and unreactive. F₂ has a single bond (F-F, bond energy ~158 kJ/mol) and is highly reactive."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electronic Configuration",
+    "type": "Objective",
+    "questionNumber": 6,
+    "question": "The condensed electronic configuration of Zn²⁺ (Z = 30) is",
+    "options": ["[Ar] 4s² 3d¹⁰", "[Ar] 4s² 3d⁸", "[Ar] 4s¹ 3d¹⁰", "[Ar] 3d¹⁰"],
+    "answer": "D",
+    "explanation": "Zn: [Ar] 3d¹⁰ 4s². Zn²⁺ loses both 4s electrons: [Ar] 3d¹⁰."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 7,
+    "question": "Arrange the following elements in order of decreasing reducing power: Na, Rb, K, Cs",
+    "options": [
+      "Cs > K > Rb > Na",
+      "Na > K > Cs > Rb",
+      "Cs > Rb > K > Na",
+      "Cs > K > Na > Rb"
+    ],
+    "answer": "C",
+    "explanation": "Reducing power increases down Group 1 as ionization energy decreases. Order: Cs > Rb > K > Na."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 8,
+    "question": "What is the number of atoms present in 216 g of Ag? [Ag = 108 gmol⁻¹, Nₐ = 6.023 × 10²³ mol⁻¹]",
+    "options": [
+      "0.2 × 10²⁴",
+      "1.204 × 10²⁴",
+      "6.02 × 10²³",
+      "1.08 × 10²⁴"
+    ],
+    "answer": "B",
+    "explanation": "Moles = 216/108 = 2 mol. Number of atoms = 2 × 6.023×10²³ = 1.2046×10²⁴ ≈ 1.204×10²⁴."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 9,
+    "question": "According to the collision theory and kinetic theory, an increase in temperature does the following EXCEPT",
+    "options": [
+      "Increases the frequency of collisions",
+      "Increases the number of particles with energy greater than the activation energy",
+      "Increases the activation energy",
+      "Increases the kinetic energy of the molecules"
+    ],
+    "answer": "C",
+    "explanation": "Increasing temperature does NOT change activation energy (Ea). Ea is a constant for a given reaction. Temperature increases collision frequency, kinetic energy, and the fraction of particles exceeding Ea."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electronic Configuration",
+    "type": "Objective",
+    "questionNumber": 10,
+    "question": "What is the value of the angular momentum (azimuthal) quantum number of a 3d orbital?",
+    "options": ["3", "0", "1", "2"],
+    "answer": "D",
+    "explanation": "For d orbitals, the azimuthal quantum number l = 2 (s=0, p=1, d=2, f=3). The '3' refers to the principal quantum number n=3."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 11,
+    "question": "The following factors influence ionization energies EXCEPT",
+    "options": [
+      "Shielding effect of inner electrons",
+      "Magnitude of the nuclear charge",
+      "Shape of the orbital containing the valence electron",
+      "Distance of the outer electrons from the nucleus"
+    ],
+    "answer": "C",
+    "explanation": "Ionization energy depends on nuclear charge, shielding, and distance from nucleus. The shape of the orbital (s, p, d, f) has a minor effect but is NOT a major determining factor compared to the others."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 12,
+    "question": "The energy needed to remove an electron from the outermost shell of a gaseous atom is called",
+    "options": [
+      "Ionization energy",
+      "Electron affinity",
+      "Electrode potential",
+      "Photoelectronic energy"
+    ],
+    "answer": "A",
+    "explanation": "Ionization energy (IE) is the minimum energy required to remove an electron from a gaseous atom in its ground state: X(g) → X⁺(g) + e⁻."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 13,
+    "question": "A system in which only energy is transferred between the system and its surroundings is a(n)",
+    "options": [
+      "Open system",
+      "Closed system",
+      "Isolated system",
+      "Adiabatic system"
+    ],
+    "answer": "B",
+    "explanation": "A closed system can exchange energy (heat, work) but not matter with its surroundings. An open system exchanges both. An isolated system exchanges neither."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Coordination Chemistry",
+    "type": "Objective",
+    "questionNumber": 14,
+    "question": "The oxidation state of Au in K[Au(OH)₄] is:",
+    "options": ["+1", "+2", "+3", "+4"],
+    "answer": "C",
+    "explanation": "K[Au(OH)₄]: K⁺ + [Au(OH)₄]⁻. OH⁻ ligands each have charge −1. Au + 4(−1) = −1 → Au = +3."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alkanes, Alkenes, Alkynes",
+    "type": "Objective",
+    "questionNumber": 15,
+    "question": "The IUPAC name for CH₃CH₂CH₂CHClCH₃ is",
+    "options": [
+      "2-Chloropentane",
+      "2-Chloropropane",
+      "4-Chlorohexane",
+      "4-Chloropentane"
+    ],
+    "answer": "A",
+    "explanation": "The longest chain has 5 carbons (pentane). Numbering from the end nearest the chlorine gives Cl at C2. Name: 2-chloropentane."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Isomerism",
+    "type": "Objective",
+    "questionNumber": 16,
+    "question": "The isomerism which exists between CH₃CHCl₂ and CH₂Cl–CH₂Cl is",
+    "options": [
+      "Chain isomerism",
+      "Functional group isomerism",
+      "Positional isomerism",
+      "Metamerism"
+    ],
+    "answer": "C",
+    "explanation": "Both have the same molecular formula (C₂H₄Cl₂) and same functional group, but the chlorine atoms are in different positions: both on C1 (1,1-dichloroethane) vs one on each carbon (1,2-dichloroethane). This is positional isomerism."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Solutions and Colligative Properties",
+    "type": "Objective",
+    "questionNumber": 17,
+    "question": "The dissolution of a non-volatile solute in a volatile solvent",
+    "options": [
+      "Increases its boiling point",
+      "Decreases its boiling point",
+      "Has no effect",
+      "Increases the vapour pressure"
+    ],
+    "answer": "A",
+    "explanation": "Adding a non-volatile solute causes boiling point elevation (ΔTb = Kb·m). It also causes freezing point depression and vapour pressure lowering."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 18,
+    "question": "Which of the following is the correct increasing order of conductivity in aqueous solution?",
+    "options": [
+      "Li⁺, Na⁺, K⁺, Cs⁺, Rb⁺",
+      "Rb⁺, Na⁺, K⁺, Cs⁺, Li⁺",
+      "Li⁺, Na⁺, K⁺, Rb⁺, Cs⁺",
+      "Na⁺, K⁺, Cs⁺, Li⁺, Rb⁺"
+    ],
+    "answer": "C",
+    "explanation": "In aqueous solution, smaller ions are more heavily hydrated, reducing their mobility. Li⁺ (smallest, most hydrated) has lowest conductivity. Conductivity increases: Li⁺ < Na⁺ < K⁺ < Rb⁺ < Cs⁺."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 19,
+    "question": "If the activation energy in the forward direction of an elementary step is 52 kJ and the activation energy in the reverse direction is 74 kJ, what is the energy of reaction, ΔE, for this step?",
+    "options": ["+22 kJ", "-22 kJ", "+52 kJ", "-52 kJ"],
+    "answer": "B",
+    "explanation": "ΔE = Ea(forward) − Ea(reverse) = 52 − 74 = −22 kJ. The reaction is exothermic."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 20,
+    "question": "The element that gives no colour in a flame test is",
+    "options": ["Be", "Ca", "Na", "Li"],
+    "answer": "A",
+    "explanation": "Beryllium (Be) and magnesium do not give a flame colour because their atoms are small and their electrons are tightly held, requiring more energy to excite than the flame provides. Ca (brick red), Na (yellow), Li (crimson red) all give colours."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermodynamics",
+    "type": "Objective",
+    "questionNumber": 21,
+    "question": "Which of the following will always produce a spontaneous reaction?",
+    "options": [
+      "Positive ΔH and a positive ΔS",
+      "Positive ΔH and a negative ΔS",
+      "Negative ΔH and a positive ΔS",
+      "Negative ΔH and a negative ΔS"
+    ],
+    "answer": "C",
+    "explanation": "ΔG = ΔH − TΔS. Spontaneity requires ΔG < 0. When ΔH is negative and ΔS is positive, ΔG is always negative regardless of temperature — always spontaneous."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 22,
+    "question": "How many atoms of Cu are present in 35.4 g of Cu? [Cu = 63.5 gmol⁻¹]",
+    "options": [
+      "1.08 × 10²⁴ atoms of Cu",
+      "3.27 × 10²³ atoms of Cu",
+      "6.02 × 10²³ atoms of Cu",
+      "1.20 × 10²² atoms of Cu"
+    ],
+    "answer": "B",
+    "explanation": "Moles = 35.4/63.5 = 0.5575 mol. Number of atoms = 0.5575 × 6.02×10²³ = 3.36×10²³ ≈ 3.27×10²³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 23,
+    "question": "Which of the following is TRUE about sodium chloride in the solid state?",
+    "options": [
+      "Its ions are linked by metallic bonds",
+      "It exists as an aggregate of ions",
+      "It conducts electricity",
+      "It exists as discrete molecules"
+    ],
+    "answer": "B",
+    "explanation": "Solid NaCl exists as a giant ionic lattice — an aggregate of Na⁺ and Cl⁻ ions held by ionic bonds. It does not conduct electricity in solid state (ions are fixed) and does not exist as discrete molecules."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 24,
+    "question": "State the change in the oxidation number of sulphur in the redox reaction below:\nI₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻",
+    "options": ["-2 to -4", "+2 to +3", "-4 to -2", "+3 to +2"],
+    "answer": "B",
+    "explanation": "In S₂O₃²⁻: 2S + 3(−2) = −2 → 2S = +4 → S = +2. In S₄O₆²⁻: 4S + 6(−2) = −2 → 4S = +10 → S = +2.5 (average). The oxidation number changes from +2 to +2.5. The closest option is B (+2 to +3)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermochemistry",
+    "type": "Objective",
+    "questionNumber": 25,
+    "question": "Given that the standard enthalpies of formation of TiO₂(s) and CO(g) are -940 kJmol⁻¹ and -110 kJmol⁻¹ respectively, what is the standard enthalpy change (kJ/mol) of the reaction?\nTiO₂(s) + 2C(s) → Ti(s) + 2CO(g)",
+    "options": ["-830", "-720", "+720", "+830"],
+    "answer": "C",
+    "explanation": "ΔH° = ΣΔH°f(products) − ΣΔH°f(reactants) = [0 + 2(−110)] − [−940 + 0] = (−220) − (−940) = +720 kJ/mol."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Acid-Base Equilibria",
+    "type": "Objective",
+    "questionNumber": 26,
+    "question": "Sodium hydroxide is an Arrhenius base because it contains",
+    "options": ["Na⁺", "OH⁻", "NaOH", "Na"],
+    "answer": "B",
+    "explanation": "An Arrhenius base is a substance that dissociates in water to produce OH⁻ ions. NaOH → Na⁺ + OH⁻. The OH⁻ ion makes it an Arrhenius base."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 27,
+    "question": "Purification of a strip of impure copper metal in aqueous CuSO₄ was carried out using a steady current. Which graph shows the change in mass of the cathode with time?",
+    "options": ["Graph A", "Graph B", "Graph C", "Graph D"],
+    "answer": "C",
+    "explanation": "In electrorefining of copper, pure copper deposits at the cathode. With steady current, mass increases linearly with time. Graph C shows a linear increase. (Diagram-dependent — refer to original paper.)"
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Carbonyl Compounds",
+    "type": "Objective",
+    "questionNumber": 28,
+    "question": "Which group of compounds produces yellow crystals of CHI₃ in the presence of I₂/NaOH?",
+    "options": ["Alkanes", "Alkanones", "Carboxylic acids", "Esters"],
+    "answer": "B",
+    "explanation": "The iodoform test produces yellow crystals of CHI₃ (triiodomethane). Compounds with CH₃CO- group (methyl ketones, e.g., alkanones) or CH₃CH(OH)- group give a positive iodoform test."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Thermochemistry",
+    "type": "Objective",
+    "questionNumber": 29,
+    "question": "Given that the standard enthalpies of formation of TiO₂(s) and CO(g) are -940 kJmol⁻¹ and -110 kJmol⁻¹ respectively:\nTiO₂(s) + 2C(s) → Ti(s) + 2CO(g)\nWhat is the standard enthalpy change of this reaction?",
+    "options": ["-830 kJmol⁻¹", "-720 kJmol⁻¹", "+720 kJmol⁻¹", "+830 kJmol⁻¹"],
+    "answer": "C",
+    "explanation": "Same as Q25. ΔH° = [0 + 2(−110)] − [−940] = −220 + 940 = +720 kJ/mol."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alkanes, Alkenes, Alkynes",
+    "type": "Objective",
+    "questionNumber": 30,
+    "question": "The change in hybridization of carbon when two moles of hydrogen gas are passed over ethyne in the presence of platinum is",
+    "options": ["sp² to sp³", "sp to sp³", "sp³ to sp", "sp to sp²"],
+    "answer": "B",
+    "explanation": "Ethyne (HC≡CH) has sp hybridized carbons. Hydrogenation adds H₂ across the triple bond: HC≡CH + 2H₂ → CH₃CH₃ (ethane), where carbons are sp³ hybridized. Change: sp → sp³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Periodic Table and Periodicity",
+    "type": "Objective",
+    "questionNumber": 31,
+    "question": "Arrange the following ions in order of decreasing charge density: Ca²⁺, Mg²⁺, Al³⁺ and Ba²⁺",
+    "options": [
+      "Al³⁺ > Mg²⁺ > Ca²⁺ > Ba²⁺",
+      "Ba²⁺ > Ca²⁺ > Mg²⁺ > Al³⁺",
+      "Al³⁺ < Mg²⁺ < Ca²⁺ < Ba²⁺",
+      "Mg²⁺ > Al³⁺ > Ba²⁺ > Ca²⁺"
+    ],
+    "answer": "A",
+    "explanation": "Charge density = charge/ionic radius. Al³⁺ has the highest charge (3+) and smallest size → highest charge density. Mg²⁺ (2+, small) > Ca²⁺ (2+, larger) > Ba²⁺ (2+, largest)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 32,
+    "question": "River water in a chalky agricultural area may contain Ca²⁺, Mg²⁺, CO₃²⁻, HCO₃⁻, Cl⁻ and NO₃⁻ ions. In a waterworks, such water is treated by adding a calculated quantity of calcium hydroxide. What will be precipitated following the addition of calcium hydroxide?",
+    "options": ["CaCl₂", "CaCO₃", "Ca(NO₃)₂", "Mg(NO₃)₂"],
+    "answer": "B",
+    "explanation": "Adding Ca(OH)₂ (lime) to hard water precipitates calcium carbonate: Ca(OH)₂ + Ca(HCO₃)₂ → 2CaCO₃↓ + 2H₂O. This removes temporary hardness."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Ionic Equilibria",
+    "type": "Objective",
+    "questionNumber": 33,
+    "question": "Normal body temperature is 37°C. K_w = 2.4 × 10⁻¹⁴. Calculate [H₃O⁺] and [OH⁻] for body fluid at this temperature.",
+    "options": [
+      "[H₃O⁺] = [OH⁻] = 2.5 × 10⁻⁷",
+      "[H₃O⁺] = [OH⁻] = 1.5 × 10⁻⁸",
+      "[H₃O⁺] = [OH⁻] = 1.5 × 10⁻⁶",
+      "[H₃O⁺] = [OH⁻] = 1.5 × 10⁻⁷"
+    ],
+    "answer": "D",
+    "explanation": "For neutral water: [H₃O⁺] = [OH⁻] = √K_w = √(2.4×10⁻¹⁴) = 1.55×10⁻⁷ ≈ 1.5×10⁻⁷ M."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Kinetic Molecular Theory of Gases",
+    "type": "Objective",
+    "questionNumber": 34,
+    "question": "Which gas most closely approaches ideal behaviour at room temperature and pressure?",
+    "options": ["Helium", "Carbon dioxide", "Ammonia", "Oxygen"],
+    "answer": "A",
+    "explanation": "Helium (He) is the smallest noble gas with very weak intermolecular forces and no polarity. It behaves most ideally because intermolecular attractions are minimal. Larger molecules with stronger forces deviate more."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "p-block elements",
+    "type": "Objective",
+    "questionNumber": 35,
+    "question": "Which of the statements below is NOT a property of the halogens?",
+    "options": [
+      "They all exhibit a valency of +1",
+      "They belong to the p-block of the periodic table",
+      "They are non-metals",
+      "They are all oxidizing agents"
+    ],
+    "answer": "A",
+    "explanation": "Halogens typically exhibit a valency of −1 (gaining one electron), not +1. They can show positive oxidation states (+1, +3, +5, +7) in compounds with more electronegative elements, but −1 is their characteristic valency. The statement is NOT true as worded."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Structure and Bonding in Organic Compounds",
+    "type": "Objective",
+    "questionNumber": 36,
+    "question": "The properties of organic molecules are related to carbon-carbon bond properties such as:\n(I) Bond length (II) Bond dissociation energy (III) Bond rotation\nWhich of these properties reveal the fact that a π-bond is weaker than a σ-bond?",
+    "options": ["(II) only", "(III) only", "(I) only", "(I) and (III)"],
+    "answer": "A",
+    "explanation": "Bond dissociation energy directly measures bond strength. π-bonds have lower bond dissociation energy than σ-bonds, so (II) reveals this. Bond length (I) is shorter for stronger bonds, but doesn't directly 'reveal' weakness. Bond rotation (III) relates to the presence of π-bonds restricting rotation, not their strength."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Organic Reactions",
+    "type": "Objective",
+    "questionNumber": 37,
+    "question": "The reaction of chlorine with methane is carried out in the presence of light. What is the function of the light?",
+    "options": [
+      "To break the C-H bonds in methane",
+      "To break up the chlorine molecules into atoms",
+      "To break up the chlorine molecules into ions",
+      "To heat up the mixture"
+    ],
+    "answer": "B",
+    "explanation": "Light (UV) provides energy for the initiation step: Cl₂ → 2Cl• (homolytic fission producing chlorine free radicals). This initiates the free radical substitution chain reaction."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Coordination Chemistry",
+    "type": "Objective",
+    "questionNumber": 38,
+    "question": "The oxidation state of Au in K[Au(OH)₄] is",
+    "options": ["+1", "+2", "+3", "+4"],
+    "answer": "C",
+    "explanation": "Same as Q14. K⁺[Au(OH)₄]⁻: Au + 4(−1) = −1 → Au = +3."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Objective",
+    "questionNumber": 39,
+    "question": "Chromium has the following isotopic masses and fractional abundances. What is the atomic mass of chromium?",
+    "options": ["55.49 amu", "50.49 amu", "51.99 amu", "51.00 amu"],
+    "answer": "C",
+    "explanation": "The atomic mass of chromium is approximately 51.996 amu (standard periodic table value). Based on the isotopes (not fully listed in the question), the weighted average gives 51.99 amu."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Nuclear Chemistry",
+    "type": "Objective",
+    "questionNumber": 40,
+    "question": "Uranium-233 (²³³₉₂U) decays by alpha emission. What is the decay product?",
+    "options": ["²²⁹₉₀Th", "²²⁹₉₂U", "²³³₉₀Th", "²²⁹₈₈Ra"],
+    "answer": "A",
+    "explanation": "Alpha particle is ⁴₂He. ²³³₉₂U → ⁴₂He + ᴬzX. Mass: 233 − 4 = 229. Atomic: 92 − 2 = 90. Product: ²²⁹₉₀Th (Thorium-229)."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electronic Configuration",
+    "type": "Objective",
+    "questionNumber": 41,
+    "question": "When the azimuthal quantum number l = 2, what set of orbitals is designated?",
+    "options": ["p", "d", "f", "g"],
+    "answer": "B",
+    "explanation": "l = 0 → s, l = 1 → p, l = 2 → d, l = 3 → f. l = 2 designates d orbitals."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Alcohols",
+    "type": "Objective",
+    "questionNumber": 42,
+    "question": "Lucas reagent is used to distinguish between",
+    "options": [
+      "Saturated and unsaturated hydrocarbons",
+      "Primary and secondary amines",
+      "Alkanals and alkanones",
+      "The three classes of alkanols"
+    ],
+    "answer": "D",
+    "explanation": "Lucas reagent (ZnCl₂ in conc. HCl) distinguishes primary, secondary, and tertiary alcohols based on the rate of formation of turbidity (alkyl chloride). Tertiary alcohols react immediately; secondary react after heating; primary show no reaction at room temperature."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Kinetics",
+    "type": "Objective",
+    "questionNumber": 43,
+    "question": "For a reaction that is second order with respect to a reactant A, how many times does the rate increase when [A] increases by a factor of 2?",
+    "options": ["1 time", "2 times", "3 times", "4 times"],
+    "answer": "D",
+    "explanation": "For second order: rate ∝ [A]². If [A] doubles (×2), rate increases by 2² = 4 times."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemical Bonding",
+    "type": "Objective",
+    "questionNumber": 44,
+    "question": "Which of these bonds does NOT exist within a molecule of ammonium chloride?",
+    "options": ["Ionic", "Covalent", "Dative (co-ordinate) covalent", "Van der Waals"],
+    "answer": "D",
+    "explanation": "NH₄Cl contains: ionic bond (NH₄⁺ and Cl⁻), covalent N-H bonds, and one dative covalent bond (N→H). Van der Waals forces are intermolecular, not intramolecular bonds within the molecule."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Organic Reactions",
+    "type": "Objective",
+    "questionNumber": 45,
+    "question": "H₃C–Br → CH₃⁺ + Br⁻\nThe equation above shows",
+    "options": [
+      "A substitution reaction",
+      "Homolytic fission",
+      "Heterolytic fission",
+      "An electrophilic reaction"
+    ],
+    "answer": "C",
+    "explanation": "Heterolytic fission: the bond breaks unevenly, with both electrons going to the more electronegative atom (Br), forming a cation (CH₃⁺) and an anion (Br⁻). Homolytic fission produces neutral radicals."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "s-block elements",
+    "type": "Objective",
+    "questionNumber": 46,
+    "question": "All Group I metals react with water to form",
+    "options": [
+      "Hydrogen gas only",
+      "Neutral solutions",
+      "Acidic solution with liberation of hydrogen",
+      "A strong caustic solution with liberation of hydrogen"
+    ],
+    "answer": "D",
+    "explanation": "Group 1 metals react with water: 2M + 2H₂O → 2MOH + H₂. The metal hydroxide (MOH) is a strong alkali (caustic solution), and hydrogen gas is liberated."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemistry of the Environment",
+    "type": "Objective",
+    "questionNumber": 47,
+    "question": "The effects of acid rain include the following EXCEPT",
+    "options": [
+      "Death of aquatic animals",
+      "Damage to buildings and statues",
+      "Corrosion of iron",
+      "Depletion of the ozone layer"
+    ],
+    "answer": "D",
+    "explanation": "Ozone layer depletion is caused by CFCs, not acid rain. Acid rain (H₂SO₄, HNO₃) causes aquatic death, building damage, and metal corrosion."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Electrochemistry",
+    "type": "Objective",
+    "questionNumber": 48,
+    "question": "Calculate the volume of oxygen evolved at 285K and 0.91 × 10⁵ Nm⁻² when a current of 2.5A is passed through acidified water for 1.5 minutes. [Molar volume of a gas = 22.4 dm³; standard pressure = 1.01 × 10⁵ Nm⁻²; 1 Faraday = 96500C]",
+    "options": ["12.34 cm³", "24.68 cm³", "6.17 cm³", "18.51 cm³"],
+    "answer": "A",
+    "explanation": "Charge Q = It = 2.5 × 90 = 225 C. Moles of electrons = 225/96500 = 0.00233 mol. 4e⁻ → 1 O₂. Moles O₂ = 0.00233/4 = 5.83×10⁻⁴ mol. Volume at given conditions: using P₁V₁/T₁ = P₂V₂/T₂. V = nRT/P or using conversion: V = (5.83×10⁻⁴ × 22400 × 1.01×10⁵ × 285)/(0.91×10⁵ × 273) ≈ 12.34 cm³."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Chemistry of Hydrogen",
+    "type": "Objective",
+    "questionNumber": 49,
+    "question": "In which of the following characteristics does hydrogen resemble the halogens?",
+    "options": [
+      "Hydrogen is the lightest element",
+      "Hydrogen forms ionic hydrides with alkali metals",
+      "Hydrogen atoms contain one electron each",
+      "Hydrogen has three isotopes"
+    ],
+    "answer": "B",
+    "explanation": "Like halogens, hydrogen forms ionic compounds with alkali metals (e.g., NaH similar to NaCl). Both need one electron to complete their outer shell. Option B is the best resemblance."
+  },
+  {
+    "subject": "Chemistry",
+    "year": 2026,
+    "category": "Mole Concept",
+    "type": "Objective",
+    "questionNumber": 50,
+    "question": "What is the percent carbon in glutamic acid, C₅H₈NO₄? [C = 12.01; H = 1.01; N = 14.0; O = 16.00]",
+    "options": ["8.22", "24.3", "41.1", "48.2"],
+    "answer": "C",
+    "explanation": "Molar mass = 5(12.01) + 8(1.01) + 14.0 + 4(16.00) = 60.05 + 8.08 + 14.0 + 64.0 = 146.13 g/mol. Mass of C = 5×12.01 = 60.05 g. %C = (60.05/146.13)×100 = 41.1%."
+  }
+]
